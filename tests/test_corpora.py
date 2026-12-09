@@ -20,10 +20,10 @@ label:
 def write(tmp_path, license="CC-BY-4.0", records=None):
     d = tmp_path / "tiny"
     d.mkdir()
-    (d / "corpus.yaml").write_text(YAML.format(license=license))
+    (d / "corpus.yaml").write_text(YAML.format(license=license), encoding="utf-8")
     records = records or [{"id": "a", "text": "The dog ran.", "label": "grade1"},
                           {"id": "b", "text": "It was a long day.", "label": "grade3", "group": "s1"}]
-    (d / "texts.jsonl").write_text("".join(json.dumps(r) + "\n" for r in records))
+    (d / "texts.jsonl").write_text("".join(json.dumps(r) + "\n" for r in records), encoding="utf-8")
     return d
 
 

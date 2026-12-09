@@ -51,7 +51,7 @@ class Corpus:
 
 def load(path) -> Corpus:
     path = Path(path)
-    meta = yaml.safe_load((path / "corpus.yaml").read_text())
+    meta = yaml.safe_load((path / "corpus.yaml").read_text(encoding="utf-8"))
     if meta["license"] not in OPEN_LICENSES:
         raise LicenseError(f"{meta['name']}: license {meta['license']} is not CC BY or public domain")
     label = meta["label"]
@@ -59,7 +59,7 @@ def load(path) -> Corpus:
     c = Corpus(name=meta["name"], source=meta["source"], license=meta["license"], citation=meta["citation"],
                lang=meta["lang"], label_type=label["type"], levels=levels, ages=label.get("ages"))
     index = {lv: i for i, lv in enumerate(levels)}
-    for line in (path / "texts.jsonl").read_text().splitlines():
+    for line in (path / "texts.jsonl").read_text(encoding="utf-8").splitlines():
         r = json.loads(line)
         if r["label"] not in index:
             raise ValueError(f"{c.name}/{r['id']}: label {r['label']} is not one of {levels}")
