@@ -87,7 +87,7 @@ def fetch(langs=("es", "en")) -> dict[str, int]:
         req = urllib.request.Request(SOURCES[lang], headers={"User-Agent": "anagnosis"})
         with urllib.request.urlopen(req, timeout=120) as r:
             norms = PARSERS[lang](r.read())
-        with open(cache_dir() / f"aoa-{lang}.tsv", "w") as f:
+        with open(cache_dir() / f"aoa-{lang}.tsv", "w", encoding="utf-8") as f:
             f.writelines(f"{w}\t{a:.2f}\n" for w, a in sorted(norms.items()))
         counts[lang] = len(norms)
     return counts
@@ -98,4 +98,4 @@ def load(lang: str) -> dict[str, float]:
     path = cache_dir() / f"aoa-{lang}.tsv"
     if not path.exists():
         raise FileNotFoundError(f"{path} not found: run `anagnosis fetch-norms` first")
-    return {w: float(a) for w, a in (line.rstrip("\n").split("\t") for line in open(path))}
+    return {w: float(a) for w, a in (line.rstrip("\n").split("\t") for line in open(path, encoding="utf-8"))}

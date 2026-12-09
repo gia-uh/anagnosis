@@ -13,7 +13,7 @@ TINY = {
 def tiny_norms(tmp_path, monkeypatch):
     monkeypatch.setenv("ANAGNOSIS_CACHE", str(tmp_path))
     for lang, d in TINY.items():
-        (tmp_path / f"aoa-{lang}.tsv").write_text("".join(f"{w}\t{a}\n" for w, a in d.items()))
+        (tmp_path / f"aoa-{lang}.tsv").write_text("".join(f"{w}\t{a}\n" for w, a in d.items()), encoding="utf-8")
     norms.load.cache_clear()
     yield
     norms.load.cache_clear()
