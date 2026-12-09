@@ -30,8 +30,10 @@ class Surface:
         Feature("syllables_per_word", "surface", BOTH, "anagnosis", "syllables over words", ratio("syllables", "words")),
         Feature("letters_per_word", "surface", BOTH, "anagnosis", "letters over words", ratio("letters", "words")),
         Feature("long_word_share", "surface", BOTH, "bjornsson1968", "share of words with more than six letters", ratio("long_words", "words")),
-        Feature("fernandez_huerta", "surface", ES, "fernandezhuerta1959",
-                "206.84 - 60 x syllables/word - 1.02 x words/sentence; higher is easier",
+        Feature("fernandez_huerta", "surface", ES, "fernandezhuerta1959;fernandezvivanco2025",
+                "206.84 - 60 x syllables/word - 1.02 x words/sentence, reading F as words per sentence like Flesch; "
+                "the literal 1959 reading, sentences per 100 words, is compared in "
+                "experiments/2026-12-09-fernandez-huerta-variant; higher is easier",
                 _formula(lambda wps, spw, p: 206.84 - 60 * spw - 1.02 * wps)),
         Feature("szigriszt_pazos", "surface", ES, "szigriszt1993",
                 "perspicuity, 206.835 - 62.3 x syllables/word - words/sentence; read on the INFLESZ scale",
