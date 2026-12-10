@@ -5,7 +5,9 @@ citation: StoryWeaver, Pratham Books. Each story's attribution is in its `attrib
 lang: es
 label:
   type: ordinal
-  # StoryWeaver's reading levels, assigned by the publisher: 1 beginning to read,
-  # 2 learning to read, 3 reading independently, 4 reading proficiently; level 5 was added
-  # later and is not described on the site. No ages.
-  levels: [level1, level2, level3, level4, level5]
+  # StoryWeaver's reading levels, assigned by the publisher, easiest first. level5 is the
+  # code of "Level 1 (Emergent Readers)": familiar words, repetition, under 50 words. The
+  # site's filters list it before level 1 (https://storyweaver.org.in/api/v1/books/filters).
+  # Then 1 beginning to read, 2 learning to read, 3 reading independently, 4 reading
+  # proficiently. No ages.
+  levels: [level5, level1, level2, level3, level4]
