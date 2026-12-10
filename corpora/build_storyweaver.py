@@ -1,8 +1,10 @@
 """Build <lang>-storyweaver from StoryWeaver's levelled children's books (https://storyweaver.org.in).
 
-StoryWeaver publishes stories under CC BY 4.0 and grades each one in four
-levels: 1 (beginning to read, easy words and repetition), 2 (learning to read,
-simple concepts), 3 (reading independently, longer sentences), 4 (reading
+StoryWeaver publishes stories under CC BY 4.0 and grades each one in five
+levels. Level 5 is the code of Emergent Readers (familiar words, repetition,
+under 50 words), the easiest, listed before level 1 on the site. Then 1
+(beginning to read, easy words and repetition), 2 (learning to read, simple
+concepts), 3 (reading independently, longer sentences), 4 (reading
 proficiently, longer and more nuanced stories). The level is assigned by the
 publisher; it is ordinal and carries no ages.
 
