@@ -38,6 +38,13 @@ bibliography:
 ::: titleblock
 :::
 
+> **Note added on 2026-12-10, after issue #8.** StoryWeaver's level 5 is its Emergent Readers level, the easiest, but the corpus ordered it last, as the hardest. With it first, the three Spanish experiments were rerun and their READMEs carry the new numbers. The text below is unchanged and keeps the old ones. What changes:
+>
+> - **StoryWeaver** (Table 2): lexical 0.34 → 0.50, syntactic 0.28 → 0.43, both dimensions 0.37 → 0.54. The best formula is now Crawford, 0.26 → 0.37. Lexical minus the best formula is +0.14 [0.09, 0.19] instead of +0.04 [−0.01, 0.09], so the lexical scale now beats the formulas clearly on two corpora, the English readers and StoryWeaver.
+> - **Cuban texts:** lexical 0.46 → 0.39, now 0.04 behind Fernández Huerta [−0.63, 0.60], so the lexical scale is no longer ahead everywhere. Both dimensions 0.68 → 0.66. The intervals still span most of the scale.
+> - **Story length** ranks StoryWeaver at 0.82 instead of 0.50, above every score: the levels are even more a length grade than the Limitations say.
+> - **Other Spanish numbers:** transfer 0.40 and 0.38 (were 0.32 and 0.45); refitted formula inputs 0.33 on StoryWeaver (was 0.30); lexical correlates 0.47 with them (was 0.63) and 0.34 with syntactic (was 0.27), still below 0.5; Cuban age 1.41 years off against 1.30 for a constant (was 1.34).
+
 # Question
 
 Classic readability formulas combine two surface counts, word length in syllables and sentence length in words, with weights fitted decades ago on other texts: Flesch reading ease and Flesch-Kincaid in English,[@flesch1948; @kincaid1975] Fernández Huerta, Szigriszt-Pazos and Crawford in Spanish.[@fernandezhuerta1959; @szigriszt1993; @crawford1984] anagnosis replaces the single number with separate dimensions, each fitted on corpora whose difficulty is known, so that a text can be hard for one reason and easy for another. This report asks whether the first two dimensions, lexical and syntactic, rank graded texts better than the formulas, and whether they can be kept apart.
