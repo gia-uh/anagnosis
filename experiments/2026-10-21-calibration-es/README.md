@@ -13,24 +13,24 @@ A text without a `group` is its own group in the 5-fold split.
 
 ## Results
 
-Rerun on 2026-12-10 after #8, with StoryWeaver's level 5 ordered first, as the easiest; the numbers from before are in the git history.
+Rerun on 2026-12-10 after #8, with StoryWeaver's level 5 ordered first, as the easiest, and on 2026-12-13 after #9, with the Cuban poems parsed by stanza instead of by line; the numbers from before are in the git history.
 
 Rank correlation (Spearman) with the label, out of fold:
 
 | | StoryWeaver | Cuba |
 |---|---|---|
-| lexical, held out | 0.50 | 0.39 |
-| lexical, other corpus only | 0.40 | 0.38 |
-| syntactic, held out | 0.43 | 0.42 |
-| syntactic, other corpus only | 0.43 | 0.42 |
-| Fernández Huerta (sign flipped) | 0.31 | 0.43 |
-| Szigriszt-Pazos (sign flipped) | 0.31 | 0.43 |
-| Crawford | 0.37 | 0.41 |
-| text length in words, not a feature | 0.82 | 0.37 |
+| lexical, held out | 0.50 | 0.42 |
+| lexical, other corpus only | 0.41 | 0.42 |
+| syntactic, held out | 0.43 | 0.08 |
+| syntactic, other corpus only | 0.35 | 0.13 |
+| Fernández Huerta (sign flipped) | 0.31 | 0.11 |
+| Szigriszt-Pazos (sign flipped) | 0.31 | 0.13 |
+| Crawford | 0.37 | 0.16 |
+| text length in words, not a feature | 0.82 | 0.33 |
 
-Age from the lexical dimension on the Cuban texts, out of fold: 1.41 years off on average, against 1.30 for a constant age. Correlation of the two dimension scores: 0.35.
+Age from the lexical dimension on the Cuban texts, out of fold: 1.37 years off on average, against 1.30 for a constant age. Correlation of the two dimension scores: 0.36.
 
-Weights per standard deviation. Lexical: aoa_p90 0.85, aoa_mean 0.18, syllables_per_word 0.08, the rest 0. Syntactic: mean_dependency_distance 0.90, the rest 0.
+Weights per standard deviation. Lexical: aoa_p90 0.86, aoa_mean 0.17, syllables_per_word 0.08, the rest 0. Syntactic: mean_dependency_distance 0.90, the rest 0.
 
 ## What it showed
 
@@ -49,3 +49,12 @@ The points above were written with level 5 ordered last. With it first:
 3. **Age anchoring still fails:** 1.41 years off against 1.30 for a constant.
 4. **The two dimensions stay below 0.5,** at 0.35.
 5. Unchanged.
+
+## After #9 (2026-12-13)
+
+The Cuban poems were parsed one line at a time, so each line of verse counted as a sentence, and grades 3 and 4 hold only poems. With each stanza parsed whole:
+
+1. **The sentence measures stop ranking the Cuban grades.** Syntactic falls from 0.42 to 0.08 and the formulas from 0.41-0.43 to 0.11-0.16: their short "sentences" in the low grades were what made them look right.
+2. **The lexical dimension holds,** 0.42 instead of 0.39, and is now the only score that ranks the Cuban texts. With 23 texts that is still far from a conclusion.
+3. **StoryWeaver held out does not change.** Fitted on the Cuban texts alone, the syntactic dimension now ranks it at 0.35 instead of 0.43.
+4. Age anchoring still fails (1.37 years off against 1.30) and the two dimensions stay below 0.5 (0.36).
