@@ -1,0 +1,110 @@
+{"sample": "parse only", "n": 1, "corpus": "es-storyweaver", "sentence": "Pero está aquí mismo, en este pequeño libro—.", "null_subject": "yes"}
+{"sample": "parse only", "n": 2, "corpus": "es-storyweaver", "sentence": "Todos lo vieron: eran gotas de agua goteando", "null_subject": "no", "why": "overt subject the model left unattached"}
+{"sample": "parse only", "n": 3, "corpus": "es-storyweaver", "sentence": "Es muy triste, pero esta ves Jadav no se va a sentar a llorar.", "null_subject": "doubtful", "why": "ser whose referent is the situation"}
+{"sample": "parse only", "n": 4, "corpus": "es-storyweaver", "sentence": "Y en el centro de él, cerca del corazón, es donde el árbol guarda sus recuerdos.", "null_subject": "no", "why": "cleft with ser"}
+{"sample": "parse only", "n": 5, "corpus": "es-storyweaver", "sentence": "Así es.", "null_subject": "no", "why": "ser with no referent"}
+{"sample": "parse only", "n": 6, "corpus": "es-storyweaver", "sentence": "Ahora, era tiempo de comer", "null_subject": "no", "why": "ser with a time noun"}
+{"sample": "parse only", "n": 7, "corpus": "es-storyweaver", "sentence": "mejor comenzaba a sentirse.", "null_subject": "yes"}
+{"sample": "parse only", "n": 8, "corpus": "es-storyweaver", "sentence": "Le dijo al principito que visitara el planeta Tierra a continuación.", "null_subject": "yes"}
+{"sample": "parse only", "n": 9, "corpus": "es-storyweaver", "sentence": "ni dejan de hablarse.", "null_subject": "yes"}
+{"sample": "parse only", "n": 10, "corpus": "es-storyweaver", "sentence": "Con la sirfhula en la cabeza, se fue a la escuela.", "null_subject": "yes"}
+{"sample": "parse only", "n": 11, "corpus": "es-storyweaver", "sentence": "No puede evitar que cortemos los árboles.", "null_subject": "yes"}
+{"sample": "parse only", "n": 12, "corpus": "es-storyweaver", "sentence": "Están destinados a volar en el cielo.", "null_subject": "yes"}
+{"sample": "parse only", "n": 13, "corpus": "es-storyweaver", "sentence": "—Además, muchos materiales como el plástico no se descomponen rápido, por lo que se quedan por ahí durante mucho tiempo —añadió.", "null_subject": "yes"}
+{"sample": "parse only", "n": 14, "corpus": "es-storyweaver", "sentence": "Y así es cómo el pájaro tok-tok terminó lejos del palacio y de las poblaciones de Sonapur y haciendo compañía a los patrulleros de la frontera.", "null_subject": "no", "why": "cleft with ser"}
+{"sample": "parse only", "n": 15, "corpus": "es-storyweaver", "sentence": "Déjame buscar mi caja de cositas.", "null_subject": "no", "why": "imperative"}
+{"sample": "parse only", "n": 16, "corpus": "es-storyweaver", "sentence": "Podría arreglar tuberías rotas y máquinas bajo el agua.", "null_subject": "yes"}
+{"sample": "parse only", "n": 17, "corpus": "es-storyweaver", "sentence": "era atrapar libélulas.", "null_subject": "no", "why": "fragment from segmentation"}
+{"sample": "parse only", "n": 18, "corpus": "es-storyweaver", "sentence": "Tenía dos ojos, cuatro patas y una cola larga larga.", "null_subject": "yes"}
+{"sample": "parse only", "n": 19, "corpus": "es-storyweaver", "sentence": "Hoy es el día de las Pinturas.", "null_subject": "no", "why": "ser with a time noun"}
+{"sample": "parse only", "n": 20, "corpus": "es-storyweaver", "sentence": "\"Nani,\" le digo, \"¡están en tu cabeza!\"", "null_subject": "yes"}
+{"sample": "parse only", "n": 21, "corpus": "es-storyweaver", "sentence": "es que eres tan brillante?", "null_subject": "no", "why": "fragment from segmentation"}
+{"sample": "parse only", "n": 22, "corpus": "es-storyweaver", "sentence": "cubrieron el suelo.", "null_subject": "yes"}
+{"sample": "parse only", "n": 23, "corpus": "es-storyweaver", "sentence": "Necesitaría dormir", "null_subject": "yes"}
+{"sample": "parse only", "n": 24, "corpus": "es-storyweaver", "sentence": "El vio un enjambre de abejas volando alrededor de las flores rosas.", "null_subject": "no", "why": "overt subject the model left unattached"}
+{"sample": "parse only", "n": 25, "corpus": "es-storyweaver", "sentence": "Luego dejó escapar un bostezo gigante.", "null_subject": "yes"}
+{"sample": "parse only", "n": 26, "corpus": "es-storyweaver", "sentence": "Pronto es conocido en el pequeño pueblo pesquero como bailarín de Bharatanatyam.", "null_subject": "yes"}
+{"sample": "parse only", "n": 27, "corpus": "es-storyweaver", "sentence": "Agrega la pasta de ajo y conserva la mezcla por dos minutos.", "null_subject": "no", "why": "imperative without a written accent"}
+{"sample": "parse only", "n": 28, "corpus": "es-storyweaver", "sentence": "Estaba orgullosa de él.", "null_subject": "yes"}
+{"sample": "parse only", "n": 29, "corpus": "es-storyweaver", "sentence": "—Te distraes demasiado", "null_subject": "no", "why": "2nd person tagged as 3rd"}
+{"sample": "parse only", "n": 30, "corpus": "es-storyweaver", "sentence": "Finalmente, le sonríe a Mini, y le dice:", "null_subject": "yes"}
+{"sample": "parse only", "n": 31, "corpus": "es-storyweaver", "sentence": "Me es difícil poneratención a lo que la gente me dice y todo se me olvida.", "null_subject": "no", "why": "subject clause the model missed"}
+{"sample": "parse only", "n": 32, "corpus": "es-storyweaver", "sentence": "el del camino curvo no va ahí.", "null_subject": "no", "why": "overt subject the model left unattached"}
+{"sample": "parse only", "n": 33, "corpus": "es-storyweaver", "sentence": "No estoy contenta.", "null_subject": "no", "why": "1st person tagged as 3rd"}
+{"sample": "parse only", "n": 34, "corpus": "es-storyweaver", "sentence": "Está sobre algo suave y esponjoso.", "null_subject": "yes"}
+{"sample": "parse only", "n": 35, "corpus": "es-storyweaver", "sentence": "Parecía un lugar bueno y seguro.", "null_subject": "yes"}
+{"sample": "parse only", "n": 36, "corpus": "es-storyweaver", "sentence": "También concluyó que todo en el universo atrae todo lo demás.", "null_subject": "yes"}
+{"sample": "parse only", "n": 37, "corpus": "es-storyweaver", "sentence": "Pero de todos modos se divierten.", "null_subject": "yes"}
+{"sample": "parse only", "n": 38, "corpus": "es-storyweaver", "sentence": "Empezó a hacer preguntas.", "null_subject": "yes"}
+{"sample": "parse only", "n": 39, "corpus": "es-storyweaver", "sentence": "casara conmigo!", "null_subject": "doubtful", "why": "person cannot be told from the form"}
+{"sample": "parse only", "n": 40, "corpus": "es-storyweaver", "sentence": "Si no hubiera comido toda la comida, mi padre no tendría que haber comprado rotí y pollo en la tienda de tés.", "null_subject": "no", "why": "overt subject attached to another verb"}
+{"sample": "rules", "n": 1, "corpus": "es-storyweaver", "sentence": "Estaba muy emocionado.", "null_subject": "yes"}
+{"sample": "rules", "n": 2, "corpus": "es-storyweaver", "sentence": "Así es, mantuvieron la tapa bien enroscada y", "null_subject": "yes"}
+{"sample": "rules", "n": 3, "corpus": "es-storyweaver", "sentence": "\" Dice Bhaiya.", "null_subject": "no", "why": "subject after the verb"}
+{"sample": "rules", "n": 4, "corpus": "es-storyweaver", "sentence": "Sabía que todo era por su propio bien y sabía que mamá", "null_subject": "yes"}
+{"sample": "rules", "n": 5, "corpus": "es-storyweaver", "sentence": "\"El niño tiene otro\", dijo.", "null_subject": "yes"}
+{"sample": "rules", "n": 6, "corpus": "es-storyweaver", "sentence": "Pero oh no! Quemaron la Chilla .", "null_subject": "yes"}
+{"sample": "rules", "n": 7, "corpus": "es-storyweaver", "sentence": "Será muy delicioso!\".", "null_subject": "yes"}
+{"sample": "rules", "n": 8, "corpus": "es-storyweaver", "sentence": "Tampoco estaba ahí.", "null_subject": "yes"}
+{"sample": "rules", "n": 9, "corpus": "es-storyweaver", "sentence": "siempre la animó a no asustarse ante los cambios.", "null_subject": "yes"}
+{"sample": "rules", "n": 10, "corpus": "es-storyweaver", "sentence": "Haz una lista de cosas en las que las ruedas sean utilizadas —en la casa, en la escuela, en la calle.", "null_subject": "no", "why": "imperative without a written accent"}
+{"sample": "rules", "n": 11, "corpus": "es-storyweaver", "sentence": "Ahora pida a los niños que usen esta tira de 1 m de largo como medida y hagan 10 tiras similares y los peguen de extremo a extremo para hacer una tira de 10 m de largo.", "null_subject": "no", "why": "formal imperative to the reader"}
+{"sample": "rules", "n": 12, "corpus": "es-storyweaver", "sentence": "severa debido a que llueve menos una vez cada cinco años.", "null_subject": "no", "why": "fragment from segmentation"}
+{"sample": "rules", "n": 13, "corpus": "es-storyweaver", "sentence": "— ¡No puede ser posible!", "null_subject": "no", "why": "ser with no referent"}
+{"sample": "rules", "n": 14, "corpus": "es-storyweaver", "sentence": "Está dormido.", "null_subject": "yes"}
+{"sample": "rules", "n": 15, "corpus": "es-storyweaver", "sentence": "En cuanto Nayantara se baja del autobús escolar,", "null_subject": "no", "why": "fragment from segmentation"}
+{"sample": "rules", "n": 16, "corpus": "es-storyweaver", "sentence": "Por fin oyeron pasos en la escalera y la llave girando en la cerradura.", "null_subject": "yes"}
+{"sample": "rules", "n": 17, "corpus": "es-storyweaver", "sentence": "alejaron un poco de los restos pestilentes.", "null_subject": "yes"}
+{"sample": "rules", "n": 18, "corpus": "es-storyweaver", "sentence": "Juegan en la arena.", "null_subject": "yes"}
+{"sample": "rules", "n": 19, "corpus": "es-storyweaver", "sentence": "Cuando pase eso, recuerda hacer algo que te haga feliz.", "null_subject": "no", "why": "imperative without a written accent"}
+{"sample": "rules", "n": 20, "corpus": "es-storyweaver", "sentence": "escuchaba ni un solo sonido!", "null_subject": "yes"}
+{"sample": "rules", "n": 21, "corpus": "es-storyweaver", "sentence": "Decidió que mañana haría un montón de amigos durante la hora de almuerzo.", "null_subject": "yes"}
+{"sample": "rules", "n": 22, "corpus": "es-storyweaver", "sentence": "Fue a finales de la temporada de lluvias y ¡No había llovido para nada!", "null_subject": "no", "why": "ser with a time phrase"}
+{"sample": "rules", "n": 23, "corpus": "es-storyweaver", "sentence": "¡Ahora es el faro-dragón de la isla!", "null_subject": "yes"}
+{"sample": "rules", "n": 24, "corpus": "es-storyweaver", "sentence": "En el Occidente, se encontraba el", "null_subject": "no", "why": "fragment from segmentation"}
+{"sample": "rules", "n": 25, "corpus": "es-storyweaver", "sentence": "Parece que Rustam tiene un resfriado ahora...", "null_subject": "no", "why": "impersonal parecer"}
+{"sample": "rules", "n": 26, "corpus": "es-storyweaver", "sentence": "Estaba feliz de sentirse ella misma otra vez.", "null_subject": "yes"}
+{"sample": "rules", "n": 27, "corpus": "es-storyweaver", "sentence": "No escuchará la música hasta que se ponga un poco más furioso.", "null_subject": "yes"}
+{"sample": "rules", "n": 28, "corpus": "es-storyweaver", "sentence": "«No puedo creer que hayas perdido mi aguja», dijo.", "null_subject": "yes"}
+{"sample": "rules", "n": 29, "corpus": "es-storyweaver", "sentence": "practica en las ciudades de Mathura y Vrindavan, en Uttar Pradesh.", "null_subject": "yes"}
+{"sample": "rules", "n": 30, "corpus": "es-storyweaver", "sentence": "la robaría.", "null_subject": "yes"}
+{"sample": "rules", "n": 31, "corpus": "es-storyweaver", "sentence": "Cuando los amigos de Petros vieron al perro corriendo hacia ellos, dijeron: \"Este perro puede ser peligroso.", "null_subject": "yes"}
+{"sample": "rules", "n": 32, "corpus": "es-storyweaver", "sentence": "Pero hace a Manu", "null_subject": "yes"}
+{"sample": "rules", "n": 33, "corpus": "es-storyweaver", "sentence": "agradó para nada la noticia.", "null_subject": "no", "why": "subject after the verb"}
+{"sample": "rules", "n": 34, "corpus": "es-storyweaver", "sentence": "Sabía un poco de asco.", "null_subject": "yes"}
+{"sample": "rules", "n": 35, "corpus": "es-storyweaver", "sentence": "mientras pasaban sus vacaciones por las fiestas.", "null_subject": "yes"}
+{"sample": "rules", "n": 36, "corpus": "es-storyweaver", "sentence": "y será muy rápido.", "null_subject": "yes"}
+{"sample": "rules", "n": 37, "corpus": "es-storyweaver", "sentence": "chocaron contra el cobertizo de la doctora con un fuerte ¡THADABUDAAL!", "null_subject": "yes"}
+{"sample": "rules", "n": 38, "corpus": "es-storyweaver", "sentence": "'¡Oh!' dijo esto mientras abría sus ojos.", "null_subject": "yes"}
+{"sample": "rules", "n": 39, "corpus": "es-storyweaver", "sentence": "montaban en elefantes.", "null_subject": "yes"}
+{"sample": "rules", "n": 40, "corpus": "es-storyweaver", "sentence": "¡Sonaba muy familiar! Corrió dentro y salió con una piedra azul en la mano.", "null_subject": "yes"}
+{"sample": "removed by rules", "n": 1, "corpus": "es-storyweaver", "sentence": "Las rocas pueden", "null_subject": "no"}
+{"sample": "removed by rules", "n": 2, "corpus": "es-storyweaver", "sentence": "Los ni ñ os cantan en un í sono.", "null_subject": "no"}
+{"sample": "removed by rules", "n": 3, "corpus": "es-storyweaver", "sentence": "¿No es un hermoso día, Frits?", "null_subject": "no"}
+{"sample": "removed by rules", "n": 4, "corpus": "es-storyweaver", "sentence": "Muchos años atrás, ella también era como Nila y solo pensaba en correr, nadar, andar a caballo y ganar el Campeonato.", "null_subject": "no"}
+{"sample": "removed by rules", "n": 5, "corpus": "es-storyweaver", "sentence": "Pero el Tito no estaba allí.", "null_subject": "no"}
+{"sample": "removed by rules", "n": 6, "corpus": "es-storyweaver", "sentence": "—¿Qué planea", "null_subject": "yes", "why": "question word taken for a subject (fixed)"}
+{"sample": "removed by rules", "n": 7, "corpus": "es-storyweaver", "sentence": "— Oh, Amal, ¿cómo puede", "null_subject": "yes", "why": "question word taken for a subject (fixed)"}
+{"sample": "removed by rules", "n": 8, "corpus": "es-storyweaver", "sentence": "Fue, entonces, cuando uno tuvo una idea.", "null_subject": "no"}
+{"sample": "removed by rules", "n": 9, "corpus": "es-storyweaver", "sentence": "Una nave espacial tendría que viajar a una cuarta parte de la velocidad de la luz (75.000 km/s) para llegar a Plutón y volver en un día.", "null_subject": "no"}
+{"sample": "removed by rules", "n": 10, "corpus": "es-storyweaver", "sentence": "¿Dónde vivía?", "null_subject": "yes", "why": "question word taken for a subject (fixed)"}
+{"sample": "removed by rules", "n": 11, "corpus": "es-storyweaver", "sentence": "¿Cuánto dinero tuvo que pedir prestado Ganith a Sankhya para comprar la bicicleta?", "null_subject": "no"}
+{"sample": "removed by rules", "n": 12, "corpus": "es-storyweaver", "sentence": "Vi un aula delante de mí y entré.", "null_subject": "no"}
+{"sample": "removed by rules", "n": 13, "corpus": "es-storyweaver", "sentence": "Caminamos silenciosamente en línea.", "null_subject": "no"}
+{"sample": "removed by rules", "n": 14, "corpus": "es-storyweaver", "sentence": "¿Cuántos cuartos de círculo se necesitan para formar un semicírculo?", "null_subject": "no"}
+{"sample": "removed by rules", "n": 15, "corpus": "es-storyweaver", "sentence": "Es un día muy caluroso y pronto, tienen sed.", "null_subject": "no"}
+{"sample": "removed by rules", "n": 16, "corpus": "es-storyweaver", "sentence": "¿Adónde se fueron el león y el ratón?", "null_subject": "no"}
+{"sample": "removed by rules", "n": 17, "corpus": "es-storyweaver", "sentence": "me la diste.", "null_subject": "no"}
+{"sample": "removed by rules", "n": 18, "corpus": "es-storyweaver", "sentence": "¿Qué es?", "null_subject": "yes", "why": "question word taken for a subject (fixed)"}
+{"sample": "removed by rules", "n": 19, "corpus": "es-storyweaver", "sentence": "Luego vio camellos—muchos, muchos, camellos.", "null_subject": "yes", "why": "one-syllable preterite read as 1st person (fixed)"}
+{"sample": "removed by rules", "n": 20, "corpus": "es-storyweaver", "sentence": "El dice ribbit ribbit", "null_subject": "no"}
+{"sample": "removed by rules", "n": 21, "corpus": "es-storyweaver", "sentence": "mañana será el día de", "null_subject": "no"}
+{"sample": "removed by rules", "n": 22, "corpus": "es-storyweaver", "sentence": "Bajo nuestros pies, todo es roca.", "null_subject": "no"}
+{"sample": "removed by rules", "n": 23, "corpus": "es-storyweaver", "sentence": "Todos estaban nerviosos.", "null_subject": "no"}
+{"sample": "removed by rules", "n": 24, "corpus": "es-storyweaver", "sentence": "\"Eso lo ayudará a encontrar el camino\".", "null_subject": "no"}
+{"sample": "removed by rules", "n": 25, "corpus": "es-storyweaver", "sentence": "¿de dónde sacaste", "null_subject": "no"}
+{"sample": "removed by rules", "n": 26, "corpus": "es-storyweaver", "sentence": "\"Bittu Bottu, ¿qué altura tiene el Monte Everest?", "null_subject": "no"}
+{"sample": "removed by rules", "n": 27, "corpus": "es-storyweaver", "sentence": "La profesora lo vio y, a pesar de ponerle crema antiséptica, regañó a Sumi por su descuido.", "null_subject": "no"}
+{"sample": "removed by rules", "n": 28, "corpus": "es-storyweaver", "sentence": "La dio un abrazo fuerte y ​​dijo, \"¡Oh, ahora me siento mejor que nunca!\"", "null_subject": "yes", "why": "one-syllable preterite read as 1st person (fixed)"}
+{"sample": "removed by rules", "n": 29, "corpus": "es-storyweaver", "sentence": "\"¿Qué aspecto tiene esta hoja", "null_subject": "no"}
+{"sample": "removed by rules", "n": 30, "corpus": "es-storyweaver", "sentence": "¿Qué pasaría si mi cuello fuera diez veces más largo?", "null_subject": "no"}

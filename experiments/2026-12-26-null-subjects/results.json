@@ -1,0 +1,131 @@
+{
+  "es-storyweaver": {
+    "texts": 1366,
+    "main_clauses": 55883,
+    "mean_share": {
+      "rules": 0.196,
+      "parse only": 0.22
+    },
+    "spearman_with_level": {
+      "rules": {
+        "value": 0.237,
+        "ci95": [
+          0.181,
+          0.289
+        ]
+      },
+      "parse only": {
+        "value": 0.214,
+        "ci95": [
+          0.161,
+          0.267
+        ]
+      }
+    },
+    "partial_with_level": {
+      "words_per_sentence": {
+        "value": 0.217,
+        "ci95": [
+          0.162,
+          0.271
+        ]
+      },
+      "words": {
+        "value": 0.027,
+        "ci95": [
+          -0.034,
+          0.084
+        ]
+      },
+      "mean_dependency_distance": {
+        "value": 0.191,
+        "ci95": [
+          0.137,
+          0.244
+        ]
+      }
+    },
+    "spearman_with": {
+      "words_per_sentence": 0.103,
+      "words": 0.272,
+      "mean_dependency_distance": 0.154
+    },
+    "controls_with_level": {
+      "words_per_sentence": 0.283,
+      "words": 0.813,
+      "mean_dependency_distance": 0.425
+    },
+    "rule_changes": {
+      "None->other": 199,
+      "null->other": 772,
+      "null->overt": 456,
+      "other->null": 7,
+      "other->overt": 88,
+      "overt->other": 6
+    }
+  },
+  "es-cuba-grades": {
+    "texts": 23,
+    "main_clauses": 312,
+    "mean_share": {
+      "rules": 0.175,
+      "parse only": 0.193
+    },
+    "spearman_with_level": {
+      "rules": {
+        "value": -0.135,
+        "ci95": [
+          -0.561,
+          0.334
+        ]
+      },
+      "parse only": {
+        "value": -0.064,
+        "ci95": [
+          -0.494,
+          0.393
+        ]
+      }
+    },
+    "partial_with_level": {
+      "words_per_sentence": {
+        "value": -0.13,
+        "ci95": [
+          -0.578,
+          0.331
+        ]
+      },
+      "words": {
+        "value": -0.245,
+        "ci95": [
+          -0.649,
+          0.227
+        ]
+      },
+      "mean_dependency_distance": {
+        "value": -0.138,
+        "ci95": [
+          -0.601,
+          0.347
+        ]
+      }
+    },
+    "spearman_with": {
+      "words_per_sentence": -0.113,
+      "words": 0.265,
+      "mean_dependency_distance": 0.013
+    },
+    "controls_with_level": {
+      "words_per_sentence": 0.053,
+      "words": 0.333,
+      "mean_dependency_distance": 0.132
+    },
+    "rule_changes": {
+      "None->other": 1,
+      "null->other": 3,
+      "null->overt": 3,
+      "other->overt": 1,
+      "overt->other": 1
+    }
+  }
+}
