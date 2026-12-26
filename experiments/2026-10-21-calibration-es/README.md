@@ -1,6 +1,6 @@
 # First joint calibration: Spanish corpora
 
-The same method as `2026-10-21-calibration-en` on the two Spanish corpora: `es-storyweaver` (1,383 stories, StoryWeaver level 1–5, 1,289 of them translations) and `es-cuba-grades` (23 public-domain texts, earliest Cuban school grade 3–8, with ages).
+The same method as `2026-10-21-calibration-en` on the two Spanish corpora: `es-storyweaver` (1,383 stories, StoryWeaver's five levels with level 5, Emergent Readers, the easiest; 1,289 of them translations) and `es-cuba-grades` (23 public-domain texts, earliest Cuban school grade 3–8, with ages).
 
 ## Run
 
@@ -13,22 +13,24 @@ A text without a `group` is its own group in the 5-fold split.
 
 ## Results
 
+Rerun on 2026-12-10 after #8, with StoryWeaver's level 5 ordered first, as the easiest; the numbers from before are in the git history.
+
 Rank correlation (Spearman) with the label, out of fold:
 
 | | StoryWeaver | Cuba |
 |---|---|---|
-| lexical, held out | 0.34 | 0.46 |
-| lexical, other corpus only | 0.32 | 0.45 |
-| syntactic, held out | 0.27 | 0.35 |
-| syntactic, other corpus only | 0.29 | 0.39 |
-| Fernández Huerta (sign flipped) | 0.30 | 0.43 |
-| Szigriszt-Pazos (sign flipped) | 0.30 | 0.43 |
-| Crawford | 0.26 | 0.41 |
-| text length in words, not a feature | 0.50 | 0.37 |
+| lexical, held out | 0.50 | 0.39 |
+| lexical, other corpus only | 0.40 | 0.38 |
+| syntactic, held out | 0.43 | 0.42 |
+| syntactic, other corpus only | 0.43 | 0.42 |
+| Fernández Huerta (sign flipped) | 0.31 | 0.43 |
+| Szigriszt-Pazos (sign flipped) | 0.31 | 0.43 |
+| Crawford | 0.37 | 0.41 |
+| text length in words, not a feature | 0.82 | 0.37 |
 
-Age from the lexical dimension on the Cuban texts, out of fold: 1.34 years off on average, against 1.30 for a constant age. Correlation of the two dimension scores: 0.30.
+Age from the lexical dimension on the Cuban texts, out of fold: 1.41 years off on average, against 1.30 for a constant age. Correlation of the two dimension scores: 0.35.
 
-Weights per standard deviation. Lexical: aoa_p90 0.48, long_word_share 0.17, syllables_per_word 0.13, aoa_mean 0.07, the rest 0. Syntactic: mean_dependency_distance 0.29, clauses_per_sentence 0.17, mean_tree_depth 0.10, words_per_sentence 0.
+Weights per standard deviation. Lexical: aoa_p90 0.85, aoa_mean 0.18, syllables_per_word 0.08, the rest 0. Syntactic: mean_dependency_distance 0.90, the rest 0.
 
 ## What it showed
 
@@ -37,3 +39,13 @@ Weights per standard deviation. Lexical: aoa_p90 0.48, long_word_share 0.17, syl
 3. **Age anchoring fails again,** for the same reason as in English: too few texts with ages and too little spread.
 4. **The two dimensions are below the 0.5 the design allows (0.30),** unlike in English (0.55).
 5. **What Spanish needs is our own corpus.** Neither open source gives a reading age for native children with enough texts to fit. The annotation protocol (`docs/annotation/`) and the MINED textbooks, if the permission arrives, are the two ways to get it.
+
+## After #8 (2026-12-10)
+
+The points above were written with level 5 ordered last. With it first:
+
+1. **StoryWeaver's levels are even more about length:** story length ranks them at 0.82 instead of 0.50. The lexical dimension's lead over the classic formulas grows, 0.50 against 0.37 for Crawford, now the best formula on this corpus.
+2. **The Cuban texts still say little.** Lexical falls from 0.46 to 0.39 because the fit is shared with StoryWeaver; syntactic rises from 0.35 to 0.42. With 23 texts both intervals still span most of the scale.
+3. **Age anchoring still fails:** 1.41 years off against 1.30 for a constant.
+4. **The two dimensions stay below 0.5,** at 0.35.
+5. Unchanged.

@@ -27,6 +27,8 @@ About two minutes per language. `results-en.json` and `results-es.json` have eve
 
 ## Results
 
+Spanish numbers rerun on 2026-12-10 after #8, with StoryWeaver's level 5 ordered first, as the easiest; the numbers from before are in the git history.
+
 Correlation of the two scores, and their rank correlation (Spearman) with the label. English columns are readers / years; Spanish are StoryWeaver / Cuban grades.
 
 | English | lexical~syntactic | within level | lexical | syntactic |
@@ -39,11 +41,11 @@ Correlation of the two scores, and their rank correlation (Spearman) with the la
 
 | Spanish | lexical~syntactic | within level | lexical | syntactic |
 |---|---|---|---|---|
-| baseline | 0.29 | 0.19 | 0.34 / 0.46 | 0.27 / 0.35 |
-| lexical without word length | 0.34 | 0.24 | 0.34 / 0.40 | 0.27 / 0.35 |
-| syntactic without sentence length | **0.27** | 0.17 | 0.34 / 0.46 | 0.28 / 0.36 |
-| both dropped | 0.32 | 0.22 | 0.34 / 0.40 | 0.28 / 0.36 |
-| residualized | -0.00 | -0.10 | 0.34 / 0.46 | 0.16 / 0.23 |
+| baseline | 0.34 | 0.21 | 0.50 / 0.39 | 0.43 / 0.42 |
+| lexical without word length | 0.36 | 0.23 | 0.50 / 0.37 | 0.43 / 0.42 |
+| syntactic without sentence length | **0.34** | 0.21 | 0.50 / 0.39 | 0.43 / 0.42 |
+| both dropped | 0.35 | 0.23 | 0.50 / 0.37 | 0.43 / 0.42 |
+| residualized | -0.01 | -0.13 | 0.50 / 0.39 | 0.27 / 0.25 |
 
 ## What it showed
 
@@ -51,6 +53,15 @@ Correlation of the two scores, and their rank correlation (Spearman) with the la
 2. **The cost is 0.07 of syntactic ranking in English and nothing in Spanish.** Clauses per sentence and dependency distance rank the English readers at 0.37 instead of 0.44, and the Spanish corpora slightly better than before. The lexical side is untouched in both.
 3. **Residualizing empties the syntactic dimension.** Its correlation with the label falls to 0.05 on the English readers: on these corpora, almost everything syntax says about level, vocabulary already says. A residualized score would be orthogonal by construction and close to useless for ranking, so it is not adopted. It stays the remedy for a pair of dimensions that cannot be separated by their features.
 4. **Part of the remaining 0.38 is real.** Within a level it falls to 0.21, so about half of what the two scores share is that books for older readers are harder on both counts, which orthogonal dimensions should still show.
+
+## After #8 (2026-12-10)
+
+The points above were written with StoryWeaver's level 5 ordered last. With it first, English is unchanged and in Spanish:
+
+1. **Dropping sentence length changes nothing in Spanish** (0.34 before and after), because the Spanish fit already gives sentence length and tree depth no weight (`experiments/2026-10-21-calibration-es`). Dropping word length still raises the correlation, to 0.36, and now costs the Cuban texts 0.02.
+2. **The syntactic ranking still costs nothing in Spanish:** 0.43 / 0.42 with and without sentence length.
+3. **Residualizing still empties the syntactic dimension,** from 0.43 to 0.27 on StoryWeaver.
+4. The Spanish correlation stays below 0.5, at 0.34, and 0.21 within a level. The decision below does not change.
 
 ## Decision
 
