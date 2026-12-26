@@ -33,4 +33,5 @@ def test_features_lists_the_registry(capsys):
     assert main(["features"]) == 0
     lines = capsys.readouterr().out.splitlines()
     assert any(l.startswith("crawford\tsurface\tes\t") for l in lines)
-    assert len(lines) == 18
+    assert any(l.startswith("null_subject_share\tsyntax\tes\t") for l in lines)
+    assert len(lines) == 19
