@@ -43,6 +43,6 @@ def test_load_names_the_command_when_missing(tmp_path, monkeypatch):
 def test_load_reads_the_cache(tmp_path, monkeypatch):
     monkeypatch.setenv("ANAGNOSIS_CACHE", str(tmp_path))
     norms.load.cache_clear()
-    (tmp_path / "aoa-es.tsv").write_text("perro\t2.58\n")
+    (tmp_path / "aoa-es.tsv").write_text("perro\t2.58\n", encoding="utf-8")
     assert norms.load("es") == {"perro": 2.58}
     norms.load.cache_clear()

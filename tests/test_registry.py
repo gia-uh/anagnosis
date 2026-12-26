@@ -7,7 +7,7 @@ BIB = Path(__file__).parent.parent / "research" / "references.bib"
 
 
 def test_every_feature_source_is_in_the_bibliography():
-    keys = set(re.findall(r"@\w+\{([^,]+),", BIB.read_text()))
+    keys = set(re.findall(r"@\w+\{([^,]+),", BIB.read_text(encoding="utf-8")))
     cited = {k for e in ALL for f in e.features for k in f.source.split(";") if k != "anagnosis"}
     assert cited <= keys, cited - keys
 
