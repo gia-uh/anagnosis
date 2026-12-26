@@ -59,6 +59,35 @@ def test_clauses_counted(tiny_norms):
     assert r["clauses_per_sentence"] == 2  # advcl "volvió", acl "comían"
 
 
+def test_null_subjects_by_hand(tiny_norms):
+    # The issue's example: "Después la perdió" leaves its subject out; "Juan" is written.
+    assert doc_row("Juan le dio la pelota a Pedro. Después la perdió.", "es")["null_subject_share"] == 0.5
+
+
+@pytest.mark.parametrize("text", [
+    "Llovía mucho.",              # weather verb, no referent
+    "No estoy contenta.",         # 1st person, read from the ending
+    "Te distraes demasiado.",     # 2nd person, read from the ending
+    "Déjame buscar mi caja de cositas.",  # imperative with an attached clitic
+    "Así es.",                    # ser with no referent
+    "Todos lo vieron.",           # overt subject the model leaves unattached
+])
+def test_null_subjects_not_counted(tiny_norms, text):
+    assert doc_row(text, "es")["null_subject_share"] == 0
+
+
+@pytest.mark.parametrize("text", [
+    "Luego vio camellos.",        # one-syllable preterite: 3rd person, not 1st
+    "¿Dónde vivía?",              # a question word is not a written subject
+])
+def test_null_subjects_counted(tiny_norms, text):
+    assert doc_row(text, "es")["null_subject_share"] == 1
+
+
+def test_null_subjects_spanish_only(tiny_norms):
+    assert "null_subject_share" not in doc_row("Then he lost it.", "en")
+
+
 EASY = {
     "es": "El perro come pan. El perro juega. Luego el perro duerme en casa.",
     "en": "The dog eats bread. The dog plays. Then the dog sleeps at home.",
