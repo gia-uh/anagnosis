@@ -1,19 +1,44 @@
 {
-  "corpus": "es-storyweaver",
-  "levels": [
-    "level1",
-    "level2",
-    "level3",
-    "level4"
-  ],
-  "n": {
-    "level1": 457,
-    "level2": 398,
-    "level3": 250,
-    "level4": 182
+  "es-storyweaver": {
+    "levels": [
+      "level5",
+      "level1",
+      "level2",
+      "level3",
+      "level4"
+    ],
+    "n": {
+      "level5": 96,
+      "level1": 457,
+      "level2": 398,
+      "level3": 250,
+      "level4": 182
+    },
+    "spearman_with_level": {
+      "package (words per sentence)": 0.31,
+      "literal 1959 (sentences per 100 words)": 0.05
+    }
   },
-  "spearman_with_level": {
-    "package (words per sentence)": 0.37,
-    "literal 1959 (sentences per 100 words)": 0.08
+  "es-cuba-grades": {
+    "levels": [
+      "grade3",
+      "grade4",
+      "grade5",
+      "grade6",
+      "grade7",
+      "grade8"
+    ],
+    "n": {
+      "grade3": 5,
+      "grade4": 3,
+      "grade5": 3,
+      "grade6": 9,
+      "grade7": 0,
+      "grade8": 3
+    },
+    "spearman_with_level": {
+      "package (words per sentence)": 0.11,
+      "literal 1959 (sentences per 100 words)": 0.05
+    }
   }
 }
