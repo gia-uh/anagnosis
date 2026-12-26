@@ -1,0 +1,19 @@
+{
+  "corpus": "es-storyweaver",
+  "levels": [
+    "level1",
+    "level2",
+    "level3",
+    "level4"
+  ],
+  "n": {
+    "level1": 457,
+    "level2": 398,
+    "level3": 250,
+    "level4": 182
+  },
+  "spearman_with_level": {
+    "package (words per sentence)": 0.37,
+    "literal 1959 (sentences per 100 words)": 0.08
+  }
+}

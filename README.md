@@ -12,7 +12,7 @@ A book declares its target band, for example "readable alone between 8 and 10 ye
 
 ## Status
 
-A research project in its first weeks. The package measures surface, vocabulary and syntax features; nothing is calibrated yet. `experiments/2026-10-21-baseline/` holds the first prototype and its measurements on eight books.
+A research project. The package measures surface, vocabulary and syntax features. Two scales, lexical and syntactic, are fitted on four openly licensed graded corpora (two English, two Spanish); `reports/2026-10-21-scales-vs-formulas/` compares them with the classic formulas. Mapping the scales to reading ages does not work yet on these corpora. `experiments/2026-10-21-baseline/` holds the first prototype and its measurements on eight books.
 
 ## Use
 
@@ -39,7 +39,7 @@ Six dimensions, kept orthogonal, and an age range derived from them. The design 
 | Structure | how much the reader must track per scene: characters, viewpoints, time order, parallel threads, nested mental states; organization in expository text | GLiNER, rules over the parse, Laya, an LLM judge |
 | Implicit meaning (candidate) | how much meaning is left to infer: theme, irony, figurative language, ambiguity | Laya and an LLM judge |
 
-The age range is the 10th to 90th percentile of per-sentence ages. Only the first two dimensions exist so far, as features in the baseline experiment, and nothing is calibrated yet.
+The age range is the 10th to 90th percentile of per-sentence ages. Only the first two dimensions exist so far; both are fitted, see Status.
 
 ## References
 
@@ -54,4 +54,4 @@ The age range is the 10th to 90th percentile of per-sentence ages. Only the firs
 
 ## License
 
-Code under MIT. Corpora under CC BY 4.0; a corpus enters the repo only if its own license is CC BY or public domain. The age-of-acquisition norms are not redistributed here. `experiments/2026-10-21-baseline/fetch_norms.py` downloads them from the publisher.
+Code under MIT. Corpora under CC BY 4.0; a corpus enters the repo only if its own license is CC BY or public domain. The age-of-acquisition norms are not redistributed here. `anagnosis fetch-norms` downloads them from the publisher.
