@@ -27,7 +27,7 @@ About two minutes per language. `results-en.json` and `results-es.json` have eve
 
 ## Results
 
-Spanish numbers rerun on 2026-12-10 after #8, with StoryWeaver's level 5 ordered first, as the easiest; the numbers from before are in the git history.
+Spanish numbers rerun on 2026-12-10 after #8, with StoryWeaver's level 5 ordered first, as the easiest, and on 2026-12-13 after #9, with the Cuban poems parsed by stanza instead of by line; the numbers from before are in the git history.
 
 Correlation of the two scores, and their rank correlation (Spearman) with the label. English columns are readers / years; Spanish are StoryWeaver / Cuban grades.
 
@@ -41,11 +41,11 @@ Correlation of the two scores, and their rank correlation (Spearman) with the la
 
 | Spanish | lexical~syntactic | within level | lexical | syntactic |
 |---|---|---|---|---|
-| baseline | 0.34 | 0.21 | 0.50 / 0.39 | 0.43 / 0.42 |
-| lexical without word length | 0.36 | 0.23 | 0.50 / 0.37 | 0.43 / 0.42 |
-| syntactic without sentence length | **0.34** | 0.21 | 0.50 / 0.39 | 0.43 / 0.42 |
-| both dropped | 0.35 | 0.23 | 0.50 / 0.37 | 0.43 / 0.42 |
-| residualized | -0.01 | -0.13 | 0.50 / 0.39 | 0.27 / 0.25 |
+| baseline | 0.35 | 0.22 | 0.50 / 0.42 | 0.43 / 0.08 |
+| lexical without word length | 0.37 | 0.24 | 0.50 / 0.40 | 0.43 / 0.08 |
+| syntactic without sentence length | **0.35** | 0.22 | 0.50 / 0.42 | 0.43 / 0.08 |
+| both dropped | 0.36 | 0.24 | 0.50 / 0.40 | 0.43 / 0.08 |
+| residualized | -0.01 | -0.14 | 0.50 / 0.42 | 0.26 / -0.02 |
 
 ## What it showed
 
@@ -62,6 +62,13 @@ The points above were written with StoryWeaver's level 5 ordered last. With it f
 2. **The syntactic ranking still costs nothing in Spanish:** 0.43 / 0.42 with and without sentence length.
 3. **Residualizing still empties the syntactic dimension,** from 0.43 to 0.27 on StoryWeaver.
 4. The Spanish correlation stays below 0.5, at 0.34, and 0.21 within a level. The decision below does not change.
+
+## After #9 (2026-12-13)
+
+The Cuban poems were parsed one line at a time, so each line of verse counted as a sentence. With each stanza parsed whole:
+
+1. **The correlation between the dimensions barely moves:** 0.35 in Spanish, 0.22 within a level.
+2. **Syntactic ranks the Cuban texts at 0.08 in every variant,** so in Spanish "costs nothing" now rests on StoryWeaver alone. The decision below does not change.
 
 ## Decision
 

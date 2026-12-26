@@ -44,6 +44,13 @@ bibliography:
 > - **Cuban texts:** lexical 0.46 → 0.39, now 0.04 behind Fernández Huerta [−0.63, 0.60], so the lexical scale is no longer ahead everywhere. Both dimensions 0.68 → 0.66. The intervals still span most of the scale.
 > - **Story length** ranks StoryWeaver at 0.82 instead of 0.50, above every score: the levels are even more a length grade than the Limitations say.
 > - **Other Spanish numbers:** transfer 0.40 and 0.38 (were 0.32 and 0.45); refitted formula inputs 0.33 on StoryWeaver (was 0.30); lexical correlates 0.47 with them (was 0.63) and 0.34 with syntactic (was 0.27), still below 0.5; Cuban age 1.41 years off against 1.30 for a constant (was 1.34).
+>
+> **Note added on 2026-12-13, after issue #9.** The Cuban poems were parsed one line at a time, so each line of verse counted as a sentence, and grades 3 and 4 hold only poems. With each stanza parsed whole, the Cuban column of Table 2 reads, against the numbers printed below:
+>
+> - **Sentence measures collapse:** syntactic 0.36 → 0.08, formula inputs refitted 0.50 → 0.07, Fernández Huerta 0.43 → 0.11, Szigriszt-Pazos 0.43 → 0.13, Crawford 0.41 → 0.16.
+> - **Lexical holds,** 0.46 → 0.42 (0.39 after #8 alone), and is now the only score that ranks the Cuban texts, +0.26 over Crawford [−0.36, 0.84].
+> - **Both dimensions** 0.68 → 0.25: the number the Limitations call the least reliable came from that segmentation.
+> - **Other Spanish numbers:** transfer 0.41 and 0.42; lexical correlates 0.49 with the refitted formula inputs and 0.35 with syntactic; Cuban age 1.37 years off against 1.30 for a constant. StoryWeaver held out does not change.
 
 # Question
 

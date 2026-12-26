@@ -9,17 +9,17 @@
   },
   "lexical": {
     "weights_per_sd": {
-      "aoa_mean": 0.17905219853893725,
-      "aoa_p90": 0.8533460095469949,
+      "aoa_mean": 0.17476139227864074,
+      "aoa_p90": 0.8587188788135046,
       "aoa_late_share": 0.0,
       "rare_word_share": 0.0,
       "letters_per_word": 0.0,
-      "syllables_per_word": 0.08363854947294153,
+      "syllables_per_word": 0.08459124403267565,
       "long_word_share": 0.0
     },
     "age_map": {
-      "slope": 0.7189402136201946,
-      "intercept": 10.365129293931712,
+      "slope": 0.7639659009368648,
+      "intercept": 10.375560176595107,
       "valid": [
         8.5,
         13.5
@@ -27,31 +27,31 @@
     },
     "held_out": {
       "es-storyweaver": {
-        "spearman": 0.5049152493108207,
+        "spearman": 0.5047070672548394,
         "within_one": 0.8532176428054953
       },
       "es-cuba-grades": {
-        "spearman": 0.3863310943596253,
-        "within_one": 0.5217391304347826,
-        "age_mae": 1.4082805169919532,
+        "spearman": 0.42434771800671617,
+        "within_one": 0.5652173913043478,
+        "age_mae": 1.365604048233402,
         "age_mae_constant": 1.3043478260869565
       }
     },
     "leave_one_corpus_out": {
-      "es-storyweaver": 0.40306260025698093,
-      "es-cuba-grades": 0.38016623647090797
+      "es-storyweaver": 0.4077258515203257,
+      "es-cuba-grades": 0.41818286011799877
     }
   },
   "syntactic": {
     "weights_per_sd": {
       "words_per_sentence": 0.0,
       "clauses_per_sentence": 0.0,
-      "mean_dependency_distance": 0.8974680787095405,
+      "mean_dependency_distance": 0.9046957980117192,
       "mean_tree_depth": 0.0
     },
     "age_map": {
-      "slope": 0.38270606439415894,
-      "intercept": 10.483395454510129,
+      "slope": 0.022389105868308893,
+      "intercept": 10.670030623810526,
       "valid": [
         8.5,
         13.5
@@ -59,19 +59,19 @@
     },
     "held_out": {
       "es-storyweaver": {
-        "spearman": 0.43191525018599886,
-        "within_one": 0.8250180766449747
+        "spearman": 0.4321691784511726,
+        "within_one": 0.8257411424439624
       },
       "es-cuba-grades": {
-        "spearman": 0.4212652890623575,
-        "within_one": 0.6956521739130435,
-        "age_mae": 1.1797446207218698,
+        "spearman": 0.0791156762385403,
+        "within_one": 0.5217391304347826,
+        "age_mae": 1.4180801245166534,
         "age_mae_constant": 1.3043478260869565
       }
     },
     "leave_one_corpus_out": {
-      "es-storyweaver": 0.4301579052204002,
-      "es-cuba-grades": 0.41510043117364
+      "es-storyweaver": 0.350616891252725,
+      "es-cuba-grades": 0.13151696829263843
     }
   },
   "majority_within_one": {
@@ -81,24 +81,24 @@
   "formulas": {
     "fernandez_huerta": {
       "es-storyweaver": -0.3124381972613925,
-      "es-cuba-grades": -0.4264026706362886
+      "es-cuba-grades": -0.11404987094127239
     },
     "szigriszt_pazos": {
       "es-storyweaver": -0.31168045227079894,
-      "es-cuba-grades": -0.4264026706362886
+      "es-cuba-grades": -0.12946201566306595
     },
     "crawford": {
       "es-storyweaver": 0.36743525944602257,
-      "es-cuba-grades": 0.4130454785440676
+      "es-cuba-grades": 0.16439621036579805
     }
   },
   "correlation": {
-    "lexical~syntactic": 0.35113419408620444,
-    "lexical~fernandez_huerta": -0.47209850910030315,
-    "syntactic~fernandez_huerta": -0.3099266634483552,
-    "lexical~szigriszt_pazos": -0.46985491568280646,
-    "syntactic~szigriszt_pazos": -0.2957447250075071,
-    "lexical~crawford": 0.3854771208743624,
-    "syntactic~crawford": 0.6292847303406449
+    "lexical~syntactic": 0.3566258119835683,
+    "lexical~fernandez_huerta": -0.4840269983632641,
+    "syntactic~fernandez_huerta": -0.3080665422549861,
+    "lexical~szigriszt_pazos": -0.48150201504718726,
+    "syntactic~szigriszt_pazos": -0.2925094512147749,
+    "lexical~crawford": 0.3958160122297214,
+    "syntactic~crawford": 0.6221116046195121
   }
 }

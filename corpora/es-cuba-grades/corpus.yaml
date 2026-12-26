@@ -7,5 +7,8 @@ label:
   type: ordinal
   # The earliest grade whose textbook includes the text. Cuban grade 1 starts at age 6,
   # so age is grade + 5.5. The grade says where a text is read, not how hard it is.
+  # The 23 texts are uneven: grade 3 has 5, grade 4 has 3, grade 5 has 3, grade 6 has 9,
+  # grade 7 none and grade 8 has 3. Every text in grades 3 and 4 is verse, so in this
+  # corpus the low grades and verse go together.
   levels: [grade3, grade4, grade5, grade6, grade7, grade8]
   ages: [8.5, 9.5, 10.5, 11.5, 12.5, 13.5]

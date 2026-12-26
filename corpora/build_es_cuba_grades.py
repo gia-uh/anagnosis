@@ -46,12 +46,31 @@ def fold(s: str) -> str:
     return " ".join(re.sub(r"[^a-zñ ]+", " ", "".join(c for c in s if not unicodedata.combining(c))).split())
 
 
+def drop_div(raw: str, marker: str) -> str:
+    """Remove the div whose opening tag holds marker, with the divs nested in it."""
+    i = raw.find(marker)
+    if i < 0:
+        return raw
+    start, depth = raw.rfind("<div", 0, i), 0
+    for m in re.finditer(r"<(/?)div\b", raw[start:]):
+        depth += -1 if m.group(1) else 1
+        if depth == 0:
+            return raw[:start] + raw[raw.index(">", start + m.end()) + 1:]
+    return raw
+
+
 def page_text(cache: Path, title: str) -> str:
     raw = api(cache, action="parse", page=title, prop="text", redirects=1)["parse"]["text"]["*"]
+    # The header (title, author, "metadatos", "Descargar como") nests divs, which the
+    # pattern below would cut at the first </div>.
+    raw = drop_div(raw, 'id="headertemplate"')
     raw = re.sub(r'<(div|table|span) [^>]*class="[^"]*(header|noprint|ws-noexport|reference|pagenum|mw-editsection)'
                  r'[^"]*"[^>]*>.*?</\1>', "", raw, flags=re.S)
     raw = re.sub(r"<sup.*?</sup>|<style.*?</style>", "", raw, flags=re.S)
-    raw = re.sub(r"<br\s*/?>", "\n", raw)
+    # Each verse line ends in <br /> and a newline; counting both put a blank line between
+    # lines, so every line became a paragraph. Stanzas are separated by an empty <br />.
+    raw = re.sub(r"<br\s*/?>\n?", "\n", raw)
+    raw = re.sub(r"(?m)[ \t]+\d{1,2} ?[A-Z]$", "", raw)  # metre marks such as "11 A", "11B"
     raw = re.sub(r"</(p|div|h\d|li|dd|tr)>", "\n\n", raw)
     text = html.unescape(re.sub(r"<[^>]+>", "", raw))
     return "\n\n".join(" ".join(p.split()) if "\n" not in p.strip() else "\n".join(l.strip() for l in p.strip().splitlines())
