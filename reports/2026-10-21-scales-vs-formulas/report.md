@@ -51,6 +51,8 @@ bibliography:
 > - **Lexical holds,** 0.46 → 0.42 (0.39 after #8 alone), and is now the only score that ranks the Cuban texts, +0.26 over Crawford [−0.36, 0.84].
 > - **Both dimensions** 0.68 → 0.25: the number the Limitations call the least reliable came from that segmentation.
 > - **Other Spanish numbers:** transfer 0.41 and 0.42; lexical correlates 0.49 with the refitted formula inputs and 0.35 with syntactic; Cuban age 1.37 years off against 1.30 for a constant. StoryWeaver held out does not change.
+>
+> **Note added on 2026-12-30, after issue #15.** `experiments/2026-12-30-baselines-and-intervals` adds three checks this report lacks: long-word share as a baseline, the scales between neighbouring levels, and the overlap of the Spanish formulas. It also corrects the previous note: long-word share alone ranks the Cuban texts at 0.52, so lexical is the only one of the scores compared here that ranks them, not the only measure.
 
 # Question
 
