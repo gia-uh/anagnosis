@@ -32,7 +32,7 @@ def test_a_card_shows_evidence_gaps_and_numbers(capsys):
     assert main(["features", "rare_word_share"]) == 0
     out = capsys.readouterr().out
     assert "Source: speer2022" in out and "(chen2016, p. 88)" in out and "What is missing:" in out
-    assert re.search(r"es-storyweaver +0\.03 \[-0\.02, 0\.09\] +0\.000 \[0\.000, 0\.000\]", out)
+    assert re.search(r"es-storyweaver +0\.03 \[-0\.02, 0\.09\] +0\.04 \[-0\.02, 0\.09\] +0\.000 \[0\.000, 0\.000\]", out)
     assert "A weight of 0 means" in out and "-0.000" not in out
 
 
