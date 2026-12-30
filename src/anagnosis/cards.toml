@@ -34,7 +34,7 @@ finding = "The mean of the same norms predicts how readable teachers judged 4,72
 
 [rare_word_share]
 origin = "A software library that supplies the word frequencies. The cut at Zipf 4 is our own choice."
-missing = "It counts every occurrence of a word, as the mean that fails in Chen and Meurers does; a count of distinct words is not tested here. On its own it does not rank the Spanish texts."
+missing = "On its own it does not rank the Spanish texts: the rare words found in most stories are verbs and animals learned early (gritó, corrió, pájaro, elefante), uncommon only in texts for adults. Counting each distinct word once, as in Chen and Meurers, seems to help, but on StoryWeaver the gain is text length (experiments/2026-12-30-distinct-rare-words)."
 [[rare_word_share.evidence]]
 key = "chen2016"
 page = "88"
@@ -100,7 +100,7 @@ finding = "Reported by Fernández Vivanco and Sanfilippo: López Rodríguez (198
 
 [clauses_per_sentence]
 origin = "Our own definition; it cites no reference."
-missing = "No study found that supports it in Spanish, and Štajner and Saggion point the other way. It grows with sentence length: Spearman 0.80 to 0.87 with words per sentence on the four corpora."
+missing = "No study found that supports it in Spanish, and Štajner and Saggion point the other way. It grows with sentence length: Spearman 0.80 to 0.87 with words per sentence on the four corpora. At equal text length it does not rank the StoryWeaver levels."
 [[clauses_per_sentence.evidence]]
 key = "vajjala2012"
 page = "169"
@@ -119,7 +119,7 @@ finding = "Against: news simplified by editors has 54% more subordinating conjun
 
 [mean_dependency_distance]
 origin = "A paper that proposes it as a measure of comprehension difficulty. We have not been able to read the original."
-missing = "No study found that tests it on graded texts in English or Spanish. It grows with sentence length: Spearman 0.78 to 0.86 with words per sentence on the four corpora, so part of what it adds may be length."
+missing = "No study found that tests it on graded texts in English or Spanish. It grows with sentence length: Spearman 0.78 to 0.86 with words per sentence on the four corpora, so part of what it adds may be length. At equal text length it does not rank the StoryWeaver levels."
 [[mean_dependency_distance.evidence]]
 key = "dellorletta2014"
 page = "166"

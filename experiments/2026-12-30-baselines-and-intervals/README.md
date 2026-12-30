@@ -105,3 +105,7 @@ Fernández Huerta follows syllables per word (0.90, against 0.45 with words per 
 4. **Text length tells neighbouring StoryWeaver levels apart better than anything else** (80% of pairs). Its levels are largely a length grade at every step, not only between the extremes.
 5. **The English corpora cannot settle the question.** With one to four books a level, a band compares a few books, not two levels; the order reverses between the sixth and seventh readers, one book each.
 6. **Fernández Huerta and Szigriszt-Pazos are one baseline, not two.** Crawford is a different one.
+
+## After #27
+
+On StoryWeaver the lead of the lexical scale over long-word share, +0.19 above, is 0.047 [-0.004, 0.097] once the number of words is held constant, so it can no longer be told from zero there. On the readers and the years it does not change (0.06 [0.01, 0.11] and 0.13 [0.04, 0.19]). See `experiments/2026-12-30-distinct-rare-words`.

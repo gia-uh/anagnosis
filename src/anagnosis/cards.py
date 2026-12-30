@@ -44,14 +44,17 @@ def _numbers(name: str) -> list[str]:
     if not any(v["weight"].values()):
         lines.append(_wrap("A weight of 0 means that the fit found nothing in it that the other features of the scale do "
                            "not already give. It may still rank the texts alone, as shown below."))
-    lines += ["", f"{'Spearman with the level [95%]':<32}{'alone':<24}{'change in the scale without it'}"]
+    lines += ["", f"{'Spearman with level':<22}{'alone [95%]':<22}{'at equal text length':<22}{'change in scale without it'}"]
     for corpus, c in v["corpora"].items():
-        lines.append(f"  {corpus:<30}{_interval(c['alone'], 2):<24}{_interval(c['scale_change_without_it'], 3)}")
+        lines.append(f"  {corpus:<20}{_interval(c['alone'], 2):<22}{_interval(c['alone_at_equal_length'], 2):<22}"
+                     f"{_interval(c['scale_change_without_it'], 3)}")
+    lines.append(_wrap("At equal text length: with the number of words held constant. Where levels are mostly a matter of "
+                       "length, as in es-storyweaver, the value alone is partly length."))
     lines += ["", "Median by level, easiest first"]
     for corpus, c in v["corpora"].items():
         medians = [f"{level}: {m:.2f}" for level, m in c["median_by_level"].items()]
-        for i in range(0, len(medians), 4):
-            lines.append(f"  {corpus if i == 0 else '':<30}{'  '.join(medians[i:i + 4])}")
+        for i in range(0, len(medians), 5):
+            lines.append(f"  {corpus if i == 0 else '':<20}{'  '.join(medians[i:i + 5])}")
     return lines + ["", f"Numbers from {values()['experiment']}"]
 
 

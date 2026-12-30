@@ -24,7 +24,7 @@ anagnosis measure ch01.md --lang es --level sentence --format jsonl
 anagnosis measure chapters/*.md --lang es --exclude-heading 'Para padres' --summary
 ```
 
-Each row carries the unit's character offsets into the source file. Markdown markup is masked, not deleted, so the offsets point at the original text. `--exclude-heading` drops the section under a matching heading. `anagnosis features` lists every feature with its family, languages, levels, source key in `research/references.bib` and definition. `anagnosis features aoa_p90` prints the card of a scored feature: the evidence that it tracks reading difficulty, what is missing, its values on the four corpora and what its scale loses without it.
+Each row carries the unit's character offsets into the source file. Markdown markup is masked, not deleted, so the offsets point at the original text. `--exclude-heading` drops the section under a matching heading. `anagnosis features` lists every feature with its family, languages, levels, source key in `research/references.bib` and definition. `anagnosis features aoa_p90` prints the card of a scored feature: the evidence that it tracks reading difficulty, what is missing, its values on the four corpora, also at equal text length, and what its scale loses without it.
 
 ## Dimensions
 

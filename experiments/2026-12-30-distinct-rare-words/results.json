@@ -1,0 +1,1613 @@
+{
+  "sample": 20,
+  "steps": 1000,
+  "corpora": {
+    "en-school-readers": {
+      "texts": 642,
+      "books": 17,
+      "best_formula": "flesch_reading_ease",
+      "median_words_by_level": {
+        "first": 206.5,
+        "second": 214.5,
+        "third": 219.5,
+        "fourth": 222.5,
+        "fifth": 225.0,
+        "sixth": 249.5,
+        "seventh": 238.5
+      },
+      "length_with_level": 0.3509,
+      "scores": {
+        "share, every occurrence": {
+          "alone": {
+            "value": 0.4709,
+            "ci95": [
+              0.2602,
+              0.6092
+            ]
+          },
+          "equal_length": {
+            "value": 0.4341,
+            "ci95": [
+              0.2365,
+              0.5613
+            ]
+          },
+          "within_strata": 0.4196
+        },
+        "share, distinct words": {
+          "alone": {
+            "value": 0.5389,
+            "ci95": [
+              0.3247,
+              0.6787
+            ]
+          },
+          "equal_length": {
+            "value": 0.4871,
+            "ci95": [
+              0.2929,
+              0.62
+            ]
+          },
+          "within_strata": 0.4722
+        },
+        "share, distinct words in equal samples": {
+          "alone": {
+            "value": 0.4852,
+            "ci95": [
+              0.2729,
+              0.6261
+            ]
+          },
+          "equal_length": {
+            "value": 0.4467,
+            "ci95": [
+              0.2507,
+              0.5761
+            ]
+          },
+          "within_strata": 0.4376
+        },
+        "mean frequency, every occurrence": {
+          "alone": {
+            "value": 0.4263,
+            "ci95": [
+              0.2001,
+              0.5926
+            ]
+          },
+          "equal_length": {
+            "value": 0.3982,
+            "ci95": [
+              0.1887,
+              0.5438
+            ]
+          },
+          "within_strata": 0.4093
+        },
+        "mean frequency, distinct words": {
+          "alone": {
+            "value": 0.5688,
+            "ci95": [
+              0.3451,
+              0.7179
+            ]
+          },
+          "equal_length": {
+            "value": 0.5101,
+            "ci95": [
+              0.2991,
+              0.658
+            ]
+          },
+          "within_strata": 0.5064
+        },
+        "mean frequency, distinct words in equal samples": {
+          "alone": {
+            "value": 0.4541,
+            "ci95": [
+              0.2163,
+              0.6232
+            ]
+          },
+          "equal_length": {
+            "value": 0.4256,
+            "ci95": [
+              0.2093,
+              0.5804
+            ]
+          },
+          "within_strata": 0.4312
+        },
+        "share, distinct words, cut 3.0": {
+          "alone": {
+            "value": 0.4698,
+            "ci95": [
+              0.2684,
+              0.612
+            ]
+          },
+          "equal_length": {
+            "value": 0.4203,
+            "ci95": [
+              0.2395,
+              0.5515
+            ]
+          },
+          "within_strata": 0.4082
+        },
+        "share, distinct words, cut 3.5": {
+          "alone": {
+            "value": 0.5268,
+            "ci95": [
+              0.3088,
+              0.6765
+            ]
+          },
+          "equal_length": {
+            "value": 0.4721,
+            "ci95": [
+              0.2783,
+              0.6074
+            ]
+          },
+          "within_strata": 0.4567
+        },
+        "share, distinct words, cut 4.0": {
+          "alone": {
+            "value": 0.5389,
+            "ci95": [
+              0.3247,
+              0.6787
+            ]
+          },
+          "equal_length": {
+            "value": 0.4871,
+            "ci95": [
+              0.2929,
+              0.62
+            ]
+          },
+          "within_strata": 0.4722
+        },
+        "share, distinct words, cut 4.5": {
+          "alone": {
+            "value": 0.5604,
+            "ci95": [
+              0.3356,
+              0.7037
+            ]
+          },
+          "equal_length": {
+            "value": 0.5131,
+            "ci95": [
+              0.3064,
+              0.6546
+            ]
+          },
+          "within_strata": 0.5014
+        },
+        "share, distinct words, cut 5.0": {
+          "alone": {
+            "value": 0.5366,
+            "ci95": [
+              0.3182,
+              0.6847
+            ]
+          },
+          "equal_length": {
+            "value": 0.4853,
+            "ci95": [
+              0.2819,
+              0.6282
+            ]
+          },
+          "within_strata": 0.473
+        },
+        "lexical": {
+          "alone": {
+            "value": 0.6614,
+            "ci95": [
+              0.4134,
+              0.8231
+            ]
+          },
+          "equal_length": {
+            "value": 0.6114,
+            "ci95": [
+              0.3735,
+              0.7779
+            ]
+          },
+          "within_strata": 0.5986
+        },
+        "lexical with distinct words": {
+          "alone": {
+            "value": 0.6583,
+            "ci95": [
+              0.4073,
+              0.8206
+            ]
+          },
+          "equal_length": {
+            "value": 0.6078,
+            "ci95": [
+              0.3654,
+              0.7759
+            ]
+          },
+          "within_strata": 0.5941
+        },
+        "syntactic": {
+          "alone": {
+            "value": 0.3747,
+            "ci95": [
+              0.0566,
+              0.6039
+            ]
+          },
+          "equal_length": {
+            "value": 0.2933,
+            "ci95": [
+              -0.0112,
+              0.5306
+            ]
+          },
+          "within_strata": 0.2812
+        },
+        "long-word share": {
+          "alone": {
+            "value": 0.5988,
+            "ci95": [
+              0.3496,
+              0.7708
+            ]
+          },
+          "equal_length": {
+            "value": 0.5467,
+            "ci95": [
+              0.3094,
+              0.7208
+            ]
+          },
+          "within_strata": 0.5548
+        },
+        "flesch_kincaid_grade": {
+          "alone": {
+            "value": 0.5253,
+            "ci95": [
+              0.2064,
+              0.7499
+            ]
+          },
+          "equal_length": {
+            "value": 0.4586,
+            "ci95": [
+              0.1491,
+              0.7007
+            ]
+          },
+          "within_strata": 0.4528
+        },
+        "flesch_reading_ease": {
+          "alone": {
+            "value": 0.5639,
+            "ci95": [
+              0.259,
+              0.7685
+            ]
+          },
+          "equal_length": {
+            "value": 0.502,
+            "ci95": [
+              0.2059,
+              0.7229
+            ]
+          },
+          "within_strata": 0.4989
+        }
+      },
+      "differences": {
+        "share, distinct words minus share, every occurrence": {
+          "alone": {
+            "value": 0.068,
+            "ci95": [
+              0.0389,
+              0.0994
+            ]
+          },
+          "equal_length": {
+            "value": 0.0531,
+            "ci95": [
+              0.0254,
+              0.082
+            ]
+          }
+        },
+        "lexical minus long-word share": {
+          "alone": {
+            "value": 0.0627,
+            "ci95": [
+              0.0095,
+              0.1134
+            ]
+          },
+          "equal_length": {
+            "value": 0.0647,
+            "ci95": [
+              0.0087,
+              0.1149
+            ]
+          }
+        },
+        "lexical minus flesch_reading_ease": {
+          "alone": {
+            "value": 0.0975,
+            "ci95": [
+              0.0043,
+              0.1939
+            ]
+          },
+          "equal_length": {
+            "value": 0.1094,
+            "ci95": [
+              0.0013,
+              0.2164
+            ]
+          }
+        }
+      },
+      "commonest_rare_words": {
+        "words": [
+          "n't",
+          "merry",
+          "fond",
+          "exclaimed",
+          "mamma",
+          "scarcely",
+          "shining",
+          "brook",
+          "hid",
+          "softly",
+          "delight",
+          "pond",
+          "midst",
+          "sorrow",
+          "barn",
+          "lad",
+          "frightened",
+          "crept",
+          "shone",
+          "tis",
+          "skies",
+          "arose",
+          "rushed",
+          "alas",
+          "supper",
+          "smiled",
+          "meadow",
+          "vain",
+          "swiftly",
+          "morrow"
+        ],
+        "of": 100,
+        "in_norms": 86,
+        "median_age": 6.58,
+        "learned_before_7": 48,
+        "median_age_of_the_norms": 11.17
+      }
+    },
+    "en-school-years": {
+      "texts": 258,
+      "books": 7,
+      "best_formula": "flesch_reading_ease",
+      "median_words_by_level": {
+        "year1": 228.0,
+        "year3": 213.0,
+        "year4": 223.0,
+        "year5": 224.5
+      },
+      "length_with_level": 0.1435,
+      "scores": {
+        "share, every occurrence": {
+          "alone": {
+            "value": 0.3007,
+            "ci95": [
+              0.0473,
+              0.57
+            ]
+          },
+          "equal_length": {
+            "value": 0.2947,
+            "ci95": [
+              0.0288,
+              0.5674
+            ]
+          },
+          "within_strata": 0.3007
+        },
+        "share, distinct words": {
+          "alone": {
+            "value": 0.3627,
+            "ci95": [
+              0.0378,
+              0.6383
+            ]
+          },
+          "equal_length": {
+            "value": 0.3451,
+            "ci95": [
+              0.0044,
+              0.6416
+            ]
+          },
+          "within_strata": 0.3466
+        },
+        "share, distinct words in equal samples": {
+          "alone": {
+            "value": 0.3136,
+            "ci95": [
+              0.0303,
+              0.5916
+            ]
+          },
+          "equal_length": {
+            "value": 0.3056,
+            "ci95": [
+              0.0149,
+              0.5903
+            ]
+          },
+          "within_strata": 0.295
+        },
+        "mean frequency, every occurrence": {
+          "alone": {
+            "value": 0.2282,
+            "ci95": [
+              -0.0226,
+              0.4938
+            ]
+          },
+          "equal_length": {
+            "value": 0.2322,
+            "ci95": [
+              -0.0197,
+              0.4916
+            ]
+          },
+          "within_strata": 0.2397
+        },
+        "mean frequency, distinct words": {
+          "alone": {
+            "value": 0.3477,
+            "ci95": [
+              -0.0684,
+              0.6372
+            ]
+          },
+          "equal_length": {
+            "value": 0.3223,
+            "ci95": [
+              -0.1412,
+              0.6418
+            ]
+          },
+          "within_strata": 0.2701
+        },
+        "mean frequency, distinct words in equal samples": {
+          "alone": {
+            "value": 0.2676,
+            "ci95": [
+              -0.0747,
+              0.5503
+            ]
+          },
+          "equal_length": {
+            "value": 0.2621,
+            "ci95": [
+              -0.1053,
+              0.5488
+            ]
+          },
+          "within_strata": 0.2778
+        },
+        "share, distinct words, cut 3.0": {
+          "alone": {
+            "value": 0.2965,
+            "ci95": [
+              -0.0016,
+              0.5539
+            ]
+          },
+          "equal_length": {
+            "value": 0.2783,
+            "ci95": [
+              -0.0474,
+              0.5584
+            ]
+          },
+          "within_strata": 0.2883
+        },
+        "share, distinct words, cut 3.5": {
+          "alone": {
+            "value": 0.3653,
+            "ci95": [
+              0.0151,
+              0.663
+            ]
+          },
+          "equal_length": {
+            "value": 0.3521,
+            "ci95": [
+              -0.0112,
+              0.667
+            ]
+          },
+          "within_strata": 0.3367
+        },
+        "share, distinct words, cut 4.0": {
+          "alone": {
+            "value": 0.3627,
+            "ci95": [
+              0.0378,
+              0.6383
+            ]
+          },
+          "equal_length": {
+            "value": 0.3451,
+            "ci95": [
+              0.0044,
+              0.6416
+            ]
+          },
+          "within_strata": 0.3466
+        },
+        "share, distinct words, cut 4.5": {
+          "alone": {
+            "value": 0.3856,
+            "ci95": [
+              -0.0401,
+              0.6618
+            ]
+          },
+          "equal_length": {
+            "value": 0.367,
+            "ci95": [
+              -0.0883,
+              0.6601
+            ]
+          },
+          "within_strata": 0.3307
+        },
+        "share, distinct words, cut 5.0": {
+          "alone": {
+            "value": 0.2945,
+            "ci95": [
+              -0.109,
+              0.5576
+            ]
+          },
+          "equal_length": {
+            "value": 0.2706,
+            "ci95": [
+              -0.1653,
+              0.5648
+            ]
+          },
+          "within_strata": 0.255
+        },
+        "lexical": {
+          "alone": {
+            "value": 0.5551,
+            "ci95": [
+              0.1903,
+              0.7617
+            ]
+          },
+          "equal_length": {
+            "value": 0.5434,
+            "ci95": [
+              0.1768,
+              0.7614
+            ]
+          },
+          "within_strata": 0.4922
+        },
+        "lexical with distinct words": {
+          "alone": {
+            "value": 0.5519,
+            "ci95": [
+              0.1942,
+              0.7557
+            ]
+          },
+          "equal_length": {
+            "value": 0.5398,
+            "ci95": [
+              0.1828,
+              0.7559
+            ]
+          },
+          "within_strata": 0.4836
+        },
+        "syntactic": {
+          "alone": {
+            "value": 0.3549,
+            "ci95": [
+              -0.0704,
+              0.7083
+            ]
+          },
+          "equal_length": {
+            "value": 0.3286,
+            "ci95": [
+              -0.0894,
+              0.7
+            ]
+          },
+          "within_strata": 0.2242
+        },
+        "long-word share": {
+          "alone": {
+            "value": 0.4288,
+            "ci95": [
+              0.0577,
+              0.6565
+            ]
+          },
+          "equal_length": {
+            "value": 0.4146,
+            "ci95": [
+              0.0394,
+              0.6626
+            ]
+          },
+          "within_strata": 0.3354
+        },
+        "flesch_kincaid_grade": {
+          "alone": {
+            "value": 0.4865,
+            "ci95": [
+              0.0258,
+              0.7851
+            ]
+          },
+          "equal_length": {
+            "value": 0.4741,
+            "ci95": [
+              -0.0374,
+              0.7758
+            ]
+          },
+          "within_strata": 0.3579
+        },
+        "flesch_reading_ease": {
+          "alone": {
+            "value": 0.5073,
+            "ci95": [
+              0.0953,
+              0.7588
+            ]
+          },
+          "equal_length": {
+            "value": 0.4948,
+            "ci95": [
+              0.0699,
+              0.7511
+            ]
+          },
+          "within_strata": 0.4103
+        }
+      },
+      "differences": {
+        "share, distinct words minus share, every occurrence": {
+          "alone": {
+            "value": 0.0619,
+            "ci95": [
+              -0.0379,
+              0.1268
+            ]
+          },
+          "equal_length": {
+            "value": 0.0505,
+            "ci95": [
+              -0.0536,
+              0.1154
+            ]
+          }
+        },
+        "lexical minus long-word share": {
+          "alone": {
+            "value": 0.1263,
+            "ci95": [
+              0.0358,
+              0.181
+            ]
+          },
+          "equal_length": {
+            "value": 0.1287,
+            "ci95": [
+              0.0404,
+              0.1895
+            ]
+          }
+        },
+        "lexical minus flesch_reading_ease": {
+          "alone": {
+            "value": 0.0478,
+            "ci95": [
+              -0.1462,
+              0.2296
+            ]
+          },
+          "equal_length": {
+            "value": 0.0486,
+            "ci95": [
+              -0.1269,
+              0.2253
+            ]
+          }
+        }
+      },
+      "commonest_rare_words": {
+        "words": [
+          "n't",
+          "brook",
+          "nodding",
+          "marched",
+          "presently",
+          "mamma",
+          "wo",
+          "foe",
+          "shining",
+          "feathers",
+          "softly",
+          "merry",
+          "longed",
+          "loaf",
+          "splendid",
+          "bells",
+          "weeping",
+          "danced",
+          "fierce",
+          "wagon",
+          "apples",
+          "rested",
+          "queer",
+          "bark",
+          "madam",
+          "interrupting",
+          "shone",
+          "midst",
+          "artillery",
+          "federals"
+        ],
+        "of": 100,
+        "in_norms": 87,
+        "median_age": 6.47,
+        "learned_before_7": 55,
+        "median_age_of_the_norms": 11.17
+      }
+    },
+    "es-storyweaver": {
+      "texts": 1383,
+      "books": 1373,
+      "best_formula": "crawford",
+      "median_words_by_level": {
+        "level5": 49.5,
+        "level1": 116.0,
+        "level2": 273.0,
+        "level3": 636.5,
+        "level4": 1060.0
+      },
+      "length_with_level": 0.8159,
+      "scores": {
+        "share, every occurrence": {
+          "alone": {
+            "value": 0.0304,
+            "ci95": [
+              -0.0229,
+              0.0853
+            ]
+          },
+          "equal_length": {
+            "value": 0.0359,
+            "ci95": [
+              -0.0168,
+              0.0896
+            ]
+          },
+          "within_strata": 0.0441
+        },
+        "share, distinct words": {
+          "alone": {
+            "value": 0.3393,
+            "ci95": [
+              0.2885,
+              0.3891
+            ]
+          },
+          "equal_length": {
+            "value": 0.0639,
+            "ci95": [
+              0.0085,
+              0.1201
+            ]
+          },
+          "within_strata": 0.0577
+        },
+        "share, distinct words in equal samples": {
+          "alone": {
+            "value": 0.0016,
+            "ci95": [
+              -0.0515,
+              0.0575
+            ]
+          },
+          "equal_length": {
+            "value": 0.0371,
+            "ci95": [
+              -0.0161,
+              0.09
+            ]
+          },
+          "within_strata": 0.0386
+        },
+        "mean frequency, every occurrence": {
+          "alone": {
+            "value": -0.0958,
+            "ci95": [
+              -0.1512,
+              -0.0408
+            ]
+          },
+          "equal_length": {
+            "value": -0.0001,
+            "ci95": [
+              -0.0552,
+              0.0527
+            ]
+          },
+          "within_strata": 0.0047
+        },
+        "mean frequency, distinct words": {
+          "alone": {
+            "value": 0.5548,
+            "ci95": [
+              0.5108,
+              0.5969
+            ]
+          },
+          "equal_length": {
+            "value": 0.0777,
+            "ci95": [
+              0.0177,
+              0.1361
+            ]
+          },
+          "within_strata": 0.0457
+        },
+        "mean frequency, distinct words in equal samples": {
+          "alone": {
+            "value": -0.0829,
+            "ci95": [
+              -0.137,
+              -0.0275
+            ]
+          },
+          "equal_length": {
+            "value": 0.0188,
+            "ci95": [
+              -0.0383,
+              0.0718
+            ]
+          },
+          "within_strata": 0.0138
+        },
+        "share, distinct words, cut 3.0": {
+          "alone": {
+            "value": 0.282,
+            "ci95": [
+              0.2309,
+              0.3338
+            ]
+          },
+          "equal_length": {
+            "value": 0.0504,
+            "ci95": [
+              -0.0085,
+              0.1081
+            ]
+          },
+          "within_strata": 0.0338
+        },
+        "share, distinct words, cut 3.5": {
+          "alone": {
+            "value": 0.3443,
+            "ci95": [
+              0.2915,
+              0.3939
+            ]
+          },
+          "equal_length": {
+            "value": 0.0785,
+            "ci95": [
+              0.0177,
+              0.1367
+            ]
+          },
+          "within_strata": 0.0586
+        },
+        "share, distinct words, cut 4.0": {
+          "alone": {
+            "value": 0.3393,
+            "ci95": [
+              0.2885,
+              0.3891
+            ]
+          },
+          "equal_length": {
+            "value": 0.0639,
+            "ci95": [
+              0.0085,
+              0.1201
+            ]
+          },
+          "within_strata": 0.0577
+        },
+        "share, distinct words, cut 4.5": {
+          "alone": {
+            "value": 0.3971,
+            "ci95": [
+              0.3483,
+              0.4461
+            ]
+          },
+          "equal_length": {
+            "value": 0.0863,
+            "ci95": [
+              0.0295,
+              0.1393
+            ]
+          },
+          "within_strata": 0.0682
+        },
+        "share, distinct words, cut 5.0": {
+          "alone": {
+            "value": 0.4594,
+            "ci95": [
+              0.4105,
+              0.5064
+            ]
+          },
+          "equal_length": {
+            "value": 0.0834,
+            "ci95": [
+              0.0228,
+              0.1378
+            ]
+          },
+          "within_strata": 0.0599
+        },
+        "lexical": {
+          "alone": {
+            "value": 0.5047,
+            "ci95": [
+              0.4634,
+              0.55
+            ]
+          },
+          "equal_length": {
+            "value": 0.1537,
+            "ci95": [
+              0.0968,
+              0.2104
+            ]
+          },
+          "within_strata": 0.1531
+        },
+        "lexical with distinct words": {
+          "alone": {
+            "value": 0.5033,
+            "ci95": [
+              0.4593,
+              0.5481
+            ]
+          },
+          "equal_length": {
+            "value": 0.1515,
+            "ci95": [
+              0.0951,
+              0.2093
+            ]
+          },
+          "within_strata": 0.1449
+        },
+        "syntactic": {
+          "alone": {
+            "value": 0.4327,
+            "ci95": [
+              0.3824,
+              0.4819
+            ]
+          },
+          "equal_length": {
+            "value": -0.0363,
+            "ci95": [
+              -0.1051,
+              0.029
+            ]
+          },
+          "within_strata": -0.0158
+        },
+        "long-word share": {
+          "alone": {
+            "value": 0.3101,
+            "ci95": [
+              0.2554,
+              0.3624
+            ]
+          },
+          "equal_length": {
+            "value": 0.107,
+            "ci95": [
+              0.0484,
+              0.1635
+            ]
+          },
+          "within_strata": 0.0991
+        },
+        "fernandez_huerta": {
+          "alone": {
+            "value": 0.3124,
+            "ci95": [
+              0.2573,
+              0.3649
+            ]
+          },
+          "equal_length": {
+            "value": 0.0568,
+            "ci95": [
+              -0.0031,
+              0.1186
+            ]
+          },
+          "within_strata": 0.0495
+        },
+        "szigriszt_pazos": {
+          "alone": {
+            "value": 0.3117,
+            "ci95": [
+              0.2561,
+              0.3644
+            ]
+          },
+          "equal_length": {
+            "value": 0.0587,
+            "ci95": [
+              -0.0002,
+              0.1206
+            ]
+          },
+          "within_strata": 0.0507
+        },
+        "crawford": {
+          "alone": {
+            "value": 0.3674,
+            "ci95": [
+              0.314,
+              0.4183
+            ]
+          },
+          "equal_length": {
+            "value": -0.0295,
+            "ci95": [
+              -0.0896,
+              0.0325
+            ]
+          },
+          "within_strata": -0.0161
+        }
+      },
+      "differences": {
+        "share, distinct words minus share, every occurrence": {
+          "alone": {
+            "value": 0.3089,
+            "ci95": [
+              0.2743,
+              0.3457
+            ]
+          },
+          "equal_length": {
+            "value": 0.028,
+            "ci95": [
+              -0.0029,
+              0.0565
+            ]
+          }
+        },
+        "lexical minus long-word share": {
+          "alone": {
+            "value": 0.1946,
+            "ci95": [
+              0.1458,
+              0.2438
+            ]
+          },
+          "equal_length": {
+            "value": 0.0467,
+            "ci95": [
+              -0.0035,
+              0.0965
+            ]
+          }
+        },
+        "lexical minus crawford": {
+          "alone": {
+            "value": 0.1373,
+            "ci95": [
+              0.0858,
+              0.189
+            ]
+          },
+          "equal_length": {
+            "value": 0.1832,
+            "ci95": [
+              0.1183,
+              0.2496
+            ]
+          }
+        }
+      },
+      "commonest_rare_words": {
+        "words": [
+          "gritó",
+          "corrió",
+          "miró",
+          "sonrió",
+          "sentó",
+          "pájaro",
+          "grita",
+          "elefante",
+          "saltó",
+          "acercó",
+          "escuchó",
+          "rió",
+          "exclamó",
+          "despertó",
+          "comió",
+          "encantaba",
+          "sonríe",
+          "marrón",
+          "verduras",
+          "asustado",
+          "voló",
+          "insectos",
+          "suavemente",
+          "nadar",
+          "vivían",
+          "emocionada",
+          "preguntaron",
+          "ríe",
+          "comido",
+          "sonriendo"
+        ],
+        "of": 100,
+        "in_norms": 70,
+        "median_age": 3.94,
+        "learned_before_7": 69,
+        "median_age_of_the_norms": 6.94
+      }
+    },
+    "es-cuba-grades": {
+      "texts": 23,
+      "books": 23,
+      "best_formula": "crawford",
+      "median_words_by_level": {
+        "grade3": 86.0,
+        "grade4": 56.0,
+        "grade5": 245.0,
+        "grade6": 616.0,
+        "grade8": 101.0
+      },
+      "length_with_level": 0.3326,
+      "scores": {
+        "share, every occurrence": {
+          "alone": {
+            "value": 0.0185,
+            "ci95": [
+              -0.4137,
+              0.4441
+            ]
+          },
+          "equal_length": {
+            "value": 0.1614,
+            "ci95": [
+              -0.2499,
+              0.4706
+            ]
+          },
+          "within_strata": null
+        },
+        "share, distinct words": {
+          "alone": {
+            "value": 0.0843,
+            "ci95": [
+              -0.2722,
+              0.4528
+            ]
+          },
+          "equal_length": {
+            "value": 0.0202,
+            "ci95": [
+              -0.3346,
+              0.3704
+            ]
+          },
+          "within_strata": null
+        },
+        "share, distinct words in equal samples": {
+          "alone": {
+            "value": 0.0175,
+            "ci95": [
+              -0.4094,
+              0.4494
+            ]
+          },
+          "equal_length": {
+            "value": 0.1759,
+            "ci95": [
+              -0.2382,
+              0.4925
+            ]
+          },
+          "within_strata": null
+        },
+        "mean frequency, every occurrence": {
+          "alone": {
+            "value": -0.0483,
+            "ci95": [
+              -0.4837,
+              0.4055
+            ]
+          },
+          "equal_length": {
+            "value": 0.1996,
+            "ci95": [
+              -0.2325,
+              0.5157
+            ]
+          },
+          "within_strata": null
+        },
+        "mean frequency, distinct words": {
+          "alone": {
+            "value": 0.3031,
+            "ci95": [
+              -0.1686,
+              0.6677
+            ]
+          },
+          "equal_length": {
+            "value": 0.1096,
+            "ci95": [
+              -0.3836,
+              0.5425
+            ]
+          },
+          "within_strata": null
+        },
+        "mean frequency, distinct words in equal samples": {
+          "alone": {
+            "value": -0.0555,
+            "ci95": [
+              -0.4923,
+              0.3819
+            ]
+          },
+          "equal_length": {
+            "value": 0.1594,
+            "ci95": [
+              -0.2537,
+              0.4886
+            ]
+          },
+          "within_strata": null
+        },
+        "share, distinct words, cut 3.0": {
+          "alone": {
+            "value": 0.2415,
+            "ci95": [
+              -0.1823,
+              0.6221
+            ]
+          },
+          "equal_length": {
+            "value": 0.3151,
+            "ci95": [
+              -0.0704,
+              0.6191
+            ]
+          },
+          "within_strata": null
+        },
+        "share, distinct words, cut 3.5": {
+          "alone": {
+            "value": 0.2908,
+            "ci95": [
+              -0.0888,
+              0.6258
+            ]
+          },
+          "equal_length": {
+            "value": 0.3148,
+            "ci95": [
+              -0.0518,
+              0.6108
+            ]
+          },
+          "within_strata": null
+        },
+        "share, distinct words, cut 4.0": {
+          "alone": {
+            "value": 0.0843,
+            "ci95": [
+              -0.2722,
+              0.4528
+            ]
+          },
+          "equal_length": {
+            "value": 0.0202,
+            "ci95": [
+              -0.3346,
+              0.3704
+            ]
+          },
+          "within_strata": null
+        },
+        "share, distinct words, cut 4.5": {
+          "alone": {
+            "value": -0.0447,
+            "ci95": [
+              -0.4317,
+              0.3693
+            ]
+          },
+          "equal_length": {
+            "value": -0.1048,
+            "ci95": [
+              -0.5025,
+              0.2844
+            ]
+          },
+          "within_strata": null
+        },
+        "share, distinct words, cut 5.0": {
+          "alone": {
+            "value": 0.0945,
+            "ci95": [
+              -0.3351,
+              0.4909
+            ]
+          },
+          "equal_length": {
+            "value": -0.1034,
+            "ci95": [
+              -0.4672,
+              0.3054
+            ]
+          },
+          "within_strata": null
+        },
+        "lexical": {
+          "alone": {
+            "value": 0.4243,
+            "ci95": [
+              -0.0199,
+              0.7649
+            ]
+          },
+          "equal_length": {
+            "value": 0.4757,
+            "ci95": [
+              0.0312,
+              0.7612
+            ]
+          },
+          "within_strata": null
+        },
+        "lexical with distinct words": {
+          "alone": {
+            "value": 0.4511,
+            "ci95": [
+              0.0134,
+              0.7615
+            ]
+          },
+          "equal_length": {
+            "value": 0.4846,
+            "ci95": [
+              0.0312,
+              0.7705
+            ]
+          },
+          "within_strata": null
+        },
+        "syntactic": {
+          "alone": {
+            "value": 0.0791,
+            "ci95": [
+              -0.3614,
+              0.491
+            ]
+          },
+          "equal_length": {
+            "value": -0.0648,
+            "ci95": [
+              -0.5125,
+              0.4137
+            ]
+          },
+          "within_strata": null
+        },
+        "long-word share": {
+          "alone": {
+            "value": 0.5168,
+            "ci95": [
+              0.1633,
+              0.7489
+            ]
+          },
+          "equal_length": {
+            "value": 0.474,
+            "ci95": [
+              0.0256,
+              0.7462
+            ]
+          },
+          "within_strata": null
+        },
+        "fernandez_huerta": {
+          "alone": {
+            "value": 0.114,
+            "ci95": [
+              -0.314,
+              0.4931
+            ]
+          },
+          "equal_length": {
+            "value": -0.0294,
+            "ci95": [
+              -0.5674,
+              0.4369
+            ]
+          },
+          "within_strata": null
+        },
+        "szigriszt_pazos": {
+          "alone": {
+            "value": 0.1295,
+            "ci95": [
+              -0.2891,
+              0.5105
+            ]
+          },
+          "equal_length": {
+            "value": -0.0106,
+            "ci95": [
+              -0.5633,
+              0.4584
+            ]
+          },
+          "within_strata": null
+        },
+        "crawford": {
+          "alone": {
+            "value": 0.1644,
+            "ci95": [
+              -0.2591,
+              0.5338
+            ]
+          },
+          "equal_length": {
+            "value": 0.0336,
+            "ci95": [
+              -0.4999,
+              0.4729
+            ]
+          },
+          "within_strata": null
+        }
+      },
+      "differences": {
+        "share, distinct words minus share, every occurrence": {
+          "alone": {
+            "value": 0.0658,
+            "ci95": [
+              -0.3042,
+              0.4501
+            ]
+          },
+          "equal_length": {
+            "value": -0.1412,
+            "ci95": [
+              -0.4263,
+              0.1775
+            ]
+          }
+        },
+        "lexical minus long-word share": {
+          "alone": {
+            "value": -0.0925,
+            "ci95": [
+              -0.6314,
+              0.4446
+            ]
+          },
+          "equal_length": {
+            "value": 0.0017,
+            "ci95": [
+              -0.4989,
+              0.5024
+            ]
+          }
+        },
+        "lexical minus crawford": {
+          "alone": {
+            "value": 0.26,
+            "ci95": [
+              -0.3734,
+              0.8347
+            ]
+          },
+          "equal_length": {
+            "value": 0.4421,
+            "ci95": [
+              -0.1152,
+              0.9748
+            ]
+          }
+        }
+      },
+      "commonest_rare_words": {
+        "words": [
+          "mariposas",
+          "cabecita",
+          "llora",
+          "oscuras",
+          "madero",
+          "bribón",
+          "encaje",
+          "finas",
+          "ovejas",
+          "publicaremos",
+          "versos",
+          "conversar",
+          "dijeran",
+          "muñecas",
+          "guarida",
+          "víbora",
+          "voló",
+          "cerrando",
+          "anochecer",
+          "abejas",
+          "caía",
+          "despacio",
+          "centavo",
+          "ramo",
+          "pluma",
+          "picos",
+          "gorra",
+          "escondidas",
+          "sillas",
+          "teclas"
+        ],
+        "of": 100,
+        "in_norms": 57,
+        "median_age": 5.14,
+        "learned_before_7": 45,
+        "median_age_of_the_norms": 6.94
+      }
+    }
+  }
+}
