@@ -1,0 +1,127 @@
+# One card per scored feature: what its declared source is, what backs it as a measure of reading difficulty, and
+# what is missing. Print one with `anagnosis features NAME`. The numbers are not here: they come from
+# card_values.json, written by experiments/2026-12-30-feature-ablation/run.py.
+#
+# evidence.key is a key in research/references.bib and evidence.page the page of the finding. "Reported by" marks a
+# study we know through another one, not from the original.
+
+[aoa_mean]
+origin = "Lists of the age at which adults say they learned each word. They are norms for words, not evidence about texts."
+missing = "No study found that tests it on Spanish texts. The ages are what adults recall, not observed learning."
+[[aoa_mean.evidence]]
+key = "trott2024"
+page = "128"
+language = "English"
+finding = "Predicts how readable teachers judged 4,724 passages (beta -0.56, p < .001), next to word frequency and concreteness; in a second model it is the most useful measure after the rating of a large language model."
+
+[aoa_p90]
+origin = "The norms of aoa_mean; taking the 90th percentile is our own choice."
+missing = "The evidence is for the mean of these ages, not for the percentile, and none of it is in Spanish."
+[[aoa_p90.evidence]]
+key = "trott2024"
+page = "128"
+language = "English"
+finding = "The mean of the same norms predicts how readable teachers judged 4,724 passages (beta -0.56, p < .001)."
+
+[aoa_late_share]
+origin = "The norms of aoa_mean; the cut at nine years is our own choice."
+missing = "The evidence is for the mean of these ages, not for this share, and none of it is in Spanish."
+[[aoa_late_share.evidence]]
+key = "trott2024"
+page = "128"
+language = "English"
+finding = "The mean of the same norms predicts how readable teachers judged 4,724 passages (beta -0.56, p < .001)."
+
+[rare_word_share]
+origin = "A software library that supplies the word frequencies. The cut at Zipf 4 is our own choice."
+missing = "It counts every occurrence of a word, as the mean that fails in Chen and Meurers does; a count of distinct words is not tested here. On its own it does not rank the Spanish texts."
+[[rare_word_share.evidence]]
+key = "chen2016"
+page = "88"
+language = "English"
+finding = "Mean word frequency tracks five grade levels when each distinct word counts once (Spearman 0.26 and 0.31 with two frequency lists), not when every occurrence counts (-0.02 and 0.05)."
+[[rare_word_share.evidence]]
+key = "fernandezvivanco2025"
+page = "37"
+language = "Spanish"
+finding = "Reported by Fernández Vivanco and Sanfilippo: López Rodríguez (1981), who measured difficulty with cloze tests on readers aged 12 and 13, puts the share of words missing from a common vocabulary among its most significant variables."
+[[rare_word_share.evidence]]
+key = "stajner2013"
+page = "378"
+language = "Spanish"
+finding = "Two indices that include low-frequency words fall by 39% and 33% when editors simplify news for readers with cognitive disabilities. Both also include other measures."
+
+[letters_per_word]
+origin = "Our own definition; it cites no reference."
+missing = "In Spanish, only second-hand evidence, and for a variant of it."
+[[letters_per_word.evidence]]
+key = "vajjala2012"
+page = "169"
+language = "English"
+finding = "Among the ten most predictive of 46 features for five grade levels, ages 7 to 16."
+[[letters_per_word.evidence]]
+key = "dellorletta2014"
+page = "166"
+language = "Italian"
+finding = "Ranked second, after sentence length, for telling newspaper articles from articles written to be easy to read."
+[[letters_per_word.evidence]]
+key = "fernandezvivanco2025"
+page = "38"
+language = "Spanish"
+finding = "Reported by Fernández Vivanco and Sanfilippo: Moro, Cabero and Rodríguez Diéguez (1992) keep a variant, the mean plus 2.58 standard deviations, among their 12 variables."
+
+[syllables_per_word]
+origin = "Our own definition; it cites no reference. The classic formulas use the same count."
+missing = "In Spanish, the second-hand evidence is for the share of long words, not for this mean."
+[[syllables_per_word.evidence]]
+key = "vajjala2012"
+page = "169"
+language = "English"
+finding = "Among the ten most predictive of 46 features for five grade levels, ages 7 to 16."
+[[syllables_per_word.evidence]]
+key = "fernandezvivanco2025"
+page = "37"
+language = "Spanish"
+finding = "Reported by Fernández Vivanco and Sanfilippo: López Rodríguez (1981), who measured difficulty with cloze tests on readers aged 12 and 13, puts the share of words of more than three syllables among its most significant variables."
+
+[long_word_share]
+origin = "The word factor of the Lix formula, more than six letters. We have not read the original book, only Anderson's account of it."
+missing = "The cut at six letters was set for Swedish; we have not tested another one for Spanish."
+[[long_word_share.evidence]]
+key = "anderson1981"
+page = "6-7"
+language = "Swedish"
+finding = "Reported by Anderson: Björnsson measured 12 text features on 162 books from the nine levels of the Swedish comprehensive school and kept two, long words and sentence length, to predict how hard teachers and pupils judged them."
+[[long_word_share.evidence]]
+key = "fernandezvivanco2025"
+page = "37"
+language = "Spanish"
+finding = "Reported by Fernández Vivanco and Sanfilippo: López Rodríguez (1981), who measured difficulty with cloze tests on readers aged 12 and 13, puts a similar count, words of more than three syllables, among its most significant variables."
+
+[clauses_per_sentence]
+origin = "Our own definition; it cites no reference."
+missing = "No study found that supports it in Spanish, and Štajner and Saggion point the other way. It grows with sentence length: Spearman 0.80 to 0.87 with words per sentence on the four corpora."
+[[clauses_per_sentence.evidence]]
+key = "vajjala2012"
+page = "169"
+language = "English"
+finding = "Mixed: tested on five grade levels, it is not among the ten best of 25 syntactic features; two relatives are, dependent clauses per clause and clauses per T-unit."
+[[clauses_per_sentence.evidence]]
+key = "dellorletta2014"
+page = "166"
+language = "Italian"
+finding = "A relative, the depth of chains of subordinate clauses, ranks fifth for telling newspaper articles from articles written to be easy to read."
+[[clauses_per_sentence.evidence]]
+key = "stajner2013"
+page = "379"
+language = "Spanish"
+finding = "Against: news simplified by editors has 54% more subordinating conjunctions per 100 words than the originals."
+
+[mean_dependency_distance]
+origin = "A paper that proposes it as a measure of comprehension difficulty. We have not been able to read the original."
+missing = "No study found that tests it on graded texts in English or Spanish. It grows with sentence length: Spearman 0.78 to 0.86 with words per sentence on the four corpora, so part of what it adds may be length."
+[[mean_dependency_distance.evidence]]
+key = "dellorletta2014"
+page = "166"
+language = "Italian"
+finding = "Ranked eighth for telling newspaper articles from articles written to be easy to read, a task for which about 14 features are enough; the longest dependency ranks sixth."

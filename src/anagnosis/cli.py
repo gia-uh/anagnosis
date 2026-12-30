@@ -1,4 +1,4 @@
-"""Command line: anagnosis fetch-norms | measure."""
+"""Command line: anagnosis fetch-norms | features | measure."""
 from __future__ import annotations
 
 import argparse
@@ -7,7 +7,7 @@ import json
 import statistics
 import sys
 
-from . import norms
+from . import cards, norms
 from .doc import segment
 from .extractors import ALL
 from .features import LEVELS, table
@@ -63,7 +63,9 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="anagnosis", description="Multi-dimensional reading complexity.")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("fetch-norms", help="download the age-of-acquisition norms into the cache")
-    sub.add_parser("features", help="list every feature with its family, languages, levels, source and definition")
+    fe = sub.add_parser("features", help="list every feature with its family, languages, levels, source and "
+                                         "definition; with a name, print that feature's card")
+    fe.add_argument("name", nargs="?", help="a feature, for its evidence, its values on the corpora and its weight")
     m = sub.add_parser("measure", help="features per sentence, paragraph or document")
     m.add_argument("files", nargs="+")
     m.add_argument("--lang", required=True, choices=["es", "en"])
@@ -77,6 +79,14 @@ def main(argv=None) -> int:
     if a.cmd == "fetch-norms":
         for lang, n in norms.fetch().items():
             print(f"aoa-{lang}.tsv: {n} words in {norms.cache_dir()}")
+        return 0
+
+    if a.cmd == "features" and a.name:
+        registry = {f.name: f for e in ALL for f in e.features}
+        if a.name not in registry:
+            print(f"anagnosis: no feature called {a.name}; `anagnosis features` lists them", file=sys.stderr)
+            return 2
+        print(cards.render(registry[a.name]))
         return 0
 
     if a.cmd == "features":
