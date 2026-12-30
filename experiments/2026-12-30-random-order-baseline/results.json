@@ -1,0 +1,1049 @@
+{
+  "trees_checked": 200,
+  "corpora": {
+    "en-school-readers": {
+      "texts": 642,
+      "books": 17,
+      "sentences": 9540,
+      "share_shorter_than_12_words": 0.4279,
+      "share_compared_with_their_size": 0.9379,
+      "distance_with_the_package_feature": 0.9995,
+      "with_words_per_sentence": {
+        "distance": 0.8271,
+        "expected": 0.9235,
+        "ratio": -0.623,
+        "excess": -0.8373
+      },
+      "at_12_words": {
+        "sentences": 426,
+        "observed": 22.17,
+        "expected": 31.91,
+        "ratio": 0.6948
+      },
+      "ratio_by_sentence_size": {
+        "2-3": 1.0048,
+        "4-5": 0.9028,
+        "6-7": 0.8151,
+        "8-11": 0.7363,
+        "12-15": 0.684,
+        "16-24": 0.6349
+      },
+      "agreement_same_size": {
+        "distance": {
+          "between_halves": 0.1313,
+          "whole_text": 0.2321
+        },
+        "expected": {
+          "between_halves": 0.2708,
+          "whole_text": 0.4262
+        },
+        "ratio": {
+          "between_halves": 0.1501,
+          "whole_text": 0.2611
+        }
+      },
+      "scores": {
+        "distance": {
+          "alone": {
+            "value": 0.4063,
+            "ci95": [
+              0.114,
+              0.6232
+            ]
+          },
+          "equal_text": {
+            "value": 0.3279,
+            "ci95": [
+              0.0509,
+              0.5575
+            ]
+          },
+          "equal_sentence": {
+            "value": 0.0847,
+            "ci95": [
+              -0.0494,
+              0.2386
+            ]
+          },
+          "both": {
+            "value": 0.0575,
+            "ci95": [
+              -0.0632,
+              0.2016
+            ]
+          },
+          "same_size": {
+            "value": -0.0673,
+            "ci95": [
+              -0.1476,
+              0.0219
+            ]
+          },
+          "same_size_equal_text": {
+            "value": -0.0701,
+            "ci95": [
+              -0.1388,
+              0.0142
+            ]
+          }
+        },
+        "expected": {
+          "alone": {
+            "value": 0.4807,
+            "ci95": [
+              0.1463,
+              0.7117
+            ]
+          },
+          "equal_text": {
+            "value": 0.3992,
+            "ci95": [
+              0.0757,
+              0.6489
+            ]
+          },
+          "equal_sentence": {
+            "value": 0.2173,
+            "ci95": [
+              0.0263,
+              0.4027
+            ]
+          },
+          "both": {
+            "value": 0.1677,
+            "ci95": [
+              -0.0152,
+              0.3464
+            ]
+          },
+          "same_size": {
+            "value": -0.0482,
+            "ci95": [
+              -0.1917,
+              0.1157
+            ]
+          },
+          "same_size_equal_text": {
+            "value": -0.0775,
+            "ci95": [
+              -0.2044,
+              0.0765
+            ]
+          }
+        },
+        "ratio": {
+          "alone": {
+            "value": -0.3695,
+            "ci95": [
+              -0.5359,
+              -0.1394
+            ]
+          },
+          "equal_text": {
+            "value": -0.2956,
+            "ci95": [
+              -0.4522,
+              -0.0875
+            ]
+          },
+          "equal_sentence": {
+            "value": -0.1362,
+            "ci95": [
+              -0.2199,
+              -0.0613
+            ]
+          },
+          "both": {
+            "value": -0.108,
+            "ci95": [
+              -0.1838,
+              -0.0432
+            ]
+          },
+          "same_size": {
+            "value": -0.0282,
+            "ci95": [
+              -0.1072,
+              0.056
+            ]
+          },
+          "same_size_equal_text": {
+            "value": -0.0214,
+            "ci95": [
+              -0.0954,
+              0.064
+            ]
+          }
+        },
+        "excess": {
+          "alone": {
+            "value": -0.457,
+            "ci95": [
+              -0.6659,
+              -0.1546
+            ]
+          },
+          "equal_text": {
+            "value": -0.3769,
+            "ci95": [
+              -0.5974,
+              -0.088
+            ]
+          },
+          "equal_sentence": {
+            "value": -0.1812,
+            "ci95": [
+              -0.3004,
+              -0.0596
+            ]
+          },
+          "both": {
+            "value": -0.1433,
+            "ci95": [
+              -0.2572,
+              -0.0311
+            ]
+          }
+        },
+        "ratio, long sentences": {
+          "alone": {
+            "value": -0.2908,
+            "ci95": [
+              -0.4123,
+              -0.1116
+            ]
+          },
+          "equal_text": {
+            "value": -0.2199,
+            "ci95": [
+              -0.3334,
+              -0.0639
+            ]
+          },
+          "equal_sentence": {
+            "value": -0.114,
+            "ci95": [
+              -0.1989,
+              -0.0423
+            ]
+          },
+          "both": {
+            "value": -0.0857,
+            "ci95": [
+              -0.1644,
+              -0.0213
+            ]
+          }
+        },
+        "words per sentence": {
+          "alone": {
+            "value": 0.4395,
+            "ci95": [
+              0.1385,
+              0.6658
+            ]
+          },
+          "equal_text": {
+            "value": 0.3675,
+            "ci95": [
+              0.0795,
+              0.6086
+            ]
+          }
+        },
+        "distance minus words per sentence": {
+          "alone": {
+            "value": -0.0332,
+            "ci95": [
+              -0.0988,
+              0.029
+            ]
+          }
+        }
+      }
+    },
+    "en-school-years": {
+      "texts": 258,
+      "books": 7,
+      "sentences": 4863,
+      "share_shorter_than_12_words": 0.5776,
+      "share_compared_with_their_size": 0.863,
+      "distance_with_the_package_feature": 0.9992,
+      "with_words_per_sentence": {
+        "distance": 0.8661,
+        "expected": 0.9259,
+        "ratio": -0.7926,
+        "excess": -0.8949
+      },
+      "at_12_words": {
+        "sentences": 154,
+        "observed": 21.9,
+        "expected": 31.65,
+        "ratio": 0.6918
+      },
+      "ratio_by_sentence_size": {
+        "2-3": 0.9674,
+        "4-5": 0.8767,
+        "6-7": 0.7953,
+        "8-11": 0.7279,
+        "12-15": 0.679,
+        "16-24": 0.6205
+      },
+      "agreement_same_size": {
+        "distance": {
+          "between_halves": 0.0635,
+          "whole_text": 0.1194
+        },
+        "expected": {
+          "between_halves": 0.2586,
+          "whole_text": 0.4109
+        },
+        "ratio": {
+          "between_halves": 0.1104,
+          "whole_text": 0.1988
+        }
+      },
+      "scores": {
+        "distance": {
+          "alone": {
+            "value": 0.3987,
+            "ci95": [
+              -0.0342,
+              0.7284
+            ]
+          },
+          "equal_text": {
+            "value": 0.3759,
+            "ci95": [
+              -0.0481,
+              0.7197
+            ]
+          },
+          "equal_sentence": {
+            "value": 0.1006,
+            "ci95": [
+              -0.1788,
+              0.5723
+            ]
+          },
+          "both": {
+            "value": 0.0986,
+            "ci95": [
+              -0.1855,
+              0.5507
+            ]
+          },
+          "same_size": {
+            "value": 0.0454,
+            "ci95": [
+              -0.1496,
+              0.2693
+            ]
+          },
+          "same_size_equal_text": {
+            "value": 0.0611,
+            "ci95": [
+              -0.1497,
+              0.2657
+            ]
+          }
+        },
+        "expected": {
+          "alone": {
+            "value": 0.4519,
+            "ci95": [
+              0.0085,
+              0.7934
+            ]
+          },
+          "equal_text": {
+            "value": 0.4359,
+            "ci95": [
+              -0.0315,
+              0.7732
+            ]
+          },
+          "equal_sentence": {
+            "value": 0.2168,
+            "ci95": [
+              -0.1758,
+              0.6859
+            ]
+          },
+          "both": {
+            "value": 0.2195,
+            "ci95": [
+              -0.1661,
+              0.675
+            ]
+          },
+          "same_size": {
+            "value": 0.1175,
+            "ci95": [
+              -0.1524,
+              0.411
+            ]
+          },
+          "same_size_equal_text": {
+            "value": 0.125,
+            "ci95": [
+              -0.1445,
+              0.4092
+            ]
+          }
+        },
+        "ratio": {
+          "alone": {
+            "value": -0.4065,
+            "ci95": [
+              -0.715,
+              -0.0145
+            ]
+          },
+          "equal_text": {
+            "value": -0.3849,
+            "ci95": [
+              -0.7095,
+              0.0133
+            ]
+          },
+          "equal_sentence": {
+            "value": -0.1502,
+            "ci95": [
+              -0.5092,
+              0.0329
+            ]
+          },
+          "both": {
+            "value": -0.1553,
+            "ci95": [
+              -0.5059,
+              0.0147
+            ]
+          },
+          "same_size": {
+            "value": -0.0079,
+            "ci95": [
+              -0.1008,
+              0.1244
+            ]
+          },
+          "same_size_equal_text": {
+            "value": 0.0017,
+            "ci95": [
+              -0.0887,
+              0.1322
+            ]
+          }
+        },
+        "excess": {
+          "alone": {
+            "value": -0.4404,
+            "ci95": [
+              -0.7744,
+              0.0006
+            ]
+          },
+          "equal_text": {
+            "value": -0.4235,
+            "ci95": [
+              -0.7609,
+              0.0412
+            ]
+          },
+          "equal_sentence": {
+            "value": -0.1863,
+            "ci95": [
+              -0.632,
+              0.1174
+            ]
+          },
+          "both": {
+            "value": -0.1912,
+            "ci95": [
+              -0.6216,
+              0.105
+            ]
+          }
+        },
+        "ratio, long sentences": {
+          "alone": {
+            "value": -0.3162,
+            "ci95": [
+              -0.52,
+              0.0076
+            ]
+          },
+          "equal_text": {
+            "value": -0.2681,
+            "ci95": [
+              -0.4689,
+              -0.0067
+            ]
+          },
+          "equal_sentence": {
+            "value": -0.1744,
+            "ci95": [
+              -0.3971,
+              0.0644
+            ]
+          },
+          "both": {
+            "value": -0.1705,
+            "ci95": [
+              -0.3936,
+              0.0541
+            ]
+          }
+        },
+        "words per sentence": {
+          "alone": {
+            "value": 0.4073,
+            "ci95": [
+              -0.0629,
+              0.7626
+            ]
+          },
+          "equal_text": {
+            "value": 0.3868,
+            "ci95": [
+              -0.1194,
+              0.7534
+            ]
+          }
+        },
+        "distance minus words per sentence": {
+          "alone": {
+            "value": -0.0086,
+            "ci95": [
+              -0.152,
+              0.2374
+            ]
+          }
+        }
+      }
+    },
+    "es-storyweaver": {
+      "texts": 1383,
+      "books": 1373,
+      "sentences": 82130,
+      "share_shorter_than_12_words": 0.7873,
+      "share_compared_with_their_size": 0.8258,
+      "distance_with_the_package_feature": 0.9954,
+      "with_words_per_sentence": {
+        "distance": 0.7685,
+        "expected": 0.9135,
+        "ratio": -0.8135,
+        "excess": -0.8786
+      },
+      "at_12_words": {
+        "sentences": 2834,
+        "observed": 23.87,
+        "expected": 31.42,
+        "ratio": 0.7597
+      },
+      "ratio_by_sentence_size": {
+        "2-3": 1.0113,
+        "4-5": 0.9347,
+        "6-7": 0.8682,
+        "8-11": 0.8002,
+        "12-15": 0.7411,
+        "16-24": 0.6697
+      },
+      "agreement_same_size": {
+        "distance": {
+          "between_halves": 0.378,
+          "whole_text": 0.5487
+        },
+        "expected": {
+          "between_halves": 0.3311,
+          "whole_text": 0.4975
+        },
+        "ratio": {
+          "between_halves": 0.3221,
+          "whole_text": 0.4873
+        }
+      },
+      "scores": {
+        "distance": {
+          "alone": {
+            "value": 0.4333,
+            "ci95": [
+              0.3826,
+              0.4829
+            ]
+          },
+          "equal_text": {
+            "value": -0.0396,
+            "ci95": [
+              -0.1081,
+              0.0257
+            ]
+          },
+          "equal_sentence": {
+            "value": 0.3363,
+            "ci95": [
+              0.2847,
+              0.3919
+            ]
+          },
+          "both": {
+            "value": 0.0283,
+            "ci95": [
+              -0.0375,
+              0.0926
+            ]
+          },
+          "same_size": {
+            "value": 0.1113,
+            "ci95": [
+              0.0583,
+              0.1661
+            ]
+          },
+          "same_size_equal_text": {
+            "value": 0.0441,
+            "ci95": [
+              -0.0096,
+              0.0992
+            ]
+          }
+        },
+        "expected": {
+          "alone": {
+            "value": 0.4446,
+            "ci95": [
+              0.3938,
+              0.494
+            ]
+          },
+          "equal_text": {
+            "value": -0.0616,
+            "ci95": [
+              -0.1259,
+              0.0026
+            ]
+          },
+          "equal_sentence": {
+            "value": 0.4472,
+            "ci95": [
+              0.4047,
+              0.4907
+            ]
+          },
+          "both": {
+            "value": 0.0343,
+            "ci95": [
+              -0.022,
+              0.0906
+            ]
+          },
+          "same_size": {
+            "value": 0.0567,
+            "ci95": [
+              0.0018,
+              0.1133
+            ]
+          },
+          "same_size_equal_text": {
+            "value": 0.0315,
+            "ci95": [
+              -0.0258,
+              0.0837
+            ]
+          }
+        },
+        "ratio": {
+          "alone": {
+            "value": -0.3125,
+            "ci95": [
+              -0.3643,
+              -0.2614
+            ]
+          },
+          "equal_text": {
+            "value": 0.0611,
+            "ci95": [
+              0.002,
+              0.1203
+            ]
+          },
+          "equal_sentence": {
+            "value": -0.1286,
+            "ci95": [
+              -0.1809,
+              -0.0775
+            ]
+          },
+          "both": {
+            "value": -0.0059,
+            "ci95": [
+              -0.0602,
+              0.0471
+            ]
+          },
+          "same_size": {
+            "value": 0.0905,
+            "ci95": [
+              0.0367,
+              0.1452
+            ]
+          },
+          "same_size_equal_text": {
+            "value": 0.0312,
+            "ci95": [
+              -0.022,
+              0.0874
+            ]
+          }
+        },
+        "excess": {
+          "alone": {
+            "value": -0.3745,
+            "ci95": [
+              -0.4244,
+              -0.3243
+            ]
+          },
+          "equal_text": {
+            "value": 0.0599,
+            "ci95": [
+              -0.0029,
+              0.1211
+            ]
+          },
+          "equal_sentence": {
+            "value": -0.25,
+            "ci95": [
+              -0.2976,
+              -0.2053
+            ]
+          },
+          "both": {
+            "value": -0.0218,
+            "ci95": [
+              -0.078,
+              0.0329
+            ]
+          }
+        },
+        "ratio, long sentences": {
+          "alone": {
+            "value": -0.0273,
+            "ci95": [
+              -0.0923,
+              0.0331
+            ]
+          },
+          "equal_text": {
+            "value": 0.03,
+            "ci95": [
+              -0.0304,
+              0.0933
+            ]
+          },
+          "equal_sentence": {
+            "value": -0.0047,
+            "ci95": [
+              -0.0699,
+              0.0541
+            ]
+          },
+          "both": {
+            "value": 0.0028,
+            "ci95": [
+              -0.0629,
+              0.066
+            ]
+          }
+        },
+        "words per sentence": {
+          "alone": {
+            "value": 0.2993,
+            "ci95": [
+              0.2436,
+              0.3506
+            ]
+          },
+          "equal_text": {
+            "value": -0.083,
+            "ci95": [
+              -0.1434,
+              -0.0193
+            ]
+          }
+        },
+        "distance minus words per sentence": {
+          "alone": {
+            "value": 0.134,
+            "ci95": [
+              0.0948,
+              0.174
+            ]
+          }
+        }
+      }
+    },
+    "es-cuba-grades": {
+      "texts": 23,
+      "books": 23,
+      "sentences": 358,
+      "share_shorter_than_12_words": 0.304,
+      "share_compared_with_their_size": 0.5568,
+      "distance_with_the_package_feature": 0.9931,
+      "with_words_per_sentence": {
+        "distance": 0.83,
+        "expected": 0.9032,
+        "ratio": -0.4822,
+        "excess": -0.7619
+      },
+      "at_12_words": {
+        "sentences": 6,
+        "observed": 21.83,
+        "expected": 32.33,
+        "ratio": 0.6753
+      },
+      "ratio_by_sentence_size": {
+        "2-3": 1.1429,
+        "4-5": 0.9536,
+        "6-7": 0.9228,
+        "8-11": 0.8091,
+        "12-15": 0.7289,
+        "16-24": 0.6694
+      },
+      "agreement_same_size": {
+        "distance": {
+          "between_halves": 0.3922,
+          "whole_text": 0.5634
+        },
+        "expected": {
+          "between_halves": 0.4706,
+          "whole_text": 0.64
+        },
+        "ratio": {
+          "between_halves": 0.6471,
+          "whole_text": 0.7857
+        }
+      },
+      "scores": {
+        "distance": {
+          "alone": {
+            "value": 0.0925,
+            "ci95": [
+              -0.3371,
+              0.4927
+            ]
+          },
+          "equal_text": {
+            "value": -0.0507,
+            "ci95": [
+              -0.4931,
+              0.4247
+            ]
+          },
+          "equal_sentence": {
+            "value": 0.0864,
+            "ci95": [
+              -0.3696,
+              0.452
+            ]
+          },
+          "both": {
+            "value": 0.0614,
+            "ci95": [
+              -0.3611,
+              0.4185
+            ]
+          },
+          "same_size": {
+            "value": -0.1876,
+            "ci95": [
+              -0.612,
+              0.2971
+            ]
+          },
+          "same_size_equal_text": {
+            "value": -0.1086,
+            "ci95": [
+              -0.5602,
+              0.3886
+            ]
+          }
+        },
+        "expected": {
+          "alone": {
+            "value": 0.2959,
+            "ci95": [
+              -0.1044,
+              0.6365
+            ]
+          },
+          "equal_text": {
+            "value": 0.119,
+            "ci95": [
+              -0.361,
+              0.5244
+            ]
+          },
+          "equal_sentence": {
+            "value": 0.5777,
+            "ci95": [
+              0.0674,
+              0.8447
+            ]
+          },
+          "both": {
+            "value": 0.4938,
+            "ci95": [
+              -0.1415,
+              0.8197
+            ]
+          },
+          "same_size": {
+            "value": 0.2749,
+            "ci95": [
+              -0.1865,
+              0.6538
+            ]
+          },
+          "same_size_equal_text": {
+            "value": 0.1431,
+            "ci95": [
+              -0.2521,
+              0.5244
+            ]
+          }
+        },
+        "ratio": {
+          "alone": {
+            "value": -0.3535,
+            "ci95": [
+              -0.6791,
+              0.0569
+            ]
+          },
+          "equal_text": {
+            "value": -0.2119,
+            "ci95": [
+              -0.5889,
+              0.2188
+            ]
+          },
+          "equal_sentence": {
+            "value": -0.3746,
+            "ci95": [
+              -0.7461,
+              0.1351
+            ]
+          },
+          "both": {
+            "value": -0.2612,
+            "ci95": [
+              -0.67,
+              0.2497
+            ]
+          },
+          "same_size": {
+            "value": -0.2301,
+            "ci95": [
+              -0.668,
+              0.264
+            ]
+          },
+          "same_size_equal_text": {
+            "value": -0.1143,
+            "ci95": [
+              -0.586,
+              0.3303
+            ]
+          }
+        },
+        "excess": {
+          "alone": {
+            "value": -0.3391,
+            "ci95": [
+              -0.6806,
+              0.0712
+            ]
+          },
+          "equal_text": {
+            "value": -0.1778,
+            "ci95": [
+              -0.5832,
+              0.243
+            ]
+          },
+          "equal_sentence": {
+            "value": -0.4613,
+            "ci95": [
+              -0.8172,
+              0.1447
+            ]
+          },
+          "both": {
+            "value": -0.3555,
+            "ci95": [
+              -0.7607,
+              0.2652
+            ]
+          }
+        },
+        "ratio, long sentences": {
+          "alone": {
+            "value": -0.3086,
+            "ci95": [
+              -0.7023,
+              0.155
+            ]
+          },
+          "equal_text": {
+            "value": -0.1921,
+            "ci95": [
+              -0.6195,
+              0.2701
+            ]
+          },
+          "equal_sentence": {
+            "value": -0.3284,
+            "ci95": [
+              -0.7354,
+              0.2059
+            ]
+          },
+          "both": {
+            "value": -0.2187,
+            "ci95": [
+              -0.6684,
+              0.3055
+            ]
+          }
+        },
+        "words per sentence": {
+          "alone": {
+            "value": 0.0534,
+            "ci95": [
+              -0.3588,
+              0.4548
+            ]
+          },
+          "equal_text": {
+            "value": -0.1108,
+            "ci95": [
+              -0.5229,
+              0.3413
+            ]
+          }
+        },
+        "distance minus words per sentence": {
+          "alone": {
+            "value": 0.039,
+            "ci95": [
+              -0.1924,
+              0.2825
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -100,7 +100,7 @@ finding = "Reported by Fernández Vivanco and Sanfilippo: López Rodríguez (198
 
 [clauses_per_sentence]
 origin = "Our own definition; it cites no reference."
-missing = "No study found that supports it in Spanish, and Štajner and Saggion point the other way. It grows with sentence length: Spearman 0.80 to 0.87 with words per sentence on the four corpora. At equal text length it does not rank the StoryWeaver levels."
+missing = "No study found that supports it in Spanish, and Štajner and Saggion point the other way. It grows with sentence length: Spearman 0.80 to 0.87 with words per sentence on the four corpora. At equal sentence length it does not rank the English levels, and at equal text length it does not rank the StoryWeaver ones."
 [[clauses_per_sentence.evidence]]
 key = "vajjala2012"
 page = "169"
@@ -119,7 +119,7 @@ finding = "Against: news simplified by editors has 54% more subordinating conjun
 
 [mean_dependency_distance]
 origin = "A paper that proposes it as a measure of comprehension difficulty. We have not been able to read the original."
-missing = "No study found that tests it on graded texts in English or Spanish. It grows with sentence length: Spearman 0.78 to 0.86 with words per sentence on the four corpora, so part of what it adds may be length. At equal text length it does not rank the StoryWeaver levels."
+missing = "No study found that tests it on graded texts in English or Spanish. It grows with sentence length: Spearman 0.78 to 0.86 with words per sentence on the four corpora. At equal sentence length it does not rank the English levels, and at equal text length it does not rank the StoryWeaver ones. Dividing it by the distance expected in random orders of the same sentence does not help: see experiments/2026-12-30-random-order-baseline."
 [[mean_dependency_distance.evidence]]
 key = "dellorletta2014"
 page = "166"

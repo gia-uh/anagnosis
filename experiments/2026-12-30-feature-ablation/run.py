@@ -50,21 +50,24 @@ def unit(x):
     return r / size if size else np.full(len(r), np.nan)
 
 
-def with_level(scores, y, length):
-    """For each score, its Spearman with the level, alone and with the ranks of text length held constant."""
-    shared, out = (unit(y), unit(length)), []
+def with_level(scores, y, controls):
+    """For each score, its Spearman with the level: alone, and with the ranks of each control held constant in turn."""
+    shared, out = [unit(v) for v in (y, *controls)], []
     for x in scores:
         ok = ~np.isnan(x)
-        ry, rl = shared if ok.all() else (unit(y[ok]), unit(length[ok]))
+        ry, *held = shared if ok.all() else [unit(v[ok]) for v in (y, *controls)]
         rx = unit(x[ok])
-        xy, xl, yl = rx @ ry, rx @ rl, ry @ rl
-        rest = (1 - xl ** 2) * (1 - yl ** 2)
-        out.append((xy, (xy - xl * yl) / rest ** 0.5 if rest > 1e-12 else np.nan))
+        xy, row = rx @ ry, []
+        for rl in held:
+            xl, yl = rx @ rl, ry @ rl
+            rest = (1 - xl ** 2) * (1 - yl ** 2)
+            row.append((xy - xl * yl) / rest ** 0.5 if rest > 1e-12 else np.nan)
+        out.append((xy, *row))
     return np.array(out)
 
 
 def read(lang):
-    values, corpus, level, book, length, levels = [], [], [], [], [], {}
+    values, corpus, level, book, length, per_sentence, levels = [], [], [], [], [], [], {}
     for name in CORPORA[lang]:
         c = load(ROOT / "corpora" / name)
         cache = ROOT / "experiments" / f"2026-10-21-calibration-{lang}" / "data" / f"features-{name}.jsonl"
@@ -76,10 +79,11 @@ def read(lang):
             corpus.append(name)
             level.append(d.level)
             length.append(len(d.text.split()))
+            per_sentence.append(rows[d.id]["words_per_sentence"])
             book.append(f"{name}/{d.group or d.id}")
     X = {f: np.array([np.nan if r.get(f) is None else r[f] for r in values], float) for fs in SCALES.values() for f in fs}
     fold = np.array([zlib.crc32(b.encode()) % FOLDS for b in book])
-    return X, np.array(corpus), np.array(level), np.array(book), np.array(length, float), fold, levels
+    return X, np.array(corpus), np.array(level), np.array(book), np.array([length, per_sentence], float), fold, levels
 
 
 def variants(scale):
@@ -100,11 +104,11 @@ def fit_one(task):
 
 def resample(task):
     """The statistics of every score in one block of resamples of whole books."""
-    seed, scores, y, length, members = task
+    seed, scores, y, controls, members = task
     rng, out = np.random.default_rng(seed), []
     for _ in range(BLOCK):
         i = np.concatenate([members[b] for b in rng.integers(len(members), size=len(members))])
-        out.append(with_level([s[i] for s in scores], y[i], length[i]))
+        out.append(with_level([s[i] for s in scores], y[i], controls[:, i]))
     return np.array(out)
 
 
@@ -114,10 +118,11 @@ def cell(value, draws):
 
 def main():
     features = {f: {"scale": s, "weight": {}, "corpora": {}} for s, fs in SCALES.items() for f in fs}
-    out = {"steps": STEPS, "scales": {s: {} for s in SCALES}, "without_group": {}, "features": features}
+    out = {"steps": STEPS, "scales": {s: {} for s in SCALES},
+           "scales_at_equal_sentence_length": {s: {} for s in SCALES}, "without_group": {}, "features": features}
     with ProcessPoolExecutor(WORKERS) as pool:
         for lang in CORPORA:
-            X, corpus, level, book, length, fold, levels = read(lang)
+            X, corpus, level, book, controls, fold, levels = read(lang)
             n_levels = {n: len(ls) for n, ls in levels.items()}
             names = [(s, v) for s in SCALES for v in variants(s)]
             tasks = [(np.column_stack([X[f] for f in variants(s)[v]]), corpus, level, fold, n_levels, k)
@@ -134,15 +139,17 @@ def main():
             keys = list(score)
             for name in CORPORA[lang]:
                 at = np.flatnonzero(corpus == name)
-                y, n_words, b = level[at].astype(float), length[at], book[at]
+                y, held, b = level[at].astype(float), controls[:, at], book[at]
                 scores = [score[k][at] for k in keys]
                 members = [np.flatnonzero(b == u) for u in np.unique(b)]
-                draws = np.concatenate(list(pool.map(resample, [(seed, scores, y, n_words, members) for seed in range(BOOT // BLOCK)])))
-                values = with_level(scores, y, n_words)
+                draws = np.concatenate(list(pool.map(resample, [(seed, scores, y, held, members) for seed in range(BOOT // BLOCK)])))
+                values = with_level(scores, y, held)
                 value, drawn = dict(zip(keys, values[:, 0])), dict(zip(keys, draws[:, :, 0].T))
-                value_eq, drawn_eq = dict(zip(keys, values[:, 1])), dict(zip(keys, draws[:, :, 1].T))
+                at_equal = {kind: {k: cell(values[i, j], draws[:, i, j]) for i, k in enumerate(keys)}
+                            for j, kind in enumerate(("length", "sentence_length"), start=1)}
                 for s in SCALES:
                     out["scales"][s][name] = cell(value[s, ""], drawn[s, ""])
+                    out["scales_at_equal_sentence_length"][s][name] = at_equal["sentence_length"][s, ""]
                     change = {v: cell(value[s, v] - value[s, ""], drawn[s, v] - drawn[s, ""]) for v in variants(s) if v}
                     for v, c in change.items():
                         if v in GROUPS[s]:
@@ -151,7 +158,8 @@ def main():
                         medians = {str(label): round(float(np.nanmedian(X[v][at][y == l])), 3)
                                    for l, label in enumerate(levels[name]) if (y == l).any()}
                         features[v]["corpora"][name] = {"alone": cell(value["alone", v], drawn["alone", v]),
-                                                        "alone_at_equal_length": cell(value_eq["alone", v], drawn_eq["alone", v]),
+                                                        "alone_at_equal_length": at_equal["length"]["alone", v],
+                                                        "alone_at_equal_sentence_length": at_equal["sentence_length"]["alone", v],
                                                         "scale_change_without_it": c, "median_by_level": medians}
     (HERE / "results.json").write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     card = {"experiment": f"experiments/{HERE.name}", "features": features}

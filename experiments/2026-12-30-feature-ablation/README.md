@@ -91,3 +91,23 @@ AL| aoa_mean | 0.46 | 0.17 | -0.006 | -0.005 | -0.003 | 0.036 |
 | mean_dependency_distance | 0.33 [0.05, 0.56] | 0.38 [-0.05, 0.72] | -0.04 [-0.11, 0.03] | 0.01 [-0.47, 0.47] |
 
 On StoryWeaver the age-of-acquisition and word-length features keep 0.10 to 0.16, and the two syntactic ones do not rank the levels. In English every feature keeps most of its value.
+
+## At equal sentence length (added after #16)
+
+`experiments/2026-12-30-random-order-baseline` found that mean dependency distance cannot be told from sentence length in these corpora. The same run now also gives each feature alone with the ranks of the words per sentence held constant (partial Spearman), and the cards show it. The numbers above did not change.
+
+| | readers | years | StoryWeaver | Cuba |
+|---|---|---|---|---|
+| aoa_mean | 0.55 [0.35, 0.69] | 0.45 [0.08, 0.68] | 0.44 [0.39, 0.49] | 0.42 [0.01, 0.75] |
+| aoa_p90 | 0.53 [0.32, 0.67] | 0.46 [0.13, 0.65] | 0.45 [0.40, 0.50] | 0.41 [-0.07, 0.76] |
+| aoa_late_share | 0.53 [0.32, 0.66] | 0.46 [0.20, 0.62] | 0.45 [0.40, 0.49] | 0.24 [-0.32, 0.66] |
+| rare_word_share | 0.37 [0.15, 0.50] | 0.24 [0.04, 0.48] | 0.06 [0.01, 0.12] | 0.04 [-0.41, 0.50] |
+| letters_per_word | 0.42 [0.21, 0.56] | 0.26 [-0.12, 0.56] | 0.27 [0.22, 0.32] | 0.60 [0.26, 0.82] |
+| syllables_per_word | 0.45 [0.25, 0.60] | 0.34 [0.01, 0.56] | 0.27 [0.22, 0.32] | 0.12 [-0.34, 0.52] |
+| long_word_share | 0.48 [0.27, 0.64] | 0.34 [0.01, 0.57] | 0.27 [0.22, 0.32] | 0.54 [0.20, 0.78] |
+| clauses_per_sentence | -0.04 [-0.17, 0.12] | 0.01 [-0.32, 0.58] | 0.21 [0.15, 0.26] | 0.00 [-0.46, 0.47] |
+| mean_dependency_distance | 0.08 [-0.05, 0.24] | 0.10 [-0.17, 0.56] | 0.34 [0.29, 0.40] | 0.16 [-0.33, 0.54] |
+| lexical scale | 0.55 [0.34, 0.70] | 0.47 [0.11, 0.68] | 0.45 [0.41, 0.50] | 0.42 [-0.05, 0.76] |
+| syntactic scale | 0.02 [-0.16, 0.21] | 0.00 [-0.19, 0.28] | 0.33 [0.28, 0.39] | 0.06 [-0.40, 0.45] |
+
+In English the lexical features keep most of their value, and the two syntactic ones do not rank the levels. On StoryWeaver the syntactic ones keep 0.21 and 0.34 here, but nothing at equal text length: its longer stories also have longer sentences.
