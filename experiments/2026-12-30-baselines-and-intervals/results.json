@@ -1,0 +1,2961 @@
+{
+  "corpora": {
+    "en-school-readers": {
+      "texts": 642,
+      "books": 17,
+      "best_formula": "flesch_reading_ease",
+      "per_level": {
+        "first": {
+          "texts": 42,
+          "books": 2
+        },
+        "second": {
+          "texts": 120,
+          "books": 3
+        },
+        "third": {
+          "texts": 160,
+          "books": 4
+        },
+        "fourth": {
+          "texts": 120,
+          "books": 3
+        },
+        "fifth": {
+          "texts": 120,
+          "books": 3
+        },
+        "sixth": {
+          "texts": 40,
+          "books": 1
+        },
+        "seventh": {
+          "texts": 40,
+          "books": 1
+        }
+      },
+      "full_range": {
+        "lexical": {
+          "value": 0.6613,
+          "ci95": [
+            0.4132,
+            0.823
+          ]
+        },
+        "syntactic": {
+          "value": 0.3748,
+          "ci95": [
+            0.0565,
+            0.6039
+          ]
+        },
+        "long-word share": {
+          "value": 0.5988,
+          "ci95": [
+            0.3496,
+            0.7708
+          ]
+        },
+        "text length": {
+          "value": 0.3509,
+          "ci95": [
+            0.1615,
+            0.498
+          ]
+        },
+        "flesch_kincaid_grade": {
+          "value": 0.5253,
+          "ci95": [
+            0.2064,
+            0.7499
+          ]
+        },
+        "flesch_reading_ease": {
+          "value": 0.5639,
+          "ci95": [
+            0.259,
+            0.7685
+          ]
+        },
+        "lexical minus long-word share": {
+          "value": 0.0626,
+          "ci95": [
+            0.0095,
+            0.1132
+          ]
+        },
+        "lexical minus text length": {
+          "value": 0.3104,
+          "ci95": [
+            0.1555,
+            0.4516
+          ]
+        },
+        "lexical minus flesch_reading_ease": {
+          "value": 0.0974,
+          "ci95": [
+            0.0042,
+            0.1939
+          ]
+        }
+      },
+      "bands_of_two": {
+        "lexical": {
+          "first-second": {
+            "value": 0.6337,
+            "ci95": [
+              0.3934,
+              0.835
+            ]
+          },
+          "second-third": {
+            "value": 0.2512,
+            "ci95": [
+              -0.3464,
+              0.6443
+            ]
+          },
+          "third-fourth": {
+            "value": 0.5665,
+            "ci95": [
+              0.2042,
+              0.7633
+            ]
+          },
+          "fourth-fifth": {
+            "value": -0.0988,
+            "ci95": [
+              -0.4432,
+              0.1919
+            ]
+          },
+          "fifth-sixth": {
+            "value": 0.4825,
+            "ci95": null
+          },
+          "sixth-seventh": {
+            "value": -0.3356,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.2499,
+            "ci95": null
+          }
+        },
+        "syntactic": {
+          "first-second": {
+            "value": 0.4306,
+            "ci95": [
+              0.2064,
+              0.8006
+            ]
+          },
+          "second-third": {
+            "value": -0.2284,
+            "ci95": [
+              -0.6782,
+              0.3583
+            ]
+          },
+          "third-fourth": {
+            "value": 0.4113,
+            "ci95": [
+              -0.0494,
+              0.7482
+            ]
+          },
+          "fourth-fifth": {
+            "value": 0.1276,
+            "ci95": [
+              -0.2407,
+              0.4169
+            ]
+          },
+          "fifth-sixth": {
+            "value": 0.1386,
+            "ci95": null
+          },
+          "sixth-seventh": {
+            "value": -0.2393,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.1067,
+            "ci95": null
+          }
+        },
+        "long-word share": {
+          "first-second": {
+            "value": 0.7094,
+            "ci95": [
+              0.4359,
+              0.8619
+            ]
+          },
+          "second-third": {
+            "value": 0.2263,
+            "ci95": [
+              -0.3079,
+              0.5701
+            ]
+          },
+          "third-fourth": {
+            "value": 0.4041,
+            "ci95": [
+              0.1129,
+              0.5673
+            ]
+          },
+          "fourth-fifth": {
+            "value": -0.0449,
+            "ci95": [
+              -0.2182,
+              0.1294
+            ]
+          },
+          "fifth-sixth": {
+            "value": 0.3845,
+            "ci95": null
+          },
+          "sixth-seventh": {
+            "value": -0.1981,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.2469,
+            "ci95": null
+          }
+        },
+        "text length": {
+          "first-second": {
+            "value": 0.3183,
+            "ci95": [
+              0.1538,
+              0.5375
+            ]
+          },
+          "second-third": {
+            "value": 0.142,
+            "ci95": [
+              -0.1687,
+              0.4092
+            ]
+          },
+          "third-fourth": {
+            "value": 0.069,
+            "ci95": [
+              -0.2226,
+              0.3374
+            ]
+          },
+          "fourth-fifth": {
+            "value": 0.0638,
+            "ci95": [
+              -0.1897,
+              0.2996
+            ]
+          },
+          "fifth-sixth": {
+            "value": 0.2696,
+            "ci95": null
+          },
+          "sixth-seventh": {
+            "value": -0.1424,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.12,
+            "ci95": null
+          }
+        },
+        "flesch_kincaid_grade": {
+          "first-second": {
+            "value": 0.7265,
+            "ci95": [
+              0.4636,
+              0.8582
+            ]
+          },
+          "second-third": {
+            "value": -0.0636,
+            "ci95": [
+              -0.6052,
+              0.4598
+            ]
+          },
+          "third-fourth": {
+            "value": 0.5023,
+            "ci95": [
+              0.0452,
+              0.7135
+            ]
+          },
+          "fourth-fifth": {
+            "value": 0.0452,
+            "ci95": [
+              -0.1966,
+              0.2572
+            ]
+          },
+          "fifth-sixth": {
+            "value": 0.2306,
+            "ci95": null
+          },
+          "sixth-seventh": {
+            "value": -0.2685,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.1954,
+            "ci95": null
+          }
+        },
+        "flesch_reading_ease": {
+          "first-second": {
+            "value": 0.7244,
+            "ci95": [
+              0.4605,
+              0.8587
+            ]
+          },
+          "second-third": {
+            "value": 0.0318,
+            "ci95": [
+              -0.5774,
+              0.5192
+            ]
+          },
+          "third-fourth": {
+            "value": 0.4914,
+            "ci95": [
+              0.0595,
+              0.6901
+            ]
+          },
+          "fourth-fifth": {
+            "value": 0.0292,
+            "ci95": [
+              -0.1783,
+              0.1981
+            ]
+          },
+          "fifth-sixth": {
+            "value": 0.3056,
+            "ci95": null
+          },
+          "sixth-seventh": {
+            "value": -0.2836,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.2165,
+            "ci95": null
+          }
+        },
+        "lexical minus long-word share": {
+          "mean": {
+            "value": 0.003,
+            "ci95": null
+          }
+        },
+        "lexical minus text length": {
+          "mean": {
+            "value": 0.1299,
+            "ci95": null
+          }
+        },
+        "lexical minus flesch_reading_ease": {
+          "mean": {
+            "value": 0.0334,
+            "ci95": null
+          }
+        }
+      },
+      "bands_of_three": {
+        "lexical": {
+          "first-third": {
+            "value": 0.5062,
+            "ci95": [
+              0.0009,
+              0.8073
+            ]
+          },
+          "second-fourth": {
+            "value": 0.5274,
+            "ci95": [
+              0.0801,
+              0.7775
+            ]
+          },
+          "third-fifth": {
+            "value": 0.4393,
+            "ci95": [
+              0.0494,
+              0.6388
+            ]
+          },
+          "fourth-sixth": {
+            "value": 0.1724,
+            "ci95": null
+          },
+          "fifth-seventh": {
+            "value": 0.4122,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.4115,
+            "ci95": null
+          }
+        },
+        "syntactic": {
+          "first-third": {
+            "value": -0.0159,
+            "ci95": [
+              -0.4692,
+              0.5172
+            ]
+          },
+          "second-fourth": {
+            "value": 0.136,
+            "ci95": [
+              -0.3508,
+              0.5443
+            ]
+          },
+          "third-fifth": {
+            "value": 0.4466,
+            "ci95": [
+              0.0204,
+              0.7113
+            ]
+          },
+          "fourth-sixth": {
+            "value": 0.1826,
+            "ci95": null
+          },
+          "fifth-seventh": {
+            "value": -0.017,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.1465,
+            "ci95": null
+          }
+        },
+        "long-word share": {
+          "first-third": {
+            "value": 0.506,
+            "ci95": [
+              0.0196,
+              0.8226
+            ]
+          },
+          "second-fourth": {
+            "value": 0.4329,
+            "ci95": [
+              0.0474,
+              0.6652
+            ]
+          },
+          "third-fifth": {
+            "value": 0.3126,
+            "ci95": [
+              0.0271,
+              0.491
+            ]
+          },
+          "fourth-sixth": {
+            "value": 0.17,
+            "ci95": null
+          },
+          "fifth-seventh": {
+            "value": 0.3713,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.3586,
+            "ci95": null
+          }
+        },
+        "text length": {
+          "first-third": {
+            "value": 0.2743,
+            "ci95": [
+              0.0015,
+              0.4994
+            ]
+          },
+          "second-fourth": {
+            "value": 0.1749,
+            "ci95": [
+              -0.0681,
+              0.3612
+            ]
+          },
+          "third-fifth": {
+            "value": 0.1018,
+            "ci95": [
+              -0.1415,
+              0.3377
+            ]
+          },
+          "fourth-sixth": {
+            "value": 0.2116,
+            "ci95": null
+          },
+          "fifth-seventh": {
+            "value": 0.2024,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.193,
+            "ci95": null
+          }
+        },
+        "flesch_kincaid_grade": {
+          "first-third": {
+            "value": 0.3159,
+            "ci95": [
+              -0.2701,
+              0.7877
+            ]
+          },
+          "second-fourth": {
+            "value": 0.3056,
+            "ci95": [
+              -0.2017,
+              0.6606
+            ]
+          },
+          "third-fifth": {
+            "value": 0.4713,
+            "ci95": [
+              0.0512,
+              0.6897
+            ]
+          },
+          "fourth-sixth": {
+            "value": 0.1643,
+            "ci95": null
+          },
+          "fifth-seventh": {
+            "value": 0.0886,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.2691,
+            "ci95": null
+          }
+        },
+        "flesch_reading_ease": {
+          "first-third": {
+            "value": 0.3822,
+            "ci95": [
+              -0.2084,
+              0.8071
+            ]
+          },
+          "second-fourth": {
+            "value": 0.3561,
+            "ci95": [
+              -0.1376,
+              0.6859
+            ]
+          },
+          "third-fifth": {
+            "value": 0.4457,
+            "ci95": [
+              0.0514,
+              0.6448
+            ]
+          },
+          "fourth-sixth": {
+            "value": 0.1932,
+            "ci95": null
+          },
+          "fifth-seventh": {
+            "value": 0.192,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.3138,
+            "ci95": null
+          }
+        },
+        "lexical minus long-word share": {
+          "mean": {
+            "value": 0.0529,
+            "ci95": null
+          }
+        },
+        "lexical minus text length": {
+          "mean": {
+            "value": 0.2185,
+            "ci95": null
+          }
+        },
+        "lexical minus flesch_reading_ease": {
+          "mean": {
+            "value": 0.0977,
+            "ci95": null
+          }
+        }
+      },
+      "probability_ordered": {
+        "lexical": {
+          "first-second": {
+            "value": 0.9175,
+            "ci95": [
+              0.8274,
+              0.9902
+            ]
+          },
+          "second-third": {
+            "value": 0.6465,
+            "ci95": [
+              0.258,
+              0.8947
+            ]
+          },
+          "third-fourth": {
+            "value": 0.8305,
+            "ci95": [
+              0.632,
+              0.9709
+            ]
+          },
+          "fourth-fifth": {
+            "value": 0.443,
+            "ci95": [
+              0.2224,
+              0.6175
+            ]
+          },
+          "fifth-sixth": {
+            "value": 0.8217,
+            "ci95": null
+          },
+          "sixth-seventh": {
+            "value": 0.3063,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.6609,
+            "ci95": null
+          }
+        },
+        "syntactic": {
+          "first-second": {
+            "value": 0.7836,
+            "ci95": [
+              0.6345,
+              0.9717
+            ]
+          },
+          "second-third": {
+            "value": 0.3668,
+            "ci95": [
+              0.0799,
+              0.7259
+            ]
+          },
+          "third-fourth": {
+            "value": 0.7399,
+            "ci95": [
+              0.4679,
+              0.9521
+            ]
+          },
+          "fourth-fifth": {
+            "value": 0.5737,
+            "ci95": [
+              0.3523,
+              0.7631
+            ]
+          },
+          "fifth-sixth": {
+            "value": 0.5924,
+            "ci95": null
+          },
+          "sixth-seventh": {
+            "value": 0.3619,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.5697,
+            "ci95": null
+          }
+        },
+        "long-word share": {
+          "first-second": {
+            "value": 0.9671,
+            "ci95": [
+              0.9104,
+              1.0
+            ]
+          },
+          "second-third": {
+            "value": 0.632,
+            "ci95": [
+              0.2855,
+              0.849
+            ]
+          },
+          "third-fourth": {
+            "value": 0.7357,
+            "ci95": [
+              0.5697,
+              0.8449
+            ]
+          },
+          "fourth-fifth": {
+            "value": 0.4741,
+            "ci95": [
+              0.3606,
+              0.5857
+            ]
+          },
+          "fifth-sixth": {
+            "value": 0.7564,
+            "ci95": null
+          },
+          "sixth-seventh": {
+            "value": 0.3856,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.6585,
+            "ci95": null
+          }
+        },
+        "text length": {
+          "first-second": {
+            "value": 0.7095,
+            "ci95": [
+              0.6125,
+              0.8185
+            ]
+          },
+          "second-third": {
+            "value": 0.5828,
+            "ci95": [
+              0.396,
+              0.7497
+            ]
+          },
+          "third-fourth": {
+            "value": 0.5402,
+            "ci95": [
+              0.3531,
+              0.7127
+            ]
+          },
+          "fourth-fifth": {
+            "value": 0.5368,
+            "ci95": [
+              0.3841,
+              0.6854
+            ]
+          },
+          "fifth-sixth": {
+            "value": 0.6797,
+            "ci95": null
+          },
+          "sixth-seventh": {
+            "value": 0.4178,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.5778,
+            "ci95": null
+          }
+        },
+        "flesch_kincaid_grade": {
+          "first-second": {
+            "value": 0.9786,
+            "ci95": [
+              0.9321,
+              1.0
+            ]
+          },
+          "second-third": {
+            "value": 0.4629,
+            "ci95": [
+              0.0881,
+              0.7816
+            ]
+          },
+          "third-fourth": {
+            "value": 0.793,
+            "ci95": [
+              0.5289,
+              0.9286
+            ]
+          },
+          "fourth-fifth": {
+            "value": 0.5261,
+            "ci95": [
+              0.3804,
+              0.6618
+            ]
+          },
+          "fifth-sixth": {
+            "value": 0.6538,
+            "ci95": null
+          },
+          "sixth-seventh": {
+            "value": 0.345,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.6266,
+            "ci95": null
+          }
+        },
+        "flesch_reading_ease": {
+          "first-second": {
+            "value": 0.9772,
+            "ci95": [
+              0.9262,
+              1.0
+            ]
+          },
+          "second-third": {
+            "value": 0.5186,
+            "ci95": [
+              0.1034,
+              0.8227
+            ]
+          },
+          "third-fourth": {
+            "value": 0.7867,
+            "ci95": [
+              0.5366,
+              0.9136
+            ]
+          },
+          "fourth-fifth": {
+            "value": 0.5169,
+            "ci95": [
+              0.3848,
+              0.6225
+            ]
+          },
+          "fifth-sixth": {
+            "value": 0.7037,
+            "ci95": null
+          },
+          "sixth-seventh": {
+            "value": 0.3362,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.6399,
+            "ci95": null
+          }
+        }
+      }
+    },
+    "en-school-years": {
+      "texts": 258,
+      "books": 7,
+      "best_formula": "flesch_reading_ease",
+      "per_level": {
+        "year1": {
+          "texts": 18,
+          "books": 1
+        },
+        "year3": {
+          "texts": 40,
+          "books": 1
+        },
+        "year4": {
+          "texts": 160,
+          "books": 4
+        },
+        "year5": {
+          "texts": 40,
+          "books": 1
+        }
+      },
+      "full_range": {
+        "lexical": {
+          "value": 0.5552,
+          "ci95": [
+            0.1904,
+            0.7617
+          ]
+        },
+        "syntactic": {
+          "value": 0.3551,
+          "ci95": [
+            -0.0704,
+            0.7094
+          ]
+        },
+        "long-word share": {
+          "value": 0.4288,
+          "ci95": [
+            0.0577,
+            0.6565
+          ]
+        },
+        "text length": {
+          "value": 0.1435,
+          "ci95": [
+            -0.1251,
+            0.3524
+          ]
+        },
+        "flesch_kincaid_grade": {
+          "value": 0.4865,
+          "ci95": [
+            0.0258,
+            0.7851
+          ]
+        },
+        "flesch_reading_ease": {
+          "value": 0.5073,
+          "ci95": [
+            0.0953,
+            0.7588
+          ]
+        },
+        "lexical minus long-word share": {
+          "value": 0.1263,
+          "ci95": [
+            0.0358,
+            0.181
+          ]
+        },
+        "lexical minus text length": {
+          "value": 0.4117,
+          "ci95": [
+            -0.0141,
+            0.7516
+          ]
+        },
+        "lexical minus flesch_reading_ease": {
+          "value": 0.0478,
+          "ci95": [
+            -0.1462,
+            0.23
+          ]
+        }
+      },
+      "bands_of_two": {
+        "lexical": {
+          "year1-year3": {
+            "value": 0.7102,
+            "ci95": null
+          },
+          "year3-year4": {
+            "value": 0.2791,
+            "ci95": null
+          },
+          "year4-year5": {
+            "value": 0.3767,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.4553,
+            "ci95": null
+          }
+        },
+        "syntactic": {
+          "year1-year3": {
+            "value": 0.7079,
+            "ci95": null
+          },
+          "year3-year4": {
+            "value": 0.1691,
+            "ci95": null
+          },
+          "year4-year5": {
+            "value": 0.1325,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.3365,
+            "ci95": null
+          }
+        },
+        "long-word share": {
+          "year1-year3": {
+            "value": 0.6033,
+            "ci95": null
+          },
+          "year3-year4": {
+            "value": 0.1793,
+            "ci95": null
+          },
+          "year4-year5": {
+            "value": 0.2445,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.3424,
+            "ci95": null
+          }
+        },
+        "text length": {
+          "year1-year3": {
+            "value": -0.2974,
+            "ci95": null
+          },
+          "year3-year4": {
+            "value": 0.2342,
+            "ci95": null
+          },
+          "year4-year5": {
+            "value": 0.0311,
+            "ci95": null
+          },
+          "mean": {
+            "value": -0.0107,
+            "ci95": null
+          }
+        },
+        "flesch_kincaid_grade": {
+          "year1-year3": {
+            "value": 0.7079,
+            "ci95": null
+          },
+          "year3-year4": {
+            "value": 0.2098,
+            "ci95": null
+          },
+          "year4-year5": {
+            "value": 0.2451,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.3876,
+            "ci95": null
+          }
+        },
+        "flesch_reading_ease": {
+          "year1-year3": {
+            "value": 0.7012,
+            "ci95": null
+          },
+          "year3-year4": {
+            "value": 0.2574,
+            "ci95": null
+          },
+          "year4-year5": {
+            "value": 0.2722,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.4103,
+            "ci95": null
+          }
+        },
+        "lexical minus long-word share": {
+          "mean": {
+            "value": 0.1129,
+            "ci95": null
+          }
+        },
+        "lexical minus text length": {
+          "mean": {
+            "value": 0.466,
+            "ci95": null
+          }
+        },
+        "lexical minus flesch_reading_ease": {
+          "mean": {
+            "value": 0.045,
+            "ci95": null
+          }
+        }
+      },
+      "bands_of_three": {
+        "lexical": {
+          "year1-year4": {
+            "value": 0.4556,
+            "ci95": null
+          },
+          "year3-year5": {
+            "value": 0.457,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.4563,
+            "ci95": null
+          }
+        },
+        "syntactic": {
+          "year1-year4": {
+            "value": 0.3157,
+            "ci95": null
+          },
+          "year3-year5": {
+            "value": 0.2389,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.2773,
+            "ci95": null
+          }
+        },
+        "long-word share": {
+          "year1-year4": {
+            "value": 0.3618,
+            "ci95": null
+          },
+          "year3-year5": {
+            "value": 0.3155,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.3386,
+            "ci95": null
+          }
+        },
+        "text length": {
+          "year1-year4": {
+            "value": 0.1436,
+            "ci95": null
+          },
+          "year3-year5": {
+            "value": 0.1981,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.1708,
+            "ci95": null
+          }
+        },
+        "flesch_kincaid_grade": {
+          "year1-year4": {
+            "value": 0.4096,
+            "ci95": null
+          },
+          "year3-year5": {
+            "value": 0.363,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.3863,
+            "ci95": null
+          }
+        },
+        "flesch_reading_ease": {
+          "year1-year4": {
+            "value": 0.4397,
+            "ci95": null
+          },
+          "year3-year5": {
+            "value": 0.3967,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.4182,
+            "ci95": null
+          }
+        },
+        "lexical minus long-word share": {
+          "mean": {
+            "value": 0.1177,
+            "ci95": null
+          }
+        },
+        "lexical minus text length": {
+          "mean": {
+            "value": 0.2855,
+            "ci95": null
+          }
+        },
+        "lexical minus flesch_reading_ease": {
+          "mean": {
+            "value": 0.0381,
+            "ci95": null
+          }
+        }
+      },
+      "probability_ordered": {
+        "lexical": {
+          "year1-year3": {
+            "value": 0.9431,
+            "ci95": null
+          },
+          "year3-year4": {
+            "value": 0.7014,
+            "ci95": null
+          },
+          "year4-year5": {
+            "value": 0.7719,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.8054,
+            "ci95": null
+          }
+        },
+        "syntactic": {
+          "year1-year3": {
+            "value": 0.9417,
+            "ci95": null
+          },
+          "year3-year4": {
+            "value": 0.622,
+            "ci95": null
+          },
+          "year4-year5": {
+            "value": 0.5956,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.7198,
+            "ci95": null
+          }
+        },
+        "long-word share": {
+          "year1-year3": {
+            "value": 0.8764,
+            "ci95": null
+          },
+          "year3-year4": {
+            "value": 0.6294,
+            "ci95": null
+          },
+          "year4-year5": {
+            "value": 0.6765,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.7274,
+            "ci95": null
+          }
+        },
+        "text length": {
+          "year1-year3": {
+            "value": 0.3146,
+            "ci95": null
+          },
+          "year3-year4": {
+            "value": 0.669,
+            "ci95": null
+          },
+          "year4-year5": {
+            "value": 0.5224,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.502,
+            "ci95": null
+          }
+        },
+        "flesch_kincaid_grade": {
+          "year1-year3": {
+            "value": 0.9417,
+            "ci95": null
+          },
+          "year3-year4": {
+            "value": 0.6514,
+            "ci95": null
+          },
+          "year4-year5": {
+            "value": 0.6769,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.7566,
+            "ci95": null
+          }
+        },
+        "flesch_reading_ease": {
+          "year1-year3": {
+            "value": 0.9375,
+            "ci95": null
+          },
+          "year3-year4": {
+            "value": 0.6858,
+            "ci95": null
+          },
+          "year4-year5": {
+            "value": 0.6964,
+            "ci95": null
+          },
+          "mean": {
+            "value": 0.7732,
+            "ci95": null
+          }
+        }
+      }
+    },
+    "es-storyweaver": {
+      "texts": 1383,
+      "books": 1373,
+      "best_formula": "crawford",
+      "per_level": {
+        "level5": {
+          "texts": 96,
+          "books": 96
+        },
+        "level1": {
+          "texts": 457,
+          "books": 449
+        },
+        "level2": {
+          "texts": 398,
+          "books": 398
+        },
+        "level3": {
+          "texts": 250,
+          "books": 249
+        },
+        "level4": {
+          "texts": 182,
+          "books": 181
+        }
+      },
+      "full_range": {
+        "lexical": {
+          "value": 0.5047,
+          "ci95": [
+            0.4634,
+            0.5501
+          ]
+        },
+        "syntactic": {
+          "value": 0.4327,
+          "ci95": [
+            0.3824,
+            0.4819
+          ]
+        },
+        "long-word share": {
+          "value": 0.3101,
+          "ci95": [
+            0.2554,
+            0.3624
+          ]
+        },
+        "text length": {
+          "value": 0.8159,
+          "ci95": [
+            0.7926,
+            0.8367
+          ]
+        },
+        "fernandez_huerta": {
+          "value": 0.3124,
+          "ci95": [
+            0.2573,
+            0.3649
+          ]
+        },
+        "szigriszt_pazos": {
+          "value": 0.3117,
+          "ci95": [
+            0.2561,
+            0.3644
+          ]
+        },
+        "crawford": {
+          "value": 0.3674,
+          "ci95": [
+            0.314,
+            0.4183
+          ]
+        },
+        "lexical minus long-word share": {
+          "value": 0.1946,
+          "ci95": [
+            0.1457,
+            0.2437
+          ]
+        },
+        "lexical minus text length": {
+          "value": -0.3112,
+          "ci95": [
+            -0.3521,
+            -0.2664
+          ]
+        },
+        "lexical minus crawford": {
+          "value": 0.1373,
+          "ci95": [
+            0.0858,
+            0.189
+          ]
+        }
+      },
+      "bands_of_two": {
+        "lexical": {
+          "level5-level1": {
+            "value": 0.0973,
+            "ci95": [
+              0.0065,
+              0.1832
+            ]
+          },
+          "level1-level2": {
+            "value": 0.261,
+            "ci95": [
+              0.1969,
+              0.325
+            ]
+          },
+          "level2-level3": {
+            "value": 0.3574,
+            "ci95": [
+              0.2876,
+              0.4259
+            ]
+          },
+          "level3-level4": {
+            "value": 0.1577,
+            "ci95": [
+              0.0693,
+              0.2504
+            ]
+          },
+          "mean": {
+            "value": 0.2184,
+            "ci95": [
+              0.1896,
+              0.2478
+            ]
+          }
+        },
+        "syntactic": {
+          "level5-level1": {
+            "value": 0.1332,
+            "ci95": [
+              0.0363,
+              0.2348
+            ]
+          },
+          "level1-level2": {
+            "value": 0.2474,
+            "ci95": [
+              0.1841,
+              0.3096
+            ]
+          },
+          "level2-level3": {
+            "value": 0.2718,
+            "ci95": [
+              0.1966,
+              0.3449
+            ]
+          },
+          "level3-level4": {
+            "value": 0.1612,
+            "ci95": [
+              0.0737,
+              0.2489
+            ]
+          },
+          "mean": {
+            "value": 0.2034,
+            "ci95": [
+              0.1699,
+              0.236
+            ]
+          }
+        },
+        "long-word share": {
+          "level5-level1": {
+            "value": -0.0364,
+            "ci95": [
+              -0.1336,
+              0.0619
+            ]
+          },
+          "level1-level2": {
+            "value": 0.2021,
+            "ci95": [
+              0.1362,
+              0.2647
+            ]
+          },
+          "level2-level3": {
+            "value": 0.1874,
+            "ci95": [
+              0.1149,
+              0.2603
+            ]
+          },
+          "level3-level4": {
+            "value": 0.1221,
+            "ci95": [
+              0.0261,
+              0.22
+            ]
+          },
+          "mean": {
+            "value": 0.1188,
+            "ci95": [
+              0.0888,
+              0.1482
+            ]
+          }
+        },
+        "text length": {
+          "level5-level1": {
+            "value": 0.3587,
+            "ci95": [
+              0.2733,
+              0.4376
+            ]
+          },
+          "level1-level2": {
+            "value": 0.6201,
+            "ci95": [
+              0.5768,
+              0.6616
+            ]
+          },
+          "level2-level3": {
+            "value": 0.6001,
+            "ci95": [
+              0.5446,
+              0.6494
+            ]
+          },
+          "level3-level4": {
+            "value": 0.3416,
+            "ci95": [
+              0.2529,
+              0.4299
+            ]
+          },
+          "mean": {
+            "value": 0.4802,
+            "ci95": [
+              0.4502,
+              0.5109
+            ]
+          }
+        },
+        "fernandez_huerta": {
+          "level5-level1": {
+            "value": -0.1015,
+            "ci95": [
+              -0.1934,
+              -0.0042
+            ]
+          },
+          "level1-level2": {
+            "value": 0.2453,
+            "ci95": [
+              0.1814,
+              0.3079
+            ]
+          },
+          "level2-level3": {
+            "value": 0.1671,
+            "ci95": [
+              0.0902,
+              0.2413
+            ]
+          },
+          "level3-level4": {
+            "value": 0.1342,
+            "ci95": [
+              0.0426,
+              0.2284
+            ]
+          },
+          "mean": {
+            "value": 0.1113,
+            "ci95": [
+              0.0802,
+              0.1412
+            ]
+          }
+        },
+        "szigriszt_pazos": {
+          "level5-level1": {
+            "value": -0.1023,
+            "ci95": [
+              -0.1942,
+              -0.0053
+            ]
+          },
+          "level1-level2": {
+            "value": 0.2447,
+            "ci95": [
+              0.1811,
+              0.308
+            ]
+          },
+          "level2-level3": {
+            "value": 0.1656,
+            "ci95": [
+              0.0882,
+              0.24
+            ]
+          },
+          "level3-level4": {
+            "value": 0.1359,
+            "ci95": [
+              0.0438,
+              0.2302
+            ]
+          },
+          "mean": {
+            "value": 0.111,
+            "ci95": [
+              0.0799,
+              0.1409
+            ]
+          }
+        },
+        "crawford": {
+          "level5-level1": {
+            "value": 0.0636,
+            "ci95": [
+              -0.039,
+              0.1656
+            ]
+          },
+          "level1-level2": {
+            "value": 0.2855,
+            "ci95": [
+              0.2204,
+              0.3489
+            ]
+          },
+          "level2-level3": {
+            "value": 0.1806,
+            "ci95": [
+              0.1029,
+              0.254
+            ]
+          },
+          "level3-level4": {
+            "value": 0.0611,
+            "ci95": [
+              -0.0338,
+              0.1574
+            ]
+          },
+          "mean": {
+            "value": 0.1477,
+            "ci95": [
+              0.1125,
+              0.1809
+            ]
+          }
+        },
+        "lexical minus long-word share": {
+          "mean": {
+            "value": 0.0995,
+            "ci95": [
+              0.07,
+              0.1286
+            ]
+          }
+        },
+        "lexical minus text length": {
+          "mean": {
+            "value": -0.2618,
+            "ci95": [
+              -0.2959,
+              -0.2268
+            ]
+          }
+        },
+        "lexical minus crawford": {
+          "mean": {
+            "value": 0.0707,
+            "ci95": [
+              0.0372,
+              0.1053
+            ]
+          }
+        }
+      },
+      "bands_of_three": {
+        "lexical": {
+          "level5-level2": {
+            "value": 0.2831,
+            "ci95": [
+              0.2265,
+              0.3439
+            ]
+          },
+          "level1-level3": {
+            "value": 0.428,
+            "ci95": [
+              0.3762,
+              0.4769
+            ]
+          },
+          "level2-level4": {
+            "value": 0.4243,
+            "ci95": [
+              0.3676,
+              0.4802
+            ]
+          },
+          "mean": {
+            "value": 0.3785,
+            "ci95": [
+              0.3458,
+              0.4138
+            ]
+          }
+        },
+        "syntactic": {
+          "level5-level2": {
+            "value": 0.2675,
+            "ci95": [
+              0.2042,
+              0.3344
+            ]
+          },
+          "level1-level3": {
+            "value": 0.3739,
+            "ci95": [
+              0.3191,
+              0.4251
+            ]
+          },
+          "level2-level4": {
+            "value": 0.3432,
+            "ci95": [
+              0.2783,
+              0.4078
+            ]
+          },
+          "mean": {
+            "value": 0.3282,
+            "ci95": [
+              0.2903,
+              0.365
+            ]
+          }
+        },
+        "long-word share": {
+          "level5-level2": {
+            "value": 0.1582,
+            "ci95": [
+              0.0938,
+              0.2246
+            ]
+          },
+          "level1-level3": {
+            "value": 0.2917,
+            "ci95": [
+              0.2332,
+              0.3464
+            ]
+          },
+          "level2-level4": {
+            "value": 0.2568,
+            "ci95": [
+              0.1935,
+              0.3205
+            ]
+          },
+          "mean": {
+            "value": 0.2356,
+            "ci95": [
+              0.1977,
+              0.272
+            ]
+          }
+        },
+        "text length": {
+          "level5-level2": {
+            "value": 0.6641,
+            "ci95": [
+              0.6229,
+              0.7033
+            ]
+          },
+          "level1-level3": {
+            "value": 0.7652,
+            "ci95": [
+              0.7362,
+              0.7903
+            ]
+          },
+          "level2-level4": {
+            "value": 0.666,
+            "ci95": [
+              0.6187,
+              0.7092
+            ]
+          },
+          "mean": {
+            "value": 0.6984,
+            "ci95": [
+              0.6738,
+              0.7217
+            ]
+          }
+        },
+        "fernandez_huerta": {
+          "level5-level2": {
+            "value": 0.1643,
+            "ci95": [
+              0.0987,
+              0.2328
+            ]
+          },
+          "level1-level3": {
+            "value": 0.315,
+            "ci95": [
+              0.2572,
+              0.3703
+            ]
+          },
+          "level2-level4": {
+            "value": 0.2428,
+            "ci95": [
+              0.1761,
+              0.3081
+            ]
+          },
+          "mean": {
+            "value": 0.2407,
+            "ci95": [
+              0.2016,
+              0.2789
+            ]
+          }
+        },
+        "szigriszt_pazos": {
+          "level5-level2": {
+            "value": 0.1639,
+            "ci95": [
+              0.0979,
+              0.2313
+            ]
+          },
+          "level1-level3": {
+            "value": 0.3136,
+            "ci95": [
+              0.2557,
+              0.3692
+            ]
+          },
+          "level2-level4": {
+            "value": 0.2424,
+            "ci95": [
+              0.1757,
+              0.307
+            ]
+          },
+          "mean": {
+            "value": 0.24,
+            "ci95": [
+              0.2011,
+              0.2782
+            ]
+          }
+        },
+        "crawford": {
+          "level5-level2": {
+            "value": 0.2696,
+            "ci95": [
+              0.203,
+              0.3351
+            ]
+          },
+          "level1-level3": {
+            "value": 0.3619,
+            "ci95": [
+              0.3073,
+              0.4142
+            ]
+          },
+          "level2-level4": {
+            "value": 0.1993,
+            "ci95": [
+              0.1291,
+              0.2674
+            ]
+          },
+          "mean": {
+            "value": 0.2769,
+            "ci95": [
+              0.2384,
+              0.3152
+            ]
+          }
+        },
+        "lexical minus long-word share": {
+          "mean": {
+            "value": 0.1429,
+            "ci95": [
+              0.106,
+              0.1805
+            ]
+          }
+        },
+        "lexical minus text length": {
+          "mean": {
+            "value": -0.32,
+            "ci95": [
+              -0.3544,
+              -0.2824
+            ]
+          }
+        },
+        "lexical minus crawford": {
+          "mean": {
+            "value": 0.1015,
+            "ci95": [
+              0.0608,
+              0.1431
+            ]
+          }
+        }
+      },
+      "probability_ordered": {
+        "lexical": {
+          "level5-level1": {
+            "value": 0.5741,
+            "ci95": [
+              0.5048,
+              0.6389
+            ]
+          },
+          "level1-level2": {
+            "value": 0.651,
+            "ci95": [
+              0.6141,
+              0.688
+            ]
+          },
+          "level2-level3": {
+            "value": 0.712,
+            "ci95": [
+              0.671,
+              0.7529
+            ]
+          },
+          "level3-level4": {
+            "value": 0.5922,
+            "ci95": [
+              0.5407,
+              0.6468
+            ]
+          },
+          "mean": {
+            "value": 0.6323,
+            "ci95": [
+              0.6128,
+              0.6525
+            ]
+          }
+        },
+        "syntactic": {
+          "level5-level1": {
+            "value": 0.6015,
+            "ci95": [
+              0.5284,
+              0.6784
+            ]
+          },
+          "level1-level2": {
+            "value": 0.6432,
+            "ci95": [
+              0.6064,
+              0.6791
+            ]
+          },
+          "level2-level3": {
+            "value": 0.6612,
+            "ci95": [
+              0.617,
+              0.7048
+            ]
+          },
+          "level3-level4": {
+            "value": 0.5943,
+            "ci95": [
+              0.543,
+              0.6462
+            ]
+          },
+          "mean": {
+            "value": 0.625,
+            "ci95": [
+              0.6026,
+              0.6482
+            ]
+          }
+        },
+        "long-word share": {
+          "level5-level1": {
+            "value": 0.4723,
+            "ci95": [
+              0.3982,
+              0.5469
+            ]
+          },
+          "level1-level2": {
+            "value": 0.6169,
+            "ci95": [
+              0.5787,
+              0.6533
+            ]
+          },
+          "level2-level3": {
+            "value": 0.6112,
+            "ci95": [
+              0.5678,
+              0.6547
+            ]
+          },
+          "level3-level4": {
+            "value": 0.5714,
+            "ci95": [
+              0.5153,
+              0.6287
+            ]
+          },
+          "mean": {
+            "value": 0.5679,
+            "ci95": [
+              0.5474,
+              0.5881
+            ]
+          }
+        },
+        "text length": {
+          "level5-level1": {
+            "value": 0.7734,
+            "ci95": [
+              0.7118,
+              0.8307
+            ]
+          },
+          "level1-level2": {
+            "value": 0.8589,
+            "ci95": [
+              0.834,
+              0.8829
+            ]
+          },
+          "level2-level3": {
+            "value": 0.8559,
+            "ci95": [
+              0.8245,
+              0.8849
+            ]
+          },
+          "level3-level4": {
+            "value": 0.6997,
+            "ci95": [
+              0.6485,
+              0.7508
+            ]
+          },
+          "mean": {
+            "value": 0.797,
+            "ci95": [
+              0.7777,
+              0.8168
+            ]
+          }
+        },
+        "fernandez_huerta": {
+          "level5-level1": {
+            "value": 0.4226,
+            "ci95": [
+              0.3509,
+              0.4968
+            ]
+          },
+          "level1-level2": {
+            "value": 0.642,
+            "ci95": [
+              0.6049,
+              0.6782
+            ]
+          },
+          "level2-level3": {
+            "value": 0.5991,
+            "ci95": [
+              0.5533,
+              0.6432
+            ]
+          },
+          "level3-level4": {
+            "value": 0.5784,
+            "ci95": [
+              0.5248,
+              0.633
+            ]
+          },
+          "mean": {
+            "value": 0.5605,
+            "ci95": [
+              0.5397,
+              0.5815
+            ]
+          }
+        },
+        "szigriszt_pazos": {
+          "level5-level1": {
+            "value": 0.422,
+            "ci95": [
+              0.3508,
+              0.4959
+            ]
+          },
+          "level1-level2": {
+            "value": 0.6416,
+            "ci95": [
+              0.6049,
+              0.6781
+            ]
+          },
+          "level2-level3": {
+            "value": 0.5982,
+            "ci95": [
+              0.5522,
+              0.6427
+            ]
+          },
+          "level3-level4": {
+            "value": 0.5795,
+            "ci95": [
+              0.5256,
+              0.6339
+            ]
+          },
+          "mean": {
+            "value": 0.5603,
+            "ci95": [
+              0.5397,
+              0.581
+            ]
+          }
+        },
+        "crawford": {
+          "level5-level1": {
+            "value": 0.5484,
+            "ci95": [
+              0.4697,
+              0.6256
+            ]
+          },
+          "level1-level2": {
+            "value": 0.6652,
+            "ci95": [
+              0.6276,
+              0.7022
+            ]
+          },
+          "level2-level3": {
+            "value": 0.6071,
+            "ci95": [
+              0.5608,
+              0.6516
+            ]
+          },
+          "level3-level4": {
+            "value": 0.5357,
+            "ci95": [
+              0.4803,
+              0.5918
+            ]
+          },
+          "mean": {
+            "value": 0.5891,
+            "ci95": [
+              0.5652,
+              0.6115
+            ]
+          }
+        }
+      }
+    },
+    "es-cuba-grades": {
+      "texts": 23,
+      "books": 23,
+      "best_formula": "crawford",
+      "per_level": {
+        "grade3": {
+          "texts": 5,
+          "books": 5
+        },
+        "grade4": {
+          "texts": 3,
+          "books": 3
+        },
+        "grade5": {
+          "texts": 3,
+          "books": 3
+        },
+        "grade6": {
+          "texts": 9,
+          "books": 9
+        },
+        "grade7": {
+          "texts": 0,
+          "books": 0
+        },
+        "grade8": {
+          "texts": 3,
+          "books": 3
+        }
+      },
+      "full_range": {
+        "lexical": {
+          "value": 0.4243,
+          "ci95": [
+            -0.0199,
+            0.7649
+          ]
+        },
+        "syntactic": {
+          "value": 0.0791,
+          "ci95": [
+            -0.3614,
+            0.491
+          ]
+        },
+        "long-word share": {
+          "value": 0.5168,
+          "ci95": [
+            0.1633,
+            0.7489
+          ]
+        },
+        "text length": {
+          "value": 0.3326,
+          "ci95": [
+            -0.1139,
+            0.6957
+          ]
+        },
+        "fernandez_huerta": {
+          "value": 0.114,
+          "ci95": [
+            -0.314,
+            0.4931
+          ]
+        },
+        "szigriszt_pazos": {
+          "value": 0.1295,
+          "ci95": [
+            -0.2891,
+            0.5105
+          ]
+        },
+        "crawford": {
+          "value": 0.1644,
+          "ci95": [
+            -0.2591,
+            0.5338
+          ]
+        },
+        "lexical minus long-word share": {
+          "value": -0.0925,
+          "ci95": [
+            -0.6314,
+            0.4446
+          ]
+        },
+        "lexical minus text length": {
+          "value": 0.0918,
+          "ci95": [
+            -0.6328,
+            0.7634
+          ]
+        },
+        "lexical minus crawford": {
+          "value": 0.26,
+          "ci95": [
+            -0.3734,
+            0.8347
+          ]
+        }
+      },
+      "bands_of_two": {
+        "lexical": {
+          "grade3-grade4": {
+            "value": 0.2817,
+            "ci95": [
+              -0.7255,
+              0.8993
+            ]
+          },
+          "grade4-grade5": {
+            "value": -0.2928,
+            "ci95": [
+              -1.0,
+              0.9428
+            ]
+          },
+          "grade5-grade6": {
+            "value": 0.3066,
+            "ci95": [
+              -0.2942,
+              0.7691
+            ]
+          },
+          "mean": {
+            "value": 0.0985,
+            "ci95": [
+              -0.2052,
+              0.3658
+            ]
+          }
+        },
+        "syntactic": {
+          "grade3-grade4": {
+            "value": -0.5071,
+            "ci95": [
+              -0.9075,
+              0.3627
+            ]
+          },
+          "grade4-grade5": {
+            "value": -0.0976,
+            "ci95": [
+              -1.0,
+              0.9682
+            ]
+          },
+          "grade5-grade6": {
+            "value": 0.5854,
+            "ci95": [
+              0.0507,
+              0.8607
+            ]
+          },
+          "mean": {
+            "value": -0.0064,
+            "ci95": [
+              -0.3523,
+              0.2438
+            ]
+          }
+        },
+        "long-word share": {
+          "grade3-grade4": {
+            "value": -0.169,
+            "ci95": [
+              -0.8987,
+              0.8284
+            ]
+          },
+          "grade4-grade5": {
+            "value": 0.6831,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          },
+          "grade5-grade6": {
+            "value": -0.1394,
+            "ci95": [
+              -0.7795,
+              0.6797
+            ]
+          },
+          "mean": {
+            "value": 0.1249,
+            "ci95": [
+              -0.1843,
+              0.3939
+            ]
+          }
+        },
+        "text length": {
+          "grade3-grade4": {
+            "value": -0.169,
+            "ci95": [
+              -0.8819,
+              0.6742
+            ]
+          },
+          "grade4-grade5": {
+            "value": 0.3961,
+            "ci95": [
+              -0.8314,
+              1.0
+            ]
+          },
+          "grade5-grade6": {
+            "value": 0.4468,
+            "ci95": [
+              -0.0713,
+              0.8117
+            ]
+          },
+          "mean": {
+            "value": 0.2246,
+            "ci95": [
+              -0.1446,
+              0.5691
+            ]
+          }
+        },
+        "fernandez_huerta": {
+          "grade3-grade4": {
+            "value": -0.5071,
+            "ci95": [
+              -0.9075,
+              0.2962
+            ]
+          },
+          "grade4-grade5": {
+            "value": -0.0976,
+            "ci95": [
+              -1.0,
+              0.9682
+            ]
+          },
+          "grade5-grade6": {
+            "value": 0.4181,
+            "ci95": [
+              -0.1156,
+              0.8422
+            ]
+          },
+          "mean": {
+            "value": -0.0622,
+            "ci95": [
+              -0.386,
+              0.2721
+            ]
+          }
+        },
+        "szigriszt_pazos": {
+          "grade3-grade4": {
+            "value": -0.5071,
+            "ci95": [
+              -0.9075,
+              0.2962
+            ]
+          },
+          "grade4-grade5": {
+            "value": -0.0976,
+            "ci95": [
+              -1.0,
+              0.9682
+            ]
+          },
+          "grade5-grade6": {
+            "value": 0.4181,
+            "ci95": [
+              -0.1156,
+              0.8422
+            ]
+          },
+          "mean": {
+            "value": -0.0622,
+            "ci95": [
+              -0.386,
+              0.2721
+            ]
+          }
+        },
+        "crawford": {
+          "grade3-grade4": {
+            "value": -0.7325,
+            "ci95": [
+              -0.9142,
+              -0.1754
+            ]
+          },
+          "grade4-grade5": {
+            "value": 0.2928,
+            "ci95": [
+              -0.9428,
+              1.0
+            ]
+          },
+          "grade5-grade6": {
+            "value": 0.5854,
+            "ci95": [
+              0.0585,
+              0.8673
+            ]
+          },
+          "mean": {
+            "value": 0.0486,
+            "ci95": [
+              -0.2999,
+              0.2865
+            ]
+          }
+        },
+        "lexical minus long-word share": {
+          "mean": {
+            "value": -0.0264,
+            "ci95": [
+              -0.4259,
+              0.2917
+            ]
+          }
+        },
+        "lexical minus text length": {
+          "mean": {
+            "value": -0.1261,
+            "ci95": [
+              -0.6499,
+              0.3582
+            ]
+          }
+        },
+        "lexical minus crawford": {
+          "mean": {
+            "value": 0.05,
+            "ci95": [
+              -0.3583,
+              0.4377
+            ]
+          }
+        }
+      },
+      "bands_of_three": {
+        "lexical": {
+          "grade3-grade5": {
+            "value": 0.1557,
+            "ci95": [
+              -0.5141,
+              0.7024
+            ]
+          },
+          "grade4-grade6": {
+            "value": 0.0244,
+            "ci95": [
+              -0.5825,
+              0.6762
+            ]
+          },
+          "mean": {
+            "value": 0.09,
+            "ci95": [
+              -0.3147,
+              0.4653
+            ]
+          }
+        },
+        "syntactic": {
+          "grade3-grade5": {
+            "value": -0.5644,
+            "ci95": [
+              -0.8885,
+              -0.0138
+            ]
+          },
+          "grade4-grade6": {
+            "value": 0.5611,
+            "ci95": [
+              0.0573,
+              0.8467
+            ]
+          },
+          "mean": {
+            "value": -0.0016,
+            "ci95": [
+              -0.2465,
+              0.267
+            ]
+          }
+        },
+        "long-word share": {
+          "grade3-grade5": {
+            "value": 0.2822,
+            "ci95": [
+              -0.5208,
+              0.8688
+            ]
+          },
+          "grade4-grade6": {
+            "value": 0.2562,
+            "ci95": [
+              -0.3888,
+              0.78
+            ]
+          },
+          "mean": {
+            "value": 0.2692,
+            "ci95": [
+              0.0103,
+              0.5177
+            ]
+          }
+        },
+        "text length": {
+          "grade3-grade5": {
+            "value": 0.1024,
+            "ci95": [
+              -0.5997,
+              0.7988
+            ]
+          },
+          "grade4-grade6": {
+            "value": 0.7149,
+            "ci95": [
+              0.3418,
+              0.868
+            ]
+          },
+          "mean": {
+            "value": 0.4087,
+            "ci95": [
+              0.0462,
+              0.7476
+            ]
+          }
+        },
+        "fernandez_huerta": {
+          "grade3-grade5": {
+            "value": -0.5644,
+            "ci95": [
+              -0.8923,
+              0.0364
+            ]
+          },
+          "grade4-grade6": {
+            "value": 0.5611,
+            "ci95": [
+              0.0194,
+              0.8168
+            ]
+          },
+          "mean": {
+            "value": -0.0016,
+            "ci95": [
+              -0.3028,
+              0.3079
+            ]
+          }
+        },
+        "szigriszt_pazos": {
+          "grade3-grade5": {
+            "value": -0.5644,
+            "ci95": [
+              -0.8923,
+              0.0364
+            ]
+          },
+          "grade4-grade6": {
+            "value": 0.5611,
+            "ci95": [
+              0.0194,
+              0.8168
+            ]
+          },
+          "mean": {
+            "value": -0.0016,
+            "ci95": [
+              -0.3028,
+              0.3079
+            ]
+          }
+        },
+        "crawford": {
+          "grade3-grade5": {
+            "value": -0.5158,
+            "ci95": [
+              -0.8811,
+              0.1451
+            ]
+          },
+          "grade4-grade6": {
+            "value": 0.6587,
+            "ci95": [
+              0.2395,
+              0.877
+            ]
+          },
+          "mean": {
+            "value": 0.0715,
+            "ci95": [
+              -0.1986,
+              0.3977
+            ]
+          }
+        },
+        "lexical minus long-word share": {
+          "mean": {
+            "value": -0.1791,
+            "ci95": [
+              -0.7813,
+              0.354
+            ]
+          }
+        },
+        "lexical minus text length": {
+          "mean": {
+            "value": -0.3186,
+            "ci95": [
+              -0.9246,
+              0.2839
+            ]
+          }
+        },
+        "lexical minus crawford": {
+          "mean": {
+            "value": 0.0186,
+            "ci95": [
+              -0.4743,
+              0.4452
+            ]
+          }
+        }
+      },
+      "probability_ordered": {
+        "lexical": {
+          "grade3-grade4": {
+            "value": 0.6667,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          },
+          "grade4-grade5": {
+            "value": 0.3333,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          },
+          "grade5-grade6": {
+            "value": 0.7037,
+            "ci95": [
+              0.2857,
+              1.0
+            ]
+          },
+          "mean": {
+            "value": 0.5679,
+            "ci95": [
+              0.3889,
+              0.7292
+            ]
+          }
+        },
+        "syntactic": {
+          "grade3-grade4": {
+            "value": 0.2,
+            "ci95": [
+              0.0,
+              0.75
+            ]
+          },
+          "grade4-grade5": {
+            "value": 0.4444,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          },
+          "grade5-grade6": {
+            "value": 0.8889,
+            "ci95": [
+              0.5455,
+              1.0
+            ]
+          },
+          "mean": {
+            "value": 0.5111,
+            "ci95": [
+              0.3333,
+              0.6667
+            ]
+          }
+        },
+        "long-word share": {
+          "grade3-grade4": {
+            "value": 0.4,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          },
+          "grade4-grade5": {
+            "value": 0.8889,
+            "ci95": [
+              0.5,
+              1.0
+            ]
+          },
+          "grade5-grade6": {
+            "value": 0.4074,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          },
+          "mean": {
+            "value": 0.5654,
+            "ci95": [
+              0.3542,
+              0.7333
+            ]
+          }
+        },
+        "text length": {
+          "grade3-grade4": {
+            "value": 0.4,
+            "ci95": [
+              0.0,
+              0.9216
+            ]
+          },
+          "grade4-grade5": {
+            "value": 0.7222,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          },
+          "grade5-grade6": {
+            "value": 0.7963,
+            "ci95": [
+              0.45,
+              1.0
+            ]
+          },
+          "mean": {
+            "value": 0.6395,
+            "ci95": [
+              0.455,
+              0.8454
+            ]
+          }
+        },
+        "fernandez_huerta": {
+          "grade3-grade4": {
+            "value": 0.2,
+            "ci95": [
+              0.0,
+              0.6667
+            ]
+          },
+          "grade4-grade5": {
+            "value": 0.4444,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          },
+          "grade5-grade6": {
+            "value": 0.7778,
+            "ci95": [
+              0.4286,
+              1.0
+            ]
+          },
+          "mean": {
+            "value": 0.4741,
+            "ci95": [
+              0.3062,
+              0.6667
+            ]
+          }
+        },
+        "szigriszt_pazos": {
+          "grade3-grade4": {
+            "value": 0.2,
+            "ci95": [
+              0.0,
+              0.6667
+            ]
+          },
+          "grade4-grade5": {
+            "value": 0.4444,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          },
+          "grade5-grade6": {
+            "value": 0.7778,
+            "ci95": [
+              0.4286,
+              1.0
+            ]
+          },
+          "mean": {
+            "value": 0.4741,
+            "ci95": [
+              0.3062,
+              0.6667
+            ]
+          }
+        },
+        "crawford": {
+          "grade3-grade4": {
+            "value": 0.0667,
+            "ci95": [
+              0.0,
+              0.3856
+            ]
+          },
+          "grade4-grade5": {
+            "value": 0.6667,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          },
+          "grade5-grade6": {
+            "value": 0.8889,
+            "ci95": [
+              0.5464,
+              1.0
+            ]
+          },
+          "mean": {
+            "value": 0.5407,
+            "ci95": [
+              0.3697,
+              0.6667
+            ]
+          }
+        }
+      }
+    }
+  },
+  "spanish_formulas": {
+    "es-storyweaver": {
+      "texts": 1383,
+      "spearman": {
+        "fernandez_huerta ~ szigriszt_pazos": 0.9998,
+        "fernandez_huerta ~ crawford": 0.7549,
+        "fernandez_huerta ~ words_per_sentence": 0.4532,
+        "fernandez_huerta ~ syllables_per_word": 0.8957,
+        "szigriszt_pazos ~ crawford": 0.7447,
+        "szigriszt_pazos ~ words_per_sentence": 0.4386,
+        "szigriszt_pazos ~ syllables_per_word": 0.9039,
+        "crawford ~ words_per_sentence": 0.8946,
+        "crawford ~ syllables_per_word": 0.4777
+      },
+      "pairs_reversed": {
+        "fernandez_huerta ~ szigriszt_pazos": 0.0057,
+        "fernandez_huerta ~ crawford": 0.2008,
+        "szigriszt_pazos ~ crawford": 0.2064
+      }
+    },
+    "es-cuba-grades": {
+      "texts": 23,
+      "spearman": {
+        "fernandez_huerta ~ szigriszt_pazos": 0.999,
+        "fernandez_huerta ~ crawford": 0.9121,
+        "fernandez_huerta ~ words_per_sentence": 0.8113,
+        "fernandez_huerta ~ syllables_per_word": -0.0188,
+        "szigriszt_pazos ~ crawford": 0.918,
+        "szigriszt_pazos ~ words_per_sentence": 0.7984,
+        "szigriszt_pazos ~ syllables_per_word": 0.0,
+        "crawford ~ words_per_sentence": 0.7006,
+        "crawford ~ syllables_per_word": 0.1235
+      },
+      "pairs_reversed": {
+        "fernandez_huerta ~ szigriszt_pazos": 0.004,
+        "fernandez_huerta ~ crawford": 0.1186,
+        "szigriszt_pazos ~ crawford": 0.1146
+      }
+    }
+  }
+}
