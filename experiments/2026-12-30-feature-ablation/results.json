@@ -1,0 +1,1077 @@
+{
+  "steps": 1000,
+  "scales": {
+    "lexical": {
+      "en-school-readers": {
+        "value": 0.6614,
+        "ci95": [
+          0.4134,
+          0.8231
+        ]
+      },
+      "en-school-years": {
+        "value": 0.5551,
+        "ci95": [
+          0.1903,
+          0.7617
+        ]
+      },
+      "es-storyweaver": {
+        "value": 0.5047,
+        "ci95": [
+          0.4634,
+          0.55
+        ]
+      },
+      "es-cuba-grades": {
+        "value": 0.4243,
+        "ci95": [
+          -0.0199,
+          0.7649
+        ]
+      }
+    },
+    "syntactic": {
+      "en-school-readers": {
+        "value": 0.3747,
+        "ci95": [
+          0.0566,
+          0.6039
+        ]
+      },
+      "en-school-years": {
+        "value": 0.3549,
+        "ci95": [
+          -0.0704,
+          0.7083
+        ]
+      },
+      "es-storyweaver": {
+        "value": 0.4327,
+        "ci95": [
+          0.3824,
+          0.4819
+        ]
+      },
+      "es-cuba-grades": {
+        "value": 0.0791,
+        "ci95": [
+          -0.3614,
+          0.491
+        ]
+      }
+    }
+  },
+  "without_group": {
+    "age of acquisition": {
+      "en-school-readers": {
+        "value": -0.0479,
+        "ci95": [
+          -0.104,
+          -0.002
+        ]
+      },
+      "en-school-years": {
+        "value": -0.1,
+        "ci95": [
+          -0.1522,
+          -0.0175
+        ]
+      },
+      "es-storyweaver": {
+        "value": -0.1936,
+        "ci95": [
+          -0.2433,
+          -0.1448
+        ]
+      },
+      "es-cuba-grades": {
+        "value": 0.0976,
+        "ci95": [
+          -0.4717,
+          0.6447
+        ]
+      }
+    },
+    "word length": {
+      "en-school-readers": {
+        "value": -0.0044,
+        "ci95": [
+          -0.0215,
+          0.0133
+        ]
+      },
+      "en-school-years": {
+        "value": 0.008,
+        "ci95": [
+          -0.0376,
+          0.0784
+        ]
+      },
+      "es-storyweaver": {
+        "value": -0.0012,
+        "ci95": [
+          -0.0065,
+          0.0046
+        ]
+      },
+      "es-cuba-grades": {
+        "value": -0.0267,
+        "ci95": [
+          -0.1231,
+          0.0267
+        ]
+      }
+    },
+    "word length and rare words": {
+      "en-school-readers": {
+        "value": -0.004,
+        "ci95": [
+          -0.0214,
+          0.0144
+        ]
+      },
+      "en-school-years": {
+        "value": 0.008,
+        "ci95": [
+          -0.0376,
+          0.0784
+        ]
+      },
+      "es-storyweaver": {
+        "value": -0.0012,
+        "ci95": [
+          -0.0064,
+          0.0046
+        ]
+      },
+      "es-cuba-grades": {
+        "value": -0.0267,
+        "ci95": [
+          -0.1231,
+          0.0267
+        ]
+      }
+    }
+  },
+  "features": {
+    "aoa_mean": {
+      "scale": "lexical",
+      "weight": {
+        "en": 0.4619,
+        "es": 0.1748
+      },
+      "corpora": {
+        "en-school-readers": {
+          "alone": {
+            "value": 0.6586,
+            "ci95": [
+              0.4217,
+              0.8123
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.006,
+            "ci95": [
+              -0.0122,
+              0.0006
+            ]
+          },
+          "median_by_level": {
+            "first": 4.398,
+            "second": 5.065,
+            "third": 5.311,
+            "fourth": 6.006,
+            "fifth": 5.876,
+            "sixth": 6.876,
+            "seventh": 6.301
+          }
+        },
+        "en-school-years": {
+          "alone": {
+            "value": 0.5403,
+            "ci95": [
+              0.1554,
+              0.7608
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0049,
+            "ci95": [
+              -0.0136,
+              0.0076
+            ]
+          },
+          "median_by_level": {
+            "year1": 4.305,
+            "year3": 5.028,
+            "year4": 5.353,
+            "year5": 6.138
+          }
+        },
+        "es-storyweaver": {
+          "alone": {
+            "value": 0.4921,
+            "ci95": [
+              0.4478,
+              0.5356
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0029,
+            "ci95": [
+              -0.0074,
+              0.0022
+            ]
+          },
+          "median_by_level": {
+            "level5": 4.072,
+            "level1": 4.15,
+            "level2": 4.32,
+            "level3": 4.661,
+            "level4": 4.747
+          }
+        },
+        "es-cuba-grades": {
+          "alone": {
+            "value": 0.3946,
+            "ci95": [
+              -0.0232,
+              0.7343
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.036,
+            "ci95": [
+              -0.0707,
+              0.174
+            ]
+          },
+          "median_by_level": {
+            "grade3": 4.23,
+            "grade4": 4.752,
+            "grade5": 4.472,
+            "grade6": 4.578,
+            "grade8": 5.043
+          }
+        }
+      }
+    },
+    "aoa_p90": {
+      "scale": "lexical",
+      "weight": {
+        "en": 0.821,
+        "es": 0.8587
+      },
+      "corpora": {
+        "en-school-readers": {
+          "alone": {
+            "value": 0.6433,
+            "ci95": [
+              0.4024,
+              0.7946
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0008,
+            "ci95": [
+              -0.0089,
+              0.0102
+            ]
+          },
+          "median_by_level": {
+            "first": 5.945,
+            "second": 7.01,
+            "third": 7.785,
+            "fourth": 9.21,
+            "fifth": 9.205,
+            "sixth": 10.65,
+            "seventh": 9.825
+          }
+        },
+        "en-school-years": {
+          "alone": {
+            "value": 0.5548,
+            "ci95": [
+              0.1755,
+              0.7478
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0118,
+            "ci95": [
+              -0.044,
+              0.0159
+            ]
+          },
+          "median_by_level": {
+            "year1": 6.025,
+            "year3": 7.165,
+            "year4": 7.745,
+            "year5": 9.595
+          }
+        },
+        "es-storyweaver": {
+          "alone": {
+            "value": 0.503,
+            "ci95": [
+              0.4616,
+              0.5482
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0171,
+            "ci95": [
+              -0.0387,
+              0.003
+            ]
+          },
+          "median_by_level": {
+            "level5": 5.71,
+            "level1": 5.86,
+            "level2": 6.33,
+            "level3": 6.9,
+            "level4": 7.09
+          }
+        },
+        "es-cuba-grades": {
+          "alone": {
+            "value": 0.4152,
+            "ci95": [
+              -0.0286,
+              0.7451
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0493,
+            "ci95": [
+              -0.2777,
+              0.1631
+            ]
+          },
+          "median_by_level": {
+            "grade3": 6.36,
+            "grade4": 7.36,
+            "grade5": 6.58,
+            "grade6": 6.76,
+            "grade8": 7.82
+          }
+        }
+      }
+    },
+    "aoa_late_share": {
+      "scale": "lexical",
+      "weight": {
+        "en": 0.0,
+        "es": 0.0
+      },
+      "corpora": {
+        "en-school-readers": {
+          "alone": {
+            "value": 0.64,
+            "ci95": [
+              0.4051,
+              0.7819
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "median_by_level": {
+            "first": 0.0,
+            "second": 0.028,
+            "third": 0.049,
+            "fourth": 0.111,
+            "fifth": 0.114,
+            "sixth": 0.206,
+            "seventh": 0.147
+          }
+        },
+        "en-school-years": {
+          "alone": {
+            "value": 0.5611,
+            "ci95": [
+              0.2518,
+              0.7298
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "median_by_level": {
+            "year1": 0.0,
+            "year3": 0.021,
+            "year4": 0.053,
+            "year5": 0.134
+          }
+        },
+        "es-storyweaver": {
+          "alone": {
+            "value": 0.4931,
+            "ci95": [
+              0.4483,
+              0.5375
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "median_by_level": {
+            "level5": 0.0,
+            "level1": 0.0,
+            "level2": 0.0,
+            "level3": 0.007,
+            "level4": 0.014
+          }
+        },
+        "es-cuba-grades": {
+          "alone": {
+            "value": 0.2246,
+            "ci95": [
+              -0.3116,
+              0.6499
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "median_by_level": {
+            "grade3": 0.0,
+            "grade4": 0.029,
+            "grade5": 0.0,
+            "grade6": 0.004,
+            "grade8": 0.07
+          }
+        }
+      }
+    },
+    "rare_word_share": {
+      "scale": "lexical",
+      "weight": {
+        "en": 0.0,
+        "es": 0.0
+      },
+      "corpora": {
+        "en-school-readers": {
+          "alone": {
+            "value": 0.4709,
+            "ci95": [
+              0.2602,
+              0.6092
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0007,
+            "ci95": [
+              -0.0003,
+              0.0022
+            ]
+          },
+          "median_by_level": {
+            "first": 0.039,
+            "second": 0.063,
+            "third": 0.085,
+            "fourth": 0.102,
+            "fifth": 0.092,
+            "sixth": 0.133,
+            "seventh": 0.13
+          }
+        },
+        "en-school-years": {
+          "alone": {
+            "value": 0.3007,
+            "ci95": [
+              0.0473,
+              0.57
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0004,
+            "ci95": [
+              -0.0021,
+              0.0016
+            ]
+          },
+          "median_by_level": {
+            "year1": 0.045,
+            "year3": 0.076,
+            "year4": 0.08,
+            "year5": 0.099
+          }
+        },
+        "es-storyweaver": {
+          "alone": {
+            "value": 0.0304,
+            "ci95": [
+              -0.0229,
+              0.0853
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "median_by_level": {
+            "level5": 0.133,
+            "level1": 0.13,
+            "level2": 0.139,
+            "level3": 0.135,
+            "level4": 0.135
+          }
+        },
+        "es-cuba-grades": {
+          "alone": {
+            "value": 0.0185,
+            "ci95": [
+              -0.4137,
+              0.4441
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "median_by_level": {
+            "grade3": 0.133,
+            "grade4": 0.17,
+            "grade5": 0.165,
+            "grade6": 0.101,
+            "grade8": 0.2
+          }
+        }
+      }
+    },
+    "letters_per_word": {
+      "scale": "lexical",
+      "weight": {
+        "en": 0.0,
+        "es": 0.0
+      },
+      "corpora": {
+        "en-school-readers": {
+          "alone": {
+            "value": 0.5477,
+            "ci95": [
+              0.3085,
+              0.712
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0002,
+            "ci95": [
+              -0.0006,
+              0.0001
+            ]
+          },
+          "median_by_level": {
+            "first": 3.407,
+            "second": 3.921,
+            "third": 4.0,
+            "fourth": 4.149,
+            "fifth": 4.132,
+            "sixth": 4.561,
+            "seventh": 4.356
+          }
+        },
+        "en-school-years": {
+          "alone": {
+            "value": 0.3674,
+            "ci95": [
+              -0.0509,
+              0.6456
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0004,
+            "ci95": [
+              -0.0013,
+              0.0012
+            ]
+          },
+          "median_by_level": {
+            "year1": 3.55,
+            "year3": 4.034,
+            "year4": 4.036,
+            "year5": 4.291
+          }
+        },
+        "es-storyweaver": {
+          "alone": {
+            "value": 0.2771,
+            "ci95": [
+              0.2251,
+              0.3304
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "median_by_level": {
+            "level5": 4.324,
+            "level1": 4.33,
+            "level2": 4.466,
+            "level3": 4.538,
+            "level4": 4.577
+          }
+        },
+        "es-cuba-grades": {
+          "alone": {
+            "value": 0.5518,
+            "ci95": [
+              0.2034,
+              0.7815
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "median_by_level": {
+            "grade3": 4.022,
+            "grade4": 3.821,
+            "grade5": 4.073,
+            "grade6": 4.111,
+            "grade8": 4.248
+          }
+        }
+      }
+    },
+    "syllables_per_word": {
+      "scale": "lexical",
+      "weight": {
+        "en": 0.2046,
+        "es": 0.0846
+      },
+      "corpora": {
+        "en-school-readers": {
+          "alone": {
+            "value": 0.5697,
+            "ci95": [
+              0.3201,
+              0.7428
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0016,
+            "ci95": [
+              -0.0043,
+              0.0069
+            ]
+          },
+          "median_by_level": {
+            "first": 1.088,
+            "second": 1.213,
+            "third": 1.252,
+            "fourth": 1.304,
+            "fifth": 1.304,
+            "sixth": 1.428,
+            "seventh": 1.356
+          }
+        },
+        "en-school-years": {
+          "alone": {
+            "value": 0.4218,
+            "ci95": [
+              0.0532,
+              0.6579
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0026,
+            "ci95": [
+              -0.0091,
+              0.0027
+            ]
+          },
+          "median_by_level": {
+            "year1": 1.127,
+            "year3": 1.232,
+            "year4": 1.273,
+            "year5": 1.327
+          }
+        },
+        "es-storyweaver": {
+          "alone": {
+            "value": 0.2855,
+            "ci95": [
+              0.232,
+              0.3373
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0009,
+            "ci95": [
+              -0.004,
+              0.0026
+            ]
+          },
+          "median_by_level": {
+            "level5": 1.887,
+            "level1": 1.872,
+            "level2": 1.921,
+            "level3": 1.944,
+            "level4": 1.975
+          }
+        },
+        "es-cuba-grades": {
+          "alone": {
+            "value": 0.0714,
+            "ci95": [
+              -0.3373,
+              0.4755
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0072,
+            "ci95": [
+              -0.0537,
+              0.0318
+            ]
+          },
+          "median_by_level": {
+            "grade3": 1.75,
+            "grade4": 1.661,
+            "grade5": 1.81,
+            "grade6": 1.731,
+            "grade8": 1.733
+          }
+        }
+      }
+    },
+    "long_word_share": {
+      "scale": "lexical",
+      "weight": {
+        "en": 0.2969,
+        "es": 0.0
+      },
+      "corpora": {
+        "en-school-readers": {
+          "alone": {
+            "value": 0.5988,
+            "ci95": [
+              0.3496,
+              0.7708
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0024,
+            "ci95": [
+              -0.0072,
+              0.0016
+            ]
+          },
+          "median_by_level": {
+            "first": 0.005,
+            "second": 0.083,
+            "third": 0.102,
+            "fourth": 0.133,
+            "fifth": 0.132,
+            "sixth": 0.191,
+            "seventh": 0.167
+          }
+        },
+        "en-school-years": {
+          "alone": {
+            "value": 0.4288,
+            "ci95": [
+              0.0577,
+              0.6565
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0062,
+            "ci95": [
+              -0.0039,
+              0.0206
+            ]
+          },
+          "median_by_level": {
+            "year1": 0.026,
+            "year3": 0.091,
+            "year4": 0.109,
+            "year5": 0.148
+          }
+        },
+        "es-storyweaver": {
+          "alone": {
+            "value": 0.3101,
+            "ci95": [
+              0.2554,
+              0.3624
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0004,
+            "ci95": [
+              -0.0003,
+              0.0012
+            ]
+          },
+          "median_by_level": {
+            "level5": 0.171,
+            "level1": 0.174,
+            "level2": 0.202,
+            "level3": 0.219,
+            "level4": 0.225
+          }
+        },
+        "es-cuba-grades": {
+          "alone": {
+            "value": 0.5168,
+            "ci95": [
+              0.1633,
+              0.7489
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0062,
+            "ci95": [
+              0.0,
+              0.0431
+            ]
+          },
+          "median_by_level": {
+            "grade3": 0.125,
+            "grade4": 0.089,
+            "grade5": 0.176,
+            "grade6": 0.157,
+            "grade8": 0.178
+          }
+        }
+      }
+    },
+    "clauses_per_sentence": {
+      "scale": "syntactic",
+      "weight": {
+        "en": 0.0,
+        "es": 0.0
+      },
+      "corpora": {
+        "en-school-readers": {
+          "alone": {
+            "value": 0.3374,
+            "ci95": [
+              0.0356,
+              0.5752
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0046,
+            "ci95": [
+              -0.0068,
+              0.0193
+            ]
+          },
+          "median_by_level": {
+            "first": 0.348,
+            "second": 1.063,
+            "third": 0.857,
+            "fourth": 1.293,
+            "fifth": 1.455,
+            "sixth": 1.387,
+            "seventh": 1.323
+          }
+        },
+        "en-school-years": {
+          "alone": {
+            "value": 0.3578,
+            "ci95": [
+              -0.0571,
+              0.6997
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "median_by_level": {
+            "year1": 0.197,
+            "year3": 0.742,
+            "year4": 1.0,
+            "year5": 1.236
+          }
+        },
+        "es-storyweaver": {
+          "alone": {
+            "value": 0.3563,
+            "ci95": [
+              0.3047,
+              0.4065
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "median_by_level": {
+            "level5": 0.131,
+            "level1": 0.217,
+            "level2": 0.373,
+            "level3": 0.408,
+            "level4": 0.466
+          }
+        },
+        "es-cuba-grades": {
+          "alone": {
+            "value": 0.0452,
+            "ci95": [
+              -0.3734,
+              0.4529
+            ]
+          },
+          "scale_change_without_it": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "median_by_level": {
+            "grade3": 1.595,
+            "grade4": 1.75,
+            "grade5": 0.8,
+            "grade6": 1.765,
+            "grade8": 1.333
+          }
+        }
+      }
+    },
+    "mean_dependency_distance": {
+      "scale": "syntactic",
+      "weight": {
+        "en": 0.7828,
+        "es": 0.9047
+      },
+      "corpora": {
+        "en-school-readers": {
+          "alone": {
+            "value": 0.4065,
+            "ci95": [
+              0.1167,
+              0.6231
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0702,
+            "ci95": [
+              -0.1283,
+              -0.0036
+            ]
+          },
+          "median_by_level": {
+            "first": 2.02,
+            "second": 2.345,
+            "third": 2.241,
+            "fourth": 2.504,
+            "fifth": 2.574,
+            "sixth": 2.737,
+            "seventh": 2.501
+          }
+        },
+        "en-school-years": {
+          "alone": {
+            "value": 0.3999,
+            "ci95": [
+              -0.034,
+              0.7268
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0806,
+            "ci95": [
+              -0.142,
+              0.0173
+            ]
+          },
+          "median_by_level": {
+            "year1": 1.685,
+            "year3": 2.164,
+            "year4": 2.401,
+            "year5": 2.441
+          }
+        },
+        "es-storyweaver": {
+          "alone": {
+            "value": 0.4342,
+            "ci95": [
+              0.3841,
+              0.4839
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0816,
+            "ci95": [
+              -0.1209,
+              -0.0423
+            ]
+          },
+          "median_by_level": {
+            "level5": 1.663,
+            "level1": 1.832,
+            "level2": 1.938,
+            "level3": 2.049,
+            "level4": 2.093
+          }
+        },
+        "es-cuba-grades": {
+          "alone": {
+            "value": 0.1315,
+            "ci95": [
+              -0.2906,
+              0.5275
+            ]
+          },
+          "scale_change_without_it": {
+            "value": -0.0134,
+            "ci95": [
+              -0.3469,
+              0.2813
+            ]
+          },
+          "median_by_level": {
+            "grade3": 2.744,
+            "grade4": 2.253,
+            "grade5": 2.3,
+            "grade6": 2.777,
+            "grade8": 2.378
+          }
+        }
+      }
+    }
+  }
+}
