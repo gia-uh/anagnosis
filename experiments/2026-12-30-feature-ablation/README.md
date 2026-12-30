@@ -1,0 +1,75 @@
+# What each scored feature adds
+
+For each of the nine features in the two scales (#13): its weight, how well it ranks texts on its own, and what its scale loses without it. These are the numbers on the feature cards, `anagnosis features NAME`.
+
+## Run
+
+```bash
+uv run anagnosis fetch-norms    # once
+uv run python experiments/2026-10-21-calibration-en/run.py   # once, to cache the English features
+uv run python experiments/2026-10-21-calibration-es/run.py   # once, to cache the Spanish features
+uv run python experiments/2026-12-30-feature-ablation/run.py
+```
+
+The last one takes about a minute. `results.json` has every number below; the same run writes `src/anagnosis/card_values.json`, and a test checks that the two agree.
+
+## Method
+
+- The scales are fitted out of fold as in `experiments/2026-10-21-scales-vs-formulas`, and give the same values. The score is Spearman with the level.
+- **Left out one at a time:** the scale is fitted again without the feature, and the change in Spearman is reported. A negative change is a loss.
+- **Left out by group:** the same with all the features that measure nearly the same thing. One at a time they cover for each other, so a small loss does not mean that a feature is useless.
+- **Alone:** the raw feature, with no fit.
+- Weights come from a fit on every text of the language, per standard deviation of the feature.
+- Intervals are 95%, from 2000 resamples of whole books. Differences are paired. The English corpora have 17 and 7 books, so theirs are likely too narrow.
+- The fit takes 1000 steps instead of the default 3000. With 3000, 3 of the 483 numbers change at two decimals, all but one by less than 0.007; the exception is one end of a Cuban interval, by 0.02.
+
+## Results
+
+### Left out by group
+
+Change in the lexical scale, whose values are 0.66, 0.56, 0.50 and 0.42:
+
+| without | readers (17 books) | years (7) | StoryWeaver (1373) | Cuba (23) |
+|---|---|---|---|---|
+| age of acquisition | -0.048 [-0.104, -0.002] | -0.100 [-0.152, -0.018] | -0.194 [-0.243, -0.145] | 0.098 [-0.472, 0.645] |
+| word length | -0.004 [-0.021, 0.013] | 0.008 [-0.038, 0.078] | -0.001 [-0.006, 0.005] | -0.027 [-0.123, 0.027] |
+| word length and rare words | -0.004 [-0.021, 0.014] | 0.008 [-0.038, 0.078] | -0.001 [-0.006, 0.005] | -0.027 [-0.123, 0.027] |
+
+### Left out one at a time
+
+| | weight, English | weight, Spanish | readers | years | StoryWeaver | Cuba |
+|---|---|---|---|---|---|---|
+| aoa_mean | 0.46 | 0.17 | -0.006 | -0.005 | -0.003 | 0.036 |
+| aoa_p90 | 0.82 | 0.86 | 0.001 | -0.012 | -0.017 | -0.049 |
+| aoa_late_share | 0.00 | 0.00 | 0.000 | 0.000 | 0.000 | 0.000 |
+| rare_word_share | 0.00 | 0.00 | 0.001 | 0.000 | 0.000 | 0.000 |
+| letters_per_word | 0.00 | 0.00 | 0.000 | 0.000 | 0.000 | 0.000 |
+| syllables_per_word | 0.20 | 0.08 | 0.002 | -0.003 | -0.001 | -0.007 |
+| long_word_share | 0.30 | 0.00 | -0.002 | 0.006 | 0.000 | 0.006 |
+| clauses_per_sentence | 0.00 | 0.00 | 0.005 | 0.000 | 0.000 | 0.000 |
+| mean_dependency_distance | 0.78 | 0.90 | -0.070 | -0.081 | -0.082 | -0.013 |
+
+Of these changes, only two have an interval that excludes zero, both without mean_dependency_distance: readers -0.070 [-0.128, -0.004] and StoryWeaver -0.082 [-0.121, -0.042]. The syntactic scale is 0.37, 0.35, 0.43 and 0.08.
+
+### Alone
+
+| | readers | years | StoryWeaver | Cuba |
+|---|---|---|---|---|
+AL| aoa_mean | 0.46 | 0.17 | -0.006 | -0.005 | -0.003 | 0.036 |
+| aoa_p90 | 0.82 | 0.86 | 0.001 | -0.012 | -0.017 | -0.049 |
+| aoa_late_share | 0.00 | 0.00 | 0.000 | 0.000 | 0.000 | 0.000 |
+| rare_word_share | 0.00 | 0.00 | 0.001 | 0.000 | 0.000 | 0.000 |
+| letters_per_word | 0.00 | 0.00 | 0.000 | 0.000 | 0.000 | 0.000 |
+| syllables_per_word | 0.20 | 0.08 | 0.002 | -0.003 | -0.001 | -0.007 |
+| long_word_share | 0.30 | 0.00 | -0.002 | 0.006 | 0.000 | 0.006 |
+| clauses_per_sentence | 0.00 | 0.00 | 0.005 | 0.000 | 0.000 | 0.000 |
+| mean_dependency_distance | 0.78 | 0.90 | -0.070 | -0.081 | -0.082 | -0.013 |
+
+## What it showed
+
+1. **The lexical scale is, in practice, age of acquisition.** Fitted on those three features alone it does as well as with all seven; without them it loses 0.05 to 0.19 on the three larger corpora. aoa_mean or aoa_p90 alone comes within 0.02 of the whole scale there.
+2. **The syntactic scale is, in practice, mean dependency distance,** which alone does at least as well as the fitted scale. It also grows with sentence length (Spearman 0.78 to 0.86 with words per sentence), which is #16.
+3. **Four features have weight 0 in both languages:** aoa_late_share, rare_word_share, letters_per_word and clauses_per_sentence. In Spanish long_word_share does too. They stay in the scales for now: taking them out changes what the scales are, and that is a separate decision.
+4. **Weight 0 is not the same as no signal.** All of them rank some corpus alone. The fit drops them because a neighbour already carries what they know.
+5. **rare_word_share does not rank the Spanish texts:** 0.03 on StoryWeaver, with an interval around zero. It counts every occurrence of a word. Chen and Meurers (2016) find in English that mean frequency tracks the level only when each distinct word counts once. Whether that explains the Spanish result is not tested here.
+6. **The Cuban texts settle nothing about the ablation:** with 23 texts, the interval without age of acquisition runs from -0.47 to 0.64. Alone, only letters_per_word (0.55) and long_word_share (0.52) rank them with an interval above zero, and both have weight 0 in Spanish, where the fit follows StoryWeaver's 1373 texts.
