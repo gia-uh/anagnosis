@@ -18,6 +18,18 @@ def _proper(t) -> bool:
     common words PROPN in short sentences ("El perro come pan."); a lowercase PROPN
     is treated as a common word."""
     return t.pos_ == "PROPN" and not t.text.islower()
+
+
+def rated_words(span, lang: str) -> list:
+    """Every content word as (token, entry of the norms, age); the last two are None when the norms lack it."""
+    aoa, out = norms.load(lang), []
+    for t in words(span):
+        if t.pos_ in CONTENT or (t.pos_ == "PROPN" and not _proper(t)):
+            entry = next((w for w in (t.lemma_.lower(), t.text.lower()) if w in aoa), None)
+            out.append((t, entry, aoa.get(entry)))
+    return out
+
+
 MTLD_THRESHOLD = 0.72
 
 
@@ -77,11 +89,10 @@ class Vocabulary:
     ]
 
     def measure(self, sentence, lang: str) -> Pool:
-        aoa = norms.load(lang)
         ws = words(sentence.span)
         p = Pool()
-        content = [t for t in ws if t.pos_ in CONTENT or (t.pos_ == "PROPN" and not _proper(t))]
-        ages = [a for a in (aoa.get(t.lemma_.lower(), aoa.get(t.text.lower())) for t in content) if a is not None]
+        content = rated_words(sentence.span, lang)
+        ages = [age for _, _, age in content if age is not None]
         p.counts.update(content_words=len(content), aoa_found=len(ages))
         p.bags["aoa"] = ages
         p.bags["zipf"] = [zipf_frequency(t.text.lower(), lang) for t in ws if not _proper(t)]

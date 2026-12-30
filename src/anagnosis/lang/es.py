@@ -24,6 +24,15 @@ def syllables(word: str) -> int:
     return max(n, 1)
 
 
+# Words that the norms rate alone but that these texts use inside an expression with a meaning of its own:
+# "embargo" is rated as a seizure, not as part of "sin embargo". Each with the words that can come before it.
+_FIXED = {"embargo": {"sin"}, "través": {"a"}, "repente": {"de"}, "supuesto": {"por"}, "siquiera": {"ni"}, "cabo": {"a", "al"}}
+
+
+def fixed_expression(t) -> bool:
+    return t.i > 0 and t.nbor(-1).lower_ in _FIXED.get(t.lower_, ())
+
+
 # Null subjects. A finite main clause with no overt subject is read from the parse of
 # es_core_news_sm, the project's model. The small model misses some overt subjects and
 # tags some 1st and 2nd persons as 3rd, so a few rules correct its most frequent errors;
