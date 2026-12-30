@@ -22,9 +22,12 @@ anagnosis fetch-norms                                     # once: age-of-acquisi
 anagnosis measure chapters/*.md --lang es                 # one row per file, then median and quartiles
 anagnosis measure ch01.md --lang es --level sentence --format jsonl
 anagnosis measure chapters/*.md --lang es --exclude-heading 'Para padres' --summary
+anagnosis words ch01.md --lang es                         # the words learned latest, with their age and place
 ```
 
 Each row carries the unit's character offsets into the source file. Markdown markup is masked, not deleted, so the offsets point at the original text. `--exclude-heading` drops the section under a matching heading. `anagnosis features` lists every feature with its family, languages, levels, source key in `research/references.bib` and definition. `anagnosis features aoa_p90` prints the card of a scored feature: the evidence that it tracks reading difficulty, what is missing, its values on the four corpora, also at equal text length and at equal sentence length, and what its scale loses without it.
+
+`anagnosis words` shows which words the age-of-acquisition features react to: the 10 of each file that are learned latest (`--top N` for more), with the age in the norms, how many times each appears, and the line and context of the first time. The word shown is the entry in the norms, usually the dictionary form. Two warnings come with the list. A word marked `*` is part of a Spanish fixed expression, such as *embargo* in *sin embargo*, and its age is that of the word alone; the features count it too. And content words that the norms lack are named at the end, because nothing is known about their age: in Spanish even common verbs such as *comenzar* and *usar* are missing. `--format jsonl` gives one object per file, with character offsets and every missing word.
 
 ## Dimensions
 

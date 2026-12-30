@@ -1,4 +1,4 @@
-"""Command line: anagnosis fetch-norms | features | measure."""
+"""Command line: anagnosis fetch-norms | features | measure | words."""
 from __future__ import annotations
 
 import argparse
@@ -7,7 +7,7 @@ import json
 import statistics
 import sys
 
-from . import cards, norms
+from . import cards, late_words, norms
 from .doc import segment
 from .extractors import ALL
 from .features import LEVELS, table
@@ -45,6 +45,13 @@ def measure(paths, lang, level, exclude) -> list[dict]:
     return rows
 
 
+def _count(text: str) -> int:
+    n = int(text)
+    if n < 1:
+        raise argparse.ArgumentTypeError("must be 1 or more")
+    return n
+
+
 def _fmt(v) -> str:
     return "" if v is None else f"{v:.3f}" if isinstance(v, float) else str(v)
 
@@ -74,6 +81,13 @@ def main(argv=None) -> int:
                    help="drop the section under any heading matching REGEX (repeatable)")
     m.add_argument("--format", default="table", choices=["table", "jsonl", "csv"])
     m.add_argument("--summary", action="store_true", help="print only the median and quartiles across units, as JSON")
+    w = sub.add_parser("words", help="the words of each file that are learned latest, with their age and place")
+    w.add_argument("files", nargs="+")
+    w.add_argument("--lang", required=True, choices=["es", "en"])
+    w.add_argument("--top", type=_count, default=10, metavar="N", help="words per file (default 10)")
+    w.add_argument("--exclude-heading", action="append", default=[], metavar="REGEX",
+                   help="drop the section under any heading matching REGEX (repeatable)")
+    w.add_argument("--format", default="table", choices=["table", "jsonl"])
     a = ap.parse_args(argv)
 
     if a.cmd == "fetch-norms":
@@ -93,6 +107,23 @@ def main(argv=None) -> int:
         for e in ALL:
             for f in e.features:
                 print(f"{f.name}\t{f.family}\t{','.join(sorted(f.languages))}\t{','.join(f.levels)}\t{f.source}\t{f.doc}")
+        return 0
+
+    if a.cmd == "words":
+        try:
+            found = [(path, late_words.late_words(segment(open(path, encoding="utf-8").read(), a.lang, a.exclude_heading), a.top))
+                     for path in a.files]
+        except FileNotFoundError as e:
+            print(f"anagnosis: {e}", file=sys.stderr)
+            return 2
+        if not any(r["content_words"] for _, r in found):
+            print("anagnosis: no content words found", file=sys.stderr)
+            return 1
+        if a.format == "jsonl":
+            for path, r in found:
+                print(json.dumps({"file": path, **r}, ensure_ascii=False))
+        else:
+            print("\n\n".join(f"{path}\n{late_words.render(r)}" for path, r in found))
         return 0
 
     try:
