@@ -1,0 +1,87 @@
+{
+ "lengths": {
+  "level5": {
+   "stories": 96,
+   "minimum": 0,
+   "under_minimum": 0,
+   "pairs": 1,
+   "median_ratio_spanish_to_english": 1.06,
+   "pairs_under_minimum": {
+    "spanish": 0,
+    "english": 0
+   }
+  },
+  "level1": {
+   "stories": 449,
+   "minimum": 0,
+   "under_minimum": 0,
+   "pairs": 23,
+   "median_ratio_spanish_to_english": 0.97,
+   "pairs_under_minimum": {
+    "spanish": 0,
+    "english": 0
+   }
+  },
+  "level2": {
+   "stories": 398,
+   "minimum": 250,
+   "under_minimum": 171,
+   "pairs": 24,
+   "median_ratio_spanish_to_english": 1.01,
+   "pairs_under_minimum": {
+    "spanish": 6,
+    "english": 8
+   }
+  },
+  "level3": {
+   "stories": 249,
+   "minimum": 600,
+   "under_minimum": 117,
+   "pairs": 13,
+   "median_ratio_spanish_to_english": 0.98,
+   "pairs_under_minimum": {
+    "spanish": 4,
+    "english": 4
+   }
+  },
+  "level4": {
+   "stories": 181,
+   "minimum": 1500,
+   "under_minimum": 129,
+   "pairs": 5,
+   "median_ratio_spanish_to_english": 1.03,
+   "pairs_under_minimum": {
+    "spanish": 3,
+    "english": 3
+   }
+  }
+ },
+ "scales": {
+  "every story": {
+   "stories": 1373,
+   "lexical": {
+    "alone": 0.505,
+    "equal_text_length": 0.155,
+    "equal_sentence_length": 0.45
+   },
+   "syntactic": {
+    "alone": 0.435,
+    "equal_text_length": -0.036,
+    "equal_sentence_length": 0.329
+   }
+  },
+  "without the stories not in Spanish": {
+   "stories": 1346,
+   "lexical": {
+    "alone": 0.521,
+    "equal_text_length": 0.159,
+    "equal_sentence_length": 0.467
+   },
+   "syntactic": {
+    "alone": 0.443,
+    "equal_text_length": -0.054,
+    "equal_sentence_length": 0.356
+   }
+  }
+ }
+}

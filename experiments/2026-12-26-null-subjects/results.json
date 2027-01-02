@@ -1,64 +1,64 @@
 {
   "es-storyweaver": {
-    "texts": 1366,
-    "main_clauses": 55883,
+    "texts": 1356,
+    "main_clauses": 55662,
     "mean_share": {
       "rules": 0.196,
       "parse only": 0.22
     },
     "spearman_with_level": {
       "rules": {
-        "value": 0.237,
+        "value": 0.235,
         "ci95": [
-          0.181,
-          0.289
+          0.179,
+          0.287
         ]
       },
       "parse only": {
-        "value": 0.214,
+        "value": 0.212,
         "ci95": [
-          0.161,
-          0.267
+          0.158,
+          0.262
         ]
       }
     },
     "partial_with_level": {
       "words_per_sentence": {
-        "value": 0.217,
+        "value": 0.214,
         "ci95": [
-          0.162,
-          0.271
+          0.159,
+          0.266
         ]
       },
       "words": {
-        "value": 0.027,
+        "value": 0.023,
         "ci95": [
-          -0.034,
-          0.084
+          -0.037,
+          0.081
         ]
       },
       "mean_dependency_distance": {
-        "value": 0.191,
+        "value": 0.187,
         "ci95": [
-          0.137,
-          0.244
+          0.134,
+          0.239
         ]
       }
     },
     "spearman_with": {
-      "words_per_sentence": 0.103,
+      "words_per_sentence": 0.108,
       "words": 0.272,
-      "mean_dependency_distance": 0.154
+      "mean_dependency_distance": 0.157
     },
     "controls_with_level": {
-      "words_per_sentence": 0.283,
+      "words_per_sentence": 0.289,
       "words": 0.813,
-      "mean_dependency_distance": 0.425
+      "mean_dependency_distance": 0.427
     },
     "rule_changes": {
       "None->other": 199,
-      "null->other": 772,
-      "null->overt": 456,
+      "null->other": 770,
+      "null->overt": 454,
       "other->null": 7,
       "other->overt": 88,
       "overt->other": 6

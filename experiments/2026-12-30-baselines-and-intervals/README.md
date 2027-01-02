@@ -27,6 +27,8 @@ The last one takes about two minutes. `results.json` has every number below.
 
 ## Results
 
+Spanish numbers rerun on 2027-01-01 after #12 and #31 (ten repeated stories removed, the nouns of six fixed expressions with no age of acquisition); the numbers from before are in the git history.
+
 ### 1. Long-word share alone
 
 Spearman with the level over the full range:
@@ -35,7 +37,7 @@ Spearman with the level over the full range:
 |---|---|---|---|---|
 | lexical | 0.66 [0.41, 0.82] | 0.56 [0.19, 0.76] | 0.50 [0.46, 0.55] | 0.42 [-0.02, 0.76] |
 | long-word share | 0.60 [0.35, 0.77] | 0.43 [0.06, 0.66] | 0.31 [0.26, 0.36] | 0.52 [0.16, 0.75] |
-| lexical minus long-word share | +0.06 [0.01, 0.11] | +0.13 [0.04, 0.18] | +0.19 [0.15, 0.24] | -0.09 [-0.63, 0.44] |
+| lexical minus long-word share | +0.06 [0.01, 0.11] | +0.13 [0.04, 0.18] | +0.19 [0.14, 0.24] | -0.09 [-0.63, 0.44] |
 
 ### 2. Neighbouring levels
 
@@ -44,11 +46,11 @@ Mean over the bands of each corpus. The best formula is the one that does best o
 | | full range | bands of three | bands of two | probability of ordering a pair |
 |---|---|---|---|---|
 | **StoryWeaver** | | | | |
-| lexical | 0.50 [0.46, 0.55] | 0.38 [0.35, 0.41] | 0.22 [0.19, 0.25] | 0.63 [0.61, 0.65] |
-| syntactic | 0.43 [0.38, 0.48] | 0.33 [0.29, 0.36] | 0.20 [0.17, 0.24] | 0.62 [0.60, 0.65] |
+| lexical | 0.50 [0.46, 0.55] | 0.38 [0.35, 0.41] | 0.22 [0.19, 0.24] | 0.63 [0.61, 0.65] |
+| syntactic | 0.43 [0.38, 0.48] | 0.33 [0.29, 0.37] | 0.20 [0.17, 0.24] | 0.63 [0.60, 0.65] |
 | long-word share | 0.31 [0.26, 0.36] | 0.24 [0.20, 0.27] | 0.12 [0.09, 0.15] | 0.57 [0.55, 0.59] |
-| Crawford | 0.37 [0.31, 0.42] | 0.28 [0.24, 0.32] | 0.15 [0.11, 0.18] | 0.59 [0.57, 0.61] |
-| text length in words | 0.82 [0.79, 0.84] | 0.70 [0.67, 0.72] | 0.48 [0.45, 0.51] | 0.80 [0.78, 0.82] |
+| Crawford | 0.37 [0.32, 0.42] | 0.28 [0.24, 0.32] | 0.15 [0.11, 0.18] | 0.59 [0.57, 0.61] |
+| text length in words | 0.82 [0.79, 0.84] | 0.70 [0.68, 0.72] | 0.48 [0.45, 0.51] | 0.80 [0.78, 0.82] |
 | **readers** | | | | |
 | lexical | 0.66 [0.41, 0.82] | 0.41 | 0.25 | 0.66 |
 | syntactic | 0.37 [0.06, 0.60] | 0.15 | 0.11 | 0.57 |
@@ -65,16 +67,16 @@ Mean over the bands of each corpus. The best formula is the one that does best o
 | lexical | 0.42 [-0.02, 0.76] | 0.09 [-0.31, 0.47] | 0.10 [-0.21, 0.37] | 0.57 [0.39, 0.73] |
 | long-word share | 0.52 [0.16, 0.75] | 0.27 [0.01, 0.52] | 0.12 [-0.18, 0.39] | 0.57 [0.35, 0.73] |
 
-On StoryWeaver, lexical minus long-word share is +0.10 [0.07, 0.13] in bands of two and lexical minus Crawford +0.07 [0.04, 0.11]; lexical minus text length is -0.26 [-0.30, -0.23].
+On StoryWeaver, lexical minus long-word share is +0.09 [0.07, 0.12] in bands of two and lexical minus Crawford +0.07 [0.03, 0.10]; lexical minus text length is -0.27 [-0.30, -0.23].
 
 The lexical scale, band by band:
 
 | StoryWeaver | Spearman | probability of ordering a pair |
 |---|---|---|
-| level 5 (the easiest) and 1 | 0.10 [0.01, 0.18] | 0.57 [0.50, 0.64] |
-| 1 and 2 | 0.26 [0.20, 0.33] | 0.65 [0.61, 0.69] |
-| 2 and 3 | 0.36 [0.29, 0.43] | 0.71 [0.67, 0.75] |
-| 3 and 4 | 0.16 [0.07, 0.25] | 0.59 [0.54, 0.65] |
+| level 5 (the easiest) and 1 | 0.09 [-0.01, 0.17] | 0.57 [0.50, 0.63] |
+| 1 and 2 | 0.27 [0.20, 0.33] | 0.65 [0.62, 0.69] |
+| 2 and 3 | 0.36 [0.29, 0.43] | 0.71 [0.67, 0.76] |
+| 3 and 4 | 0.15 [0.06, 0.24] | 0.59 [0.53, 0.64] |
 
 | readers | books | Spearman | probability of ordering a pair |
 |---|---|---|---|
@@ -87,7 +89,7 @@ The lexical scale, band by band:
 
 ### 3. The Spanish formulas
 
-On StoryWeaver (1,383 stories):
+On StoryWeaver (1,373 stories):
 
 | | Spearman | pairs of stories ordered the other way |
 |---|---|---|
@@ -95,7 +97,7 @@ On StoryWeaver (1,383 stories):
 | Fernández Huerta and Crawford | 0.75 | 20.1% |
 | Szigriszt-Pazos and Crawford | 0.74 | 20.6% |
 
-Fernández Huerta follows syllables per word (0.90, against 0.45 with words per sentence); Crawford follows words per sentence (0.89, against 0.48 with syllables per word).
+Fernández Huerta follows syllables per word (0.90, against 0.45 with words per sentence); Crawford follows words per sentence (0.90, against 0.48 with syllables per word).
 
 ## What it showed
 
@@ -109,3 +111,7 @@ Fernández Huerta follows syllables per word (0.90, against 0.45 with words per 
 ## After #27
 
 On StoryWeaver the lead of the lexical scale over long-word share, +0.19 above, is 0.047 [-0.004, 0.097] once the number of words is held constant, so it can no longer be told from zero there. On the readers and the years it does not change (0.06 [0.01, 0.11] and 0.13 [0.04, 0.19]). See `experiments/2026-12-30-distinct-rare-words`.
+
+## After #12 and #31 (2027-01-01)
+
+Ten stories that were in the corpus twice were removed, and the nouns of six fixed expressions (#31) no longer get an age of acquisition. The points above stand, with one change of detail: between level 5, the easiest, and level 1 the lexical scale can no longer be told from chance (0.09 [-0.01, 0.17], before 0.10 [0.01, 0.18]). Its mean over neighbouring levels stays at 0.22.
