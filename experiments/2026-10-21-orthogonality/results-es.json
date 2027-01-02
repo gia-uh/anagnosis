@@ -1,62 +1,62 @@
 {
   "baseline": {
-    "correlation": 0.349713628163572,
-    "correlation_within_level": 0.22311501084493238,
+    "correlation": 0.3532002666652685,
+    "correlation_within_level": 0.22596104153126434,
     "lexical": {
-      "es-storyweaver": 0.5047070672548394,
+      "es-storyweaver": 0.5048977590817288,
       "es-cuba-grades": 0.42434771800671617
     },
     "syntactic": {
-      "es-storyweaver": 0.4321691784511726,
+      "es-storyweaver": 0.43356816816026067,
       "es-cuba-grades": 0.0791156762385403
     }
   },
   "lexical without word length": {
-    "correlation": 0.3653084776916149,
-    "correlation_within_level": 0.23703110156691656,
+    "correlation": 0.3686525580941935,
+    "correlation_within_level": 0.23972143795718237,
     "lexical": {
-      "es-storyweaver": 0.5035355387388251,
+      "es-storyweaver": 0.5038835669279146,
       "es-cuba-grades": 0.39763333382227395
     },
     "syntactic": {
-      "es-storyweaver": 0.4321691784511726,
+      "es-storyweaver": 0.43356816816026067,
       "es-cuba-grades": 0.0791156762385403
     }
   },
   "syntactic without sentence length": {
-    "correlation": 0.34919959714606386,
-    "correlation_within_level": 0.22231906040688257,
+    "correlation": 0.35211344358616486,
+    "correlation_within_level": 0.22428165567998723,
     "lexical": {
-      "es-storyweaver": 0.5047070672548394,
+      "es-storyweaver": 0.5048977590817288,
       "es-cuba-grades": 0.42434771800671617
     },
     "syntactic": {
-      "es-storyweaver": 0.43271390200543475,
+      "es-storyweaver": 0.4345519126201835,
       "es-cuba-grades": 0.0791156762385403
     }
   },
   "both dropped": {
-    "correlation": 0.36486744070088745,
-    "correlation_within_level": 0.2363181132549372,
+    "correlation": 0.3677281521808104,
+    "correlation_within_level": 0.23822758901769858,
     "lexical": {
-      "es-storyweaver": 0.5035355387388251,
+      "es-storyweaver": 0.5038835669279146,
       "es-cuba-grades": 0.39763333382227395
     },
     "syntactic": {
-      "es-storyweaver": 0.43271390200543475,
+      "es-storyweaver": 0.4345519126201835,
       "es-cuba-grades": 0.0791156762385403
     }
   },
   "syntactic residualized on lexical": {
-    "correlation": -0.008455643686912555,
-    "correlation_within_level": -0.139185297323061,
+    "correlation": -0.007901890658230753,
+    "correlation_within_level": -0.1398206548178997,
     "lexical": {
-      "es-storyweaver": 0.5047070672548394,
+      "es-storyweaver": 0.5048977590817288,
       "es-cuba-grades": 0.42434771800671617
     },
     "syntactic": {
-      "es-storyweaver": 0.2612222781567237,
-      "es-cuba-grades": -0.01849457366615228
+      "es-storyweaver": 0.2604281495644169,
+      "es-cuba-grades": -0.025686907869655946
     }
   }
 }

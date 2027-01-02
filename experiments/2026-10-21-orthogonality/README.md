@@ -27,7 +27,7 @@ About two minutes per language. `results-en.json` and `results-es.json` have eve
 
 ## Results
 
-Spanish numbers rerun on 2026-12-10 after #8, with StoryWeaver's level 5 ordered first, as the easiest, and on 2026-12-13 after #9, with the Cuban poems parsed by stanza instead of by line; the numbers from before are in the git history.
+Spanish numbers rerun on 2026-12-10 after #8, with StoryWeaver's level 5 ordered first, as the easiest, on 2026-12-13 after #9, with the Cuban poems parsed by stanza instead of by line, and on 2027-01-01 after #12 and #31 (ten repeated stories removed, the nouns of six fixed expressions with no age of acquisition); the numbers from before are in the git history.
 
 Correlation of the two scores, and their rank correlation (Spearman) with the label. English columns are readers / years; Spanish are StoryWeaver / Cuban grades.
 
@@ -41,11 +41,11 @@ Correlation of the two scores, and their rank correlation (Spearman) with the la
 
 | Spanish | lexical~syntactic | within level | lexical | syntactic |
 |---|---|---|---|---|
-| baseline | 0.35 | 0.22 | 0.50 / 0.42 | 0.43 / 0.08 |
+| baseline | 0.35 | 0.23 | 0.50 / 0.42 | 0.43 / 0.08 |
 | lexical without word length | 0.37 | 0.24 | 0.50 / 0.40 | 0.43 / 0.08 |
 | syntactic without sentence length | **0.35** | 0.22 | 0.50 / 0.42 | 0.43 / 0.08 |
-| both dropped | 0.36 | 0.24 | 0.50 / 0.40 | 0.43 / 0.08 |
-| residualized | -0.01 | -0.14 | 0.50 / 0.42 | 0.26 / -0.02 |
+| both dropped | 0.37 | 0.24 | 0.50 / 0.40 | 0.43 / 0.08 |
+| residualized | -0.01 | -0.14 | 0.50 / 0.42 | 0.26 / -0.03 |
 
 ## What it showed
 
@@ -69,6 +69,10 @@ The Cuban poems were parsed one line at a time, so each line of verse counted as
 
 1. **The correlation between the dimensions barely moves:** 0.35 in Spanish, 0.22 within a level.
 2. **Syntactic ranks the Cuban texts at 0.08 in every variant,** so in Spanish "costs nothing" now rests on StoryWeaver alone. The decision below does not change.
+
+## After #12 and #31 (2027-01-01)
+
+Ten stories that were in the corpus twice were removed, and the nouns of six fixed expressions (#31) no longer get an age of acquisition. The correlation between the dimensions stays at 0.35, 0.23 within a level. The decision below does not change.
 
 ## Decision
 

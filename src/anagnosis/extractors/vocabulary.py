@@ -5,6 +5,7 @@ from wordfreq import zipf_frequency
 
 from .. import norms
 from ..features import Feature, Pool, ratio
+from ..lang import FIXED_EXPRESSION
 from .words import words
 
 BOTH = frozenset({"es", "en"})
@@ -21,10 +22,13 @@ def _proper(t) -> bool:
 
 
 def rated_words(span, lang: str) -> list:
-    """Every content word as (token, entry of the norms, age); the last two are None when the norms lack it."""
-    aoa, out = norms.load(lang), []
+    """Every content word as (token, entry of the norms, age); the last two are None when the norms lack it.
+
+    The noun of a fixed expression ("sin embargo") is left out: the norms rate it alone, with another meaning.
+    """
+    aoa, fixed, out = norms.load(lang), FIXED_EXPRESSION.get(lang, lambda t: False), []
     for t in words(span):
-        if t.pos_ in CONTENT or (t.pos_ == "PROPN" and not _proper(t)):
+        if (t.pos_ in CONTENT or (t.pos_ == "PROPN" and not _proper(t))) and not fixed(t):
             entry = next((w for w in (t.lemma_.lower(), t.text.lower()) if w in aoa), None)
             out.append((t, entry, aoa.get(entry)))
     return out

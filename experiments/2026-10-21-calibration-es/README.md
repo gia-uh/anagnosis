@@ -1,6 +1,6 @@
 # First joint calibration: Spanish corpora
 
-The same method as `2026-10-21-calibration-en` on the two Spanish corpora: `es-storyweaver` (1,383 stories, StoryWeaver's five levels with level 5, Emergent Readers, the easiest; 1,289 of them translations) and `es-cuba-grades` (23 public-domain texts, earliest Cuban school grade 3–8, with ages).
+The same method as `2026-10-21-calibration-en` on the two Spanish corpora: `es-storyweaver` (1,373 stories, StoryWeaver's five levels with level 5, Emergent Readers, the easiest; 1,279 of them translations) and `es-cuba-grades` (23 public-domain texts, earliest Cuban school grade 3–8, with ages).
 
 ## Run
 
@@ -13,24 +13,24 @@ A text without a `group` is its own group in the 5-fold split.
 
 ## Results
 
-Rerun on 2026-12-10 after #8, with StoryWeaver's level 5 ordered first, as the easiest, and on 2026-12-13 after #9, with the Cuban poems parsed by stanza instead of by line; the numbers from before are in the git history.
+Rerun on 2026-12-10 after #8, with StoryWeaver's level 5 ordered first, as the easiest, on 2026-12-13 after #9, with the Cuban poems parsed by stanza instead of by line, and on 2027-01-01 after #12 and #31 (ten repeated stories removed, the nouns of six fixed expressions with no age of acquisition); the numbers from before are in the git history.
 
 Rank correlation (Spearman) with the label, out of fold:
 
 | | StoryWeaver | Cuba |
 |---|---|---|
 | lexical, held out | 0.50 | 0.42 |
-| lexical, other corpus only | 0.41 | 0.42 |
+| lexical, other corpus only | 0.41 | 0.41 |
 | syntactic, held out | 0.43 | 0.08 |
-| syntactic, other corpus only | 0.35 | 0.13 |
-| Fernández Huerta (sign flipped) | 0.31 | 0.11 |
+| syntactic, other corpus only | 0.36 | 0.13 |
+| Fernández Huerta (sign flipped) | 0.32 | 0.11 |
 | Szigriszt-Pazos (sign flipped) | 0.31 | 0.13 |
 | Crawford | 0.37 | 0.16 |
 | text length in words, not a feature | 0.82 | 0.33 |
 
-Age from the lexical dimension on the Cuban texts, out of fold: 1.37 years off on average, against 1.30 for a constant age. Correlation of the two dimension scores: 0.36.
+Age from the lexical dimension on the Cuban texts, out of fold: 1.38 years off on average, against 1.30 for a constant age. Correlation of the two dimension scores: 0.36.
 
-Weights per standard deviation. Lexical: aoa_p90 0.86, aoa_mean 0.17, syllables_per_word 0.08, the rest 0. Syntactic: mean_dependency_distance 0.90, the rest 0.
+Weights per standard deviation. Lexical: aoa_p90 0.84, aoa_mean 0.20, syllables_per_word 0.08, the rest 0. Syntactic: mean_dependency_distance 0.91, the rest 0.
 
 ## What it showed
 
@@ -58,3 +58,9 @@ The Cuban poems were parsed one line at a time, so each line of verse counted as
 2. **The lexical dimension holds,** 0.42 instead of 0.39, and is now the only score that ranks the Cuban texts. With 23 texts that is still far from a conclusion.
 3. **StoryWeaver held out does not change.** Fitted on the Cuban texts alone, the syntactic dimension now ranks it at 0.35 instead of 0.43.
 4. Age anchoring still fails (1.37 years off against 1.30) and the two dimensions stay below 0.5 (0.36).
+
+## After #12 and #31 (2027-01-01)
+
+Ten stories that were in the corpus twice were removed, and the nouns of six fixed expressions (#31) no longer get an age of acquisition. No conclusion changes: no number in the table moves by more than 0.01, and age anchoring still fails (1.38 years off against 1.30). Within the lexical scale a little weight goes from aoa_p90 (0.86 to 0.84) to aoa_mean (0.17 to 0.20).
+
+Many stories are shorter than the range StoryWeaver publishes for their level, and 27 are not, or not only, in Spanish. Both are in the corpus as the publisher has them: see `experiments/2027-01-01-short-stories`.

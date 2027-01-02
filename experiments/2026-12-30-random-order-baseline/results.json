@@ -524,261 +524,261 @@
       }
     },
     "es-storyweaver": {
-      "texts": 1383,
+      "texts": 1373,
       "books": 1373,
-      "sentences": 82130,
-      "share_shorter_than_12_words": 0.7873,
+      "sentences": 81792,
+      "share_shorter_than_12_words": 0.787,
       "share_compared_with_their_size": 0.8258,
       "distance_with_the_package_feature": 0.9954,
       "with_words_per_sentence": {
-        "distance": 0.7685,
-        "expected": 0.9135,
-        "ratio": -0.8135,
-        "excess": -0.8786
+        "distance": 0.7702,
+        "expected": 0.9141,
+        "ratio": -0.8138,
+        "excess": -0.8789
       },
       "at_12_words": {
-        "sentences": 2834,
+        "sentences": 2827,
         "observed": 23.87,
         "expected": 31.42,
-        "ratio": 0.7597
+        "ratio": 0.7599
       },
       "ratio_by_sentence_size": {
-        "2-3": 1.0113,
-        "4-5": 0.9347,
+        "2-3": 1.0117,
+        "4-5": 0.9346,
         "6-7": 0.8682,
-        "8-11": 0.8002,
+        "8-11": 0.8003,
         "12-15": 0.7411,
-        "16-24": 0.6697
+        "16-24": 0.6698
       },
       "agreement_same_size": {
         "distance": {
-          "between_halves": 0.378,
-          "whole_text": 0.5487
+          "between_halves": 0.3807,
+          "whole_text": 0.5514
         },
         "expected": {
-          "between_halves": 0.3311,
-          "whole_text": 0.4975
+          "between_halves": 0.332,
+          "whole_text": 0.4985
         },
         "ratio": {
-          "between_halves": 0.3221,
-          "whole_text": 0.4873
+          "between_halves": 0.3265,
+          "whole_text": 0.4923
         }
       },
       "scores": {
         "distance": {
           "alone": {
-            "value": 0.4333,
+            "value": 0.4351,
             "ci95": [
-              0.3826,
-              0.4829
+              0.3856,
+              0.4845
             ]
           },
           "equal_text": {
-            "value": -0.0396,
+            "value": -0.0394,
             "ci95": [
-              -0.1081,
-              0.0257
+              -0.1074,
+              0.0263
             ]
           },
           "equal_sentence": {
-            "value": 0.3363,
+            "value": 0.3325,
             "ci95": [
-              0.2847,
-              0.3919
+              0.2813,
+              0.3881
             ]
           },
           "both": {
-            "value": 0.0283,
+            "value": 0.0256,
             "ci95": [
-              -0.0375,
-              0.0926
+              -0.0406,
+              0.0897
             ]
           },
           "same_size": {
-            "value": 0.1113,
+            "value": 0.1088,
             "ci95": [
-              0.0583,
-              0.1661
+              0.0558,
+              0.1626
             ]
           },
           "same_size_equal_text": {
-            "value": 0.0441,
+            "value": 0.044,
             "ci95": [
-              -0.0096,
-              0.0992
+              -0.0092,
+              0.0987
             ]
           }
         },
         "expected": {
           "alone": {
-            "value": 0.4446,
+            "value": 0.4482,
             "ci95": [
-              0.3938,
-              0.494
+              0.3985,
+              0.4977
             ]
           },
           "equal_text": {
-            "value": -0.0616,
+            "value": -0.0594,
             "ci95": [
-              -0.1259,
-              0.0026
+              -0.124,
+              0.0047
             ]
           },
           "equal_sentence": {
-            "value": 0.4472,
+            "value": 0.4444,
             "ci95": [
-              0.4047,
-              0.4907
+              0.4027,
+              0.4878
             ]
           },
           "both": {
-            "value": 0.0343,
+            "value": 0.0327,
             "ci95": [
-              -0.022,
-              0.0906
+              -0.0239,
+              0.0883
             ]
           },
           "same_size": {
-            "value": 0.0567,
+            "value": 0.0514,
             "ci95": [
-              0.0018,
-              0.1133
+              -0.0034,
+              0.1084
             ]
           },
           "same_size_equal_text": {
-            "value": 0.0315,
+            "value": 0.0304,
             "ci95": [
-              -0.0258,
-              0.0837
+              -0.0263,
+              0.0826
             ]
           }
         },
         "ratio": {
           "alone": {
-            "value": -0.3125,
+            "value": -0.3168,
             "ci95": [
-              -0.3643,
-              -0.2614
+              -0.3685,
+              -0.2674
             ]
           },
           "equal_text": {
-            "value": 0.0611,
+            "value": 0.0574,
             "ci95": [
-              0.002,
-              0.1203
+              -0.0017,
+              0.1162
             ]
           },
           "equal_sentence": {
-            "value": -0.1286,
+            "value": -0.1276,
             "ci95": [
-              -0.1809,
-              -0.0775
+              -0.1798,
+              -0.0767
             ]
           },
           "both": {
-            "value": -0.0059,
+            "value": -0.0079,
             "ci95": [
-              -0.0602,
-              0.0471
+              -0.0627,
+              0.0454
             ]
           },
           "same_size": {
-            "value": 0.0905,
+            "value": 0.0894,
             "ci95": [
-              0.0367,
-              0.1452
+              0.0355,
+              0.1426
             ]
           },
           "same_size_equal_text": {
-            "value": 0.0312,
+            "value": 0.0309,
             "ci95": [
-              -0.022,
-              0.0874
+              -0.0225,
+              0.0865
             ]
           }
         },
         "excess": {
           "alone": {
-            "value": -0.3745,
+            "value": -0.3787,
             "ci95": [
-              -0.4244,
-              -0.3243
+              -0.4279,
+              -0.3292
             ]
           },
           "equal_text": {
-            "value": 0.0599,
+            "value": 0.0565,
             "ci95": [
-              -0.0029,
-              0.1211
+              -0.0061,
+              0.1183
             ]
           },
           "equal_sentence": {
-            "value": -0.25,
+            "value": -0.2483,
             "ci95": [
-              -0.2976,
-              -0.2053
+              -0.2961,
+              -0.2031
             ]
           },
           "both": {
-            "value": -0.0218,
+            "value": -0.0232,
             "ci95": [
-              -0.078,
-              0.0329
+              -0.079,
+              0.0313
             ]
           }
         },
         "ratio, long sentences": {
           "alone": {
-            "value": -0.0273,
+            "value": -0.029,
             "ci95": [
-              -0.0923,
-              0.0331
+              -0.0953,
+              0.0312
             ]
           },
           "equal_text": {
-            "value": 0.03,
+            "value": 0.0275,
             "ci95": [
-              -0.0304,
-              0.0933
+              -0.0318,
+              0.0891
             ]
           },
           "equal_sentence": {
-            "value": -0.0047,
+            "value": -0.0036,
             "ci95": [
-              -0.0699,
-              0.0541
+              -0.0665,
+              0.0534
             ]
           },
           "both": {
-            "value": 0.0028,
+            "value": 0.0022,
             "ci95": [
-              -0.0629,
-              0.066
+              -0.0651,
+              0.064
             ]
           }
         },
         "words per sentence": {
           "alone": {
-            "value": 0.2993,
+            "value": 0.3053,
             "ci95": [
-              0.2436,
-              0.3506
+              0.251,
+              0.3562
             ]
           },
           "equal_text": {
-            "value": -0.083,
+            "value": -0.0799,
             "ci95": [
-              -0.1434,
-              -0.0193
+              -0.1411,
+              -0.0149
             ]
           }
         },
         "distance minus words per sentence": {
           "alone": {
-            "value": 0.134,
+            "value": 0.1297,
             "ci95": [
-              0.0948,
-              0.174
+              0.0913,
+              0.1688
             ]
           }
         }

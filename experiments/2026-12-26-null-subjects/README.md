@@ -34,19 +34,21 @@ Only the surface and syntax features are computed, so the age-of-acquisition nor
 
 ## Results
 
+Rerun on 2027-01-01 after #12, without ten repeated stories; the numbers from before are in the git history.
+
 Spearman with the label, with 95% intervals that resample whole books (2000 resamples). "Partial" removes the rank of the control from both the share and the label.
 
-| | StoryWeaver (1,366 stories) | Cuba (23 texts) |
+| | StoryWeaver (1,356 stories) | Cuba (23 texts) |
 |---|---|---|
 | mean share, rules | 0.20 | 0.17 |
 | mean share, parse alone | 0.22 | 0.19 |
-| share with level, rules | 0.24 [0.18, 0.29] | -0.14 [-0.56, 0.33] |
-| share with level, parse alone | 0.21 [0.16, 0.27] | -0.06 [-0.49, 0.39] |
-| partial, controlling for words per sentence | 0.22 [0.16, 0.27] | -0.13 [-0.58, 0.33] |
-| partial, controlling for story length in words | 0.03 [-0.03, 0.08] | -0.24 [-0.65, 0.23] |
-| partial, controlling for mean dependency distance | 0.19 [0.14, 0.24] | -0.14 [-0.60, 0.35] |
+| share with level, rules | 0.23 [0.18, 0.29] | -0.14 [-0.56, 0.33] |
+| share with level, parse alone | 0.21 [0.16, 0.26] | -0.06 [-0.49, 0.39] |
+| partial, controlling for words per sentence | 0.21 [0.16, 0.27] | -0.13 [-0.58, 0.33] |
+| partial, controlling for story length in words | 0.02 [-0.04, 0.08] | -0.24 [-0.65, 0.23] |
+| partial, controlling for mean dependency distance | 0.19 [0.13, 0.24] | -0.14 [-0.60, 0.35] |
 
-On StoryWeaver the share itself correlates 0.10 with words per sentence, 0.27 with story length and 0.15 with dependency distance; those three rank the levels at 0.28, 0.81 and 0.42. Seventeen stories have no finite main clause and are left out.
+On StoryWeaver the share itself correlates 0.11 with words per sentence, 0.27 with story length and 0.16 with dependency distance; those three rank the levels at 0.29, 0.81 and 0.43. Seventeen stories have no finite main clause and are left out.
 
 ## What it showed
 
@@ -55,6 +57,10 @@ On StoryWeaver the share itself correlates 0.10 with words per sentence, 0.27 wi
 3. **The Cuban texts say nothing:** 23 texts, intervals from about -0.6 to 0.3.
 4. **The rules raise precision from about 0.6 to 0.7 and barely move the correlations** (0.21 to 0.24), so the signal does not come from the errors they fix.
 5. **The count is a proxy.** It does not know whether the character changed or how many candidates fit, which is what #17 expects to make reading harder. That needs readers: the reading study proposed in #17, alongside the annotation pilot of #3.
+
+## After #12 and #31 (2027-01-01)
+
+Ten stories that were in the corpus twice were removed. Every number on StoryWeaver moves by 0.01 or less, and the points above and the decision below stand: at equal story length the share keeps 0.02 [-0.04, 0.08].
 
 ## Decision
 

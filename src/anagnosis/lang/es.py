@@ -26,6 +26,7 @@ def syllables(word: str) -> int:
 
 # Words that the norms rate alone but that these texts use inside an expression with a meaning of its own:
 # "embargo" is rated as a seizure, not as part of "sin embargo". Each with the words that can come before it.
+# They get no age (#31).
 _FIXED = {"embargo": {"sin"}, "través": {"a"}, "repente": {"de"}, "supuesto": {"por"}, "siquiera": {"ni"}, "cabo": {"a", "al"}}
 
 

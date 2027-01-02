@@ -6,7 +6,6 @@ from collections import Counter
 
 from .doc import Doc
 from .extractors.vocabulary import rated_words
-from .lang import FIXED_EXPRESSION
 
 CONTEXT = 30  # characters shown on each side of a word
 SHOWN = 10  # words outside the norms that the table names
@@ -27,7 +26,6 @@ def late_words(doc: Doc, top: int) -> dict:
 
     A word is the entry of the norms that gave the age, usually the lemma. Its place is its first occurrence.
     """
-    fixed = FIXED_EXPRESSION.get(doc.lang, lambda t: False)
     found, missing, total = {}, Counter(), 0
     for p in doc.paragraphs:
         for s in p.sentences:
@@ -39,11 +37,10 @@ def late_words(doc: Doc, top: int) -> dict:
                 if word not in found:
                     start = p.start + t.idx
                     end = start + len(t.text)
-                    found[word] = {"word": word, "age": age, "count": 0, "in_fixed_expression": 0, "start": start, "end": end,
+                    found[word] = {"word": word, "age": age, "count": 0, "start": start, "end": end,
                                    "line": doc.source.count("\n", 0, start) + 1,
                                    "context": _context(doc.masked, start, end, s.start, s.end)}
                 found[word]["count"] += 1
-                found[word]["in_fixed_expression"] += fixed(t)
     latest = sorted(found.values(), key=lambda w: (-w["age"], -w["count"], w["start"]))
     return {"words": latest[:top], "content_words": total, "not_in_norms": dict(missing.most_common())}
 
@@ -52,12 +49,9 @@ def render(result: dict) -> str:
     lines = []
     if result["words"]:
         width = max(4, *(len(w["word"]) for w in result["words"]))
-        lines.append(f"  age  times  {'word':<{width}}    line  where")
+        lines.append(f"  age  times  {'word':<{width}}  line  where")
         for w in result["words"]:
-            mark = "*" if w["in_fixed_expression"] else " "
-            lines.append(f"{w['age']:5.1f}  {w['count']:5}  {w['word']:<{width}} {mark}  {w['line']:4}  {w['context']}")
-        if any(w["in_fixed_expression"] for w in result["words"]):
-            lines.append("* part of a fixed expression, such as \"sin embargo\": the age is that of the word alone")
+            lines.append(f"{w['age']:5.1f}  {w['count']:5}  {w['word']:<{width}}  {w['line']:4}  {w['context']}")
     missing = result["not_in_norms"]
     if missing:
         n, names = sum(missing.values()), list(missing)
