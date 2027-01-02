@@ -34,16 +34,16 @@ def test_the_words_are_the_ones_the_features_count(tiny_norms):
     assert n + sum(r["not_in_norms"].values()) == r["content_words"]
 
 
-def test_a_fixed_expression_is_marked_not_removed(tiny_norms, tmp_path):
+def test_a_fixed_expression_has_no_age(tiny_norms, tmp_path):
     from anagnosis import norms
     with open(tmp_path / "aoa-es.tsv", "a", encoding="utf-8") as f:
         f.write("embargo\t10.2\n")
     norms.load.cache_clear()
-    alone, inside = (late_words(segment(t, "es"), 10) for t in ("El juez ordenó el embargo.", "El perro, sin embargo, come pan."))
-    assert [w["in_fixed_expression"] for w in alone["words"] if w["word"] == "embargo"] == [0]
-    assert [w["in_fixed_expression"] for w in inside["words"] if w["word"] == "embargo"] == [1]
-    assert "embargo *" in render(inside) and "fixed expression" in render(inside)
-    assert "fixed expression" not in render(alone)
+    alone, inside = (segment(t, "es") for t in ("El juez ordenó el embargo.", "El perro, sin embargo, come pan."))
+    assert "embargo" in [w["word"] for w in late_words(alone, 10)["words"]]
+    r = late_words(inside, 10)
+    assert "embargo" not in [w["word"] for w in r["words"]] and "embargo" not in r["not_in_norms"]
+    assert table(inside, ALL, "document")[0]["aoa_mean"] <= 3.0
 
 
 def test_words_outside_the_norms_are_named(tiny_norms):
