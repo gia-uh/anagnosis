@@ -59,8 +59,12 @@ def load(path) -> Corpus:
     c = Corpus(name=meta["name"], source=meta["source"], license=meta["license"], citation=meta["citation"],
                lang=meta["lang"], label_type=label["type"], levels=levels, ages=label.get("ages"))
     index = {lv: i for i, lv in enumerate(levels)}
+    seen = set()
     for line in (path / "texts.jsonl").read_text(encoding="utf-8").splitlines():
         r = json.loads(line)
+        if r["id"] in seen:
+            raise ValueError(f"{c.name}/{r['id']}: this id appears twice")
+        seen.add(r["id"])
         if r["label"] not in index:
             raise ValueError(f"{c.name}/{r['id']}: label {r['label']} is not one of {levels}")
         c.docs.append(Document(r["id"], r["text"], index[r["label"]], r.get("group")))

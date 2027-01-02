@@ -56,6 +56,11 @@ def test_label_outside_the_scale_is_an_error(tmp_path):
         load(write(tmp_path, records=[{"id": "a", "text": "x", "label": "grade9"}]))
 
 
+def test_a_repeated_id_is_an_error(tmp_path):
+    with pytest.raises(ValueError, match="twice"):
+        load(write(tmp_path, records=[{"id": "a", "text": "x", "label": "grade1"}] * 2))
+
+
 def test_every_committed_corpus_loads():
     from pathlib import Path
     dirs = [d for d in (Path(__file__).parent.parent / "corpora").iterdir() if (d / "corpus.yaml").exists()]
@@ -63,3 +68,13 @@ def test_every_committed_corpus_loads():
     for d in dirs:
         c = load(d)
         assert c.docs and all(doc.text.strip() for doc in c.docs), d.name
+
+
+def test_the_stories_noted_as_not_spanish_are_in_the_corpus():
+    from pathlib import Path
+
+    import yaml
+    d = Path(__file__).parent.parent / "corpora" / "es-storyweaver"
+    noted = yaml.safe_load((d / "corpus.yaml").read_text(encoding="utf-8"))["notes"]["not_spanish"]
+    ids = [i for group in noted.values() for i in group]
+    assert len(ids) == len(set(ids)) == 27 and set(ids) <= {doc.id for doc in load(d).docs}

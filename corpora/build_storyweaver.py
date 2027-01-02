@@ -86,6 +86,7 @@ def main(lang: str, credentials: Path, cache: Path) -> None:
         if page >= res["metadata"]["totalPages"]:
             break
         page += 1
+    books = list({b["slug"]: b for b in books}.values())  # the search can return a story on two pages
     records, skipped = [], {"license": 0, "empty": 0, "server error": 0}
     for b in books:
         path = cache / f"{b['slug']}.json"

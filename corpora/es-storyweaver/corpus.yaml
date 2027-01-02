@@ -11,3 +11,50 @@ label:
   # Then 1 beginning to read, 2 learning to read, 3 reading independently, 4 reading
   # proficiently. No ages.
   levels: [level5, level1, level2, level3, level4]
+notes:
+  # For issue #12; the numbers come from experiments/2027-01-01-short-stories.
+  short_stories: >
+    Many stories fall short of the word range that StoryWeaver publishes for their level
+    (https://storyweaver.org.in/reading-levels): 171 of 398 in level2, 117 of 249 in level3
+    and 129 of 181 in level4. The cause seems to be in the source, not in the translation or
+    in how the corpus was built: in the 66 stories that could be paired with their English
+    original, both texts have about as many words (median ratio 0.97 to 1.06 by level) and the
+    originals fall short about as often (15 against 13 of 42 in levels 2 to 4). Only 5 of the
+    pairs are in level4. The levels are kept as the publisher assigned them.
+  # Stories that StoryWeaver lists as Spanish and are not, or not only. They were in the corpus
+  # from the start and are kept in it; the results include them. Without them the lexical
+  # scale ranks the levels at 0.52 instead of 0.50, and the syntactic one at 0.44 instead of 0.43.
+  not_spanish:
+    # Nahuatl, Mixtec and Zapotec by their own titles or ids; the others are not identified.
+    other_languages:
+      - 147031-cihuapiltzin-xochitl
+      - 265661-mixteco-variante-baja-de-amoltepec
+      - 345764-tiger
+      - 281937-a-rayni-day
+      - 281931-my-garden
+      - 282902-i-want
+      - 282342-tlakuika-itotouan-bounthy
+      - 449342-chichiltik-kiahtlakemitl
+      - 285279-and-if-the-trees-coul-speak
+      - 283763-the-sun-takes-a-bath
+      - 284246-how-you-feel
+      - 253184-story-one
+      - 281936-arhi-xiabugai
+      - 282911-come-back-kitty
+      - 622740-what-wilwhat-would-happen-if
+      - 671948-redxulaza-rulla-zapoteco-de-teotitlan-del-valle
+      - 671947-te-kutx-ni-rikaaz-seeby-lo-bi
+      - 671949-arbol-de-mango
+      - 288073-kuira-ba
+      - 284255-my-family
+    catalan:
+      - 128446-snow-and-chocolate
+    english:
+      - 687152-four-animals-escaped-from-their-owners-who-do-not-appreciate-them-to-find-a-place-to-live
+    no_language:  # strings of letters
+      - 318473-the-ship
+    bilingual_with_english:
+      - 134315-my-first-book-of-animals
+      - 144701-lara-the-yellow-ladybird
+      - 155893-our-colourful-world
+      - 636985-lost-and-found
